@@ -18,7 +18,7 @@ CFG = {
     "start": "17:30",         # first event of the evening
     "latest_start_today": "22:30",  # after this, today's plan moves to tomorrow
     "min_per_card": 0.6,      # minutes per new card, from your Anki history
-    "min_event": 10,          # shortest event, minutes
+    "event_minutes": 60,      # every condition gets a 1-hour slot
     "gap": 5,                 # minutes between events
     "min_daily": 20,          # never plan fewer new cards than this per day
     "max_daily": 150,         # or more than this
@@ -116,7 +116,7 @@ def main():
 
     def add(d, cond, cards, part, kind, extra=""):
         t = clock.get(d) or day_start(d)
-        mins = max(CFG["min_event"], 5 * math.ceil(cards * CFG["min_per_card"] / 5)) if kind == "study" else CFG["min_event"]
+        mins = CFG["event_minutes"]
         end = t + timedelta(minutes=mins)
         clock[d] = end + timedelta(minutes=CFG["gap"])
         plan.append({"date": d.isoformat(), "start": t.isoformat(), "end": end.isoformat(),
