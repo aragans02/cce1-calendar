@@ -1,0 +1,1826 @@
+[
+ {
+  "division": "Medicine",
+  "order": 26,
+  "condition": "Multiple sclerosis",
+  "decks": [
+   "2. Medicine::Neurology::Multiple Sclerosis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 29,
+  "condition": "Giant cell arteritis",
+  "decks": [
+   "3. Surgery::Opthamology::Central Retinal Artery Occlusion"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 32,
+  "condition": "Multiple myeloma",
+  "decks": [
+   "1. Specialties::Haematology::Myeloma"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 33,
+  "condition": "Rheumatoid arthritis",
+  "decks": [
+   "3. Surgery::MSK::Rheumatoid Arthritis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 34,
+  "condition": "Systemic lupus erythematosus",
+  "decks": [
+   "3. Surgery::MSK::Systemic Lupus Erythematosus"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 35,
+  "condition": "Hepatitis",
+  "decks": [
+   "2. Medicine::Gastroenterology::Hepatitis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 36,
+  "condition": "Viral gastroenteritis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Gastroenteritis::Viral"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 37,
+  "condition": "Glandular fever",
+  "decks": [
+   "3. Surgery::ENT::Infectious Mononucleosis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 39,
+  "condition": "Poisoning / drug overdose",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 40,
+  "condition": "Drug / alcohol withdrawal",
+  "decks": [
+   "1. Specialties::Mental Health::Substance Use Disorder::Alcohol Withdrawal / Delirium Tremens",
+   "1. Specialties::Mental Health::Substance Use Disorder::Opioid Withdrawal"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 41.5,
+  "condition": "Allergic disorders",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Anaphylaxis",
+   "1. Specialties::Dermatology::Urticaria"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 44,
+  "condition": "Electrolyte abnormalities",
+  "decks": [
+   "2. Medicine::Endocrinology::Hyperparathyroidism",
+   "2. Medicine::Endocrinology::Hypoparathyroidism",
+   "2. Medicine::Renal::Acid-base Abnormality"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 46,
+  "condition": "Guillain-Barré syndrome",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Gastroenteritis::Bacterial"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 49,
+  "condition": "Sepsis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Toxic Shock Syndrome",
+   "2. Medicine::Infectious Diseases::Hospital-acquired Infection"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 50,
+  "condition": "Fever of unknown origin",
+  "decks": [
+   "2. Medicine::Cardiology::Infective Endocarditis",
+   "2. Medicine::Respiratory::Tuberculosis",
+   "1. Specialties::Haematology::Lymphoma"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 51,
+  "condition": "Peritonsillar cellulitis / abscess (quinsy)",
+  "decks": [
+   "3. Surgery::ENT::Tonsillitis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 52,
+  "condition": "Rhinosinusitis",
+  "decks": [
+   "3. Surgery::Opthamology::Orbital Cellulitis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 54,
+  "condition": "Adverse drug effects",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose",
+   "2. Medicine::Respiratory::Pulmonary Fibrosis::Drug Induced"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 55,
+  "condition": "Respiratory arrest",
+  "decks": [
+   "2. Medicine::Cardiology::Advanced Life Support",
+   "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 56,
+  "condition": "Trauma",
+  "decks": [
+   "3. Surgery::Orthopaedics::Lower Limb Fractures::Pelvic Fracture",
+   "3. Surgery::Orthopaedics::Spinal Fracture"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 57,
+  "condition": "ARDS",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 64,
+  "condition": "Baker's cyst",
+  "decks": [
+   "3. Surgery::MSK::Osteoarthritis",
+   "2. Medicine::Cardiology::Deep Vein Thrombosis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 65,
+  "condition": "Lymphoedema",
+  "decks": [
+   "1. Specialties::Dermatology::Cellulitis"
+  ]
+ },
+ {
+  "division": "Medicine",
+  "order": 67,
+  "condition": "Obesity",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Obesity",
+   "3. Surgery::ENT::Obstructive Sleep Apnoea"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 5,
+  "condition": "Anal fissure",
+  "decks": [
+   "3. Surgery::General Surgery::Anal Fissures"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 6,
+  "condition": "Constipation",
+  "decks": [
+   "2. Medicine::Palliative care::Symptoms of Terminal Illness::Constipation",
+   "1. Specialties::Paediatric::Gastroenterology::Constipation"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 7,
+  "condition": "Ectopic pregnancy",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Ectopic Pregnancy"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 9,
+  "condition": "Breast cancer",
+  "decks": [
+   "3. Surgery::Breast::Breast Cancer"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 10,
+  "condition": "Fibroadenoma",
+  "decks": [
+   "3. Surgery::Breast::Fibroadenoma"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 11,
+  "condition": "Fibrocystic change / breast cysts",
+  "decks": [
+   "3. Surgery::Breast::Breast Cysts"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 12,
+  "condition": "Breast abscess / mastitis",
+  "decks": [
+   "3. Surgery::Breast::Abscess",
+   "3. Surgery::Breast::Mastitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 14,
+  "condition": "Urinary tract calculi",
+  "decks": [
+   "3. Surgery::Urology::Urinary Tract Calculi (Stones)"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 15,
+  "condition": "Bladder cancer",
+  "decks": [
+   "3. Surgery::Urology::Bladder Cancer"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 16,
+  "condition": "Testicular cancer",
+  "decks": [
+   "3. Surgery::Urology::Testicular Cancer"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 17,
+  "condition": "Epididymo-orchitis",
+  "decks": [
+   "3. Surgery::Urology::Epididymitis & Orchitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 18,
+  "condition": "Hernias",
+  "decks": [
+   "3. Surgery::General Surgery::Hernias"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 20,
+  "condition": "Collagen vascular disorders (SLE, RA)",
+  "decks": [
+   "3. Surgery::MSK::Systemic Lupus Erythematosus",
+   "3. Surgery::MSK::Rheumatoid Arthritis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 21,
+  "condition": "Lower limb soft tissue injury",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Lower Limb"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 22,
+  "condition": "ACL rupture",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Lower Limb::ACL"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 23,
+  "condition": "Ankle sprain",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Lower Limb::Ankle Sprains"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 24,
+  "condition": "Rotator cuff injury",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Rotator Cuff Disease"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 25,
+  "condition": "Frozen shoulder",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Adhesive Capsulitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 26,
+  "condition": "Lower limb fracture",
+  "decks": [
+   "3. Surgery::Orthopaedics::Lower Limb Fractures",
+   "3. Surgery::Orthopaedics::Fracture Overview"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 27,
+  "condition": "Neck of femur fracture",
+  "decks": [
+   "3. Surgery::Orthopaedics::Lower Limb Fractures::Hip Fracture"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 28,
+  "condition": "Fibular fracture",
+  "decks": [
+   "3. Surgery::Orthopaedics::Lower Limb Fractures::Ankle Fracture"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 29,
+  "condition": "Supracondylar elbow fracture",
+  "decks": [
+   "3. Surgery::Orthopaedics::Upper Limb Fractures::Humerus Fracture"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 30,
+  "condition": "Compartment syndrome",
+  "decks": [
+   "3. Surgery::MSK::Compartment Syndrome"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 31,
+  "condition": "Spinal cord compression",
+  "decks": [
+   "2. Medicine::Neurology::Spinal Cord Compression",
+   "2. Medicine::Palliative care::Metastatic Disease::Spinal Metastases",
+   "3. Surgery::Neurosurgery::Spinal Cord Compression::Cauda Equina"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 32,
+  "condition": "Disc herniation / sciatica",
+  "decks": [
+   "2. Medicine::Neurology::Spinal Cord Compression::Herniated Disc"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 33,
+  "condition": "Radiculopathies",
+  "decks": [
+   "2. Medicine::Neurology::Radiculopathies"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 34,
+  "condition": "Cervical radiculopathy",
+  "decks": [
+   "2. Medicine::Neurology::Radiculopathies"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 35,
+  "condition": "Spinal fracture",
+  "decks": [
+   "3. Surgery::Orthopaedics::Spinal Fracture"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 36,
+  "condition": "Spinal cord injury",
+  "decks": [
+   "3. Surgery::Neurosurgery::Spinal Cord Injury"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 37,
+  "condition": "Myasthenia gravis",
+  "decks": [
+   "2. Medicine::Neurology::Myasthenia Gravis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 38,
+  "condition": "Retinal detachment",
+  "decks": [
+   "3. Surgery::Opthamology::Retinal Detachment"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 39,
+  "condition": "Central retinal artery / vein occlusion",
+  "decks": [
+   "3. Surgery::Opthamology::Central Retinal Artery Occlusion"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 40,
+  "condition": "Glaucoma (open and closed angle)",
+  "decks": [
+   "3. Surgery::Opthamology::Glaucoma"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 41,
+  "condition": "Ocular hypertension",
+  "decks": [
+   "3. Surgery::Opthamology::Glaucoma::General"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 42,
+  "condition": "Acute iritis (anterior uveitis)",
+  "decks": [
+   "3. Surgery::Opthamology::Uveitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 43,
+  "condition": "Conjunctivitis",
+  "decks": [
+   "3. Surgery::Opthamology::Conjunctivitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 44,
+  "condition": "Allergic conjunctivitis",
+  "decks": [
+   "3. Surgery::Opthamology::Conjunctivitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 45,
+  "condition": "Herpetic eye disease",
+  "decks": [
+   "3. Surgery::Opthamology::Keratitis::Microbial"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 46,
+  "condition": "Optic neuritis",
+  "decks": [
+   "2. Medicine::Neurology::Optic Neuritis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 47,
+  "condition": "Otitis media",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Media"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 48,
+  "condition": "Otitis externa",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Externa"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 49,
+  "condition": "Tonsillitis",
+  "decks": [
+   "3. Surgery::ENT::Tonsillitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 51,
+  "condition": "Acoustic neuroma / CPA tumour",
+  "decks": [
+   "3. Surgery::ENT::Acoustic Neuroma"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 52,
+  "condition": "Leukaemia",
+  "decks": [
+   "1. Specialties::Haematology::Leukaemia",
+   "1. Specialties::Haematology::Myeloproliferative Disorders::Chronic Myeloid Leukaemia"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 53,
+  "condition": "Cervical lymphadenopathy",
+  "decks": [
+   "1. Specialties::Haematology::Lymphoma::General"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 54,
+  "condition": "Salivary gland disease",
+  "decks": [
+   "1. Specialties::Paediatric::Infection::Mumps"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 55,
+  "condition": "Anaphylaxis",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Anaphylaxis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 56,
+  "condition": "Respiratory failure",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 57,
+  "condition": "Substance use / adverse drug effects",
+  "decks": [
+   "1. Specialties::Mental Health::Substance Use Disorder"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 61,
+  "condition": "Fat necrosis",
+  "decks": [
+   "3. Surgery::Breast::Breast Cancer"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 62,
+  "condition": "Lipoma / epidermoid cyst",
+  "decks": [
+   "3. Surgery::Breast::Breast Cysts",
+   "3. Surgery::Opthamology::Benign Eyelid Disorders::Chalazion"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 63,
+  "condition": "Hydrocoele",
+  "decks": [
+   "3. Surgery::General Surgery::Hernias::Groin",
+   "3. Surgery::Urology::Testicular Cancer"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 64,
+  "condition": "Varicocoele",
+  "decks": [
+   "3. Surgery::Urology::Testicular Cancer",
+   "3. Surgery::Urology::Epididymitis & Orchitis"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 66,
+  "condition": "ACJ dislocation",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Shoulder Dislocation",
+   "3. Surgery::Orthopaedics::Upper Limb Fractures::Clavicle Fracture"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 67,
+  "condition": "Hip dislocation",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Shoulder Dislocation",
+   "3. Surgery::Orthopaedics::Lower Limb Fractures::Hip Fracture"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 68,
+  "condition": "Carpal tunnel syndrome",
+  "decks": [
+   "2. Medicine::Neurology::Radiculopathies"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 69,
+  "condition": "Common peroneal nerve injury",
+  "decks": [
+   "2. Medicine::Neurology::Radiculopathies"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 70,
+  "condition": "Corneal abrasion",
+  "decks": [
+   "3. Surgery::Opthamology::Keratitis::Microbial"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 71,
+  "condition": "Retinal haemorrhage",
+  "decks": [
+   "3. Surgery::Opthamology::Diabetic Eye Disease"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 72,
+  "condition": "Mastoiditis",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Media",
+   "2. Medicine::Neurology::Brain Abscess"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 73,
+  "condition": "Cholesteatoma",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Media"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 74,
+  "condition": "Otosclerosis",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Media::Otitis Media with Effusion"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 75,
+  "condition": "Congenital sensorineural hearing loss",
+  "decks": [
+   "1. Specialties::Paediatric::Infection::Rubella",
+   "1. Specialties::Paediatric::Infection::Congenital Infections"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 76,
+  "condition": "Earwax impaction",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Externa"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 77,
+  "condition": "Foreign body (ear / nose)",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Externa"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 78,
+  "condition": "Ototoxic drugs",
+  "decks": [
+   "3. Surgery::ENT::Meniere's Disease",
+   "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose::Salicylate"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 79,
+  "condition": "Labyrinthitis",
+  "decks": [
+   "3. Surgery::ENT::Meniere's Disease",
+   "3. Surgery::ENT::Acoustic Neuroma"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 80,
+  "condition": "Vestibular neuritis",
+  "decks": [
+   "3. Surgery::ENT::Meniere's Disease",
+   "3. Surgery::ENT::Acoustic Neuroma"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 81,
+  "condition": "Ramsay Hunt syndrome",
+  "decks": [
+   "2. Medicine::Neurology::Bell's Palsy",
+   "1. Specialties::Paediatric::Infection::Chickenpox"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 82,
+  "condition": "Referred ear pain (e.g. dental)",
+  "decks": [
+   "3. Surgery::ENT::Otitis::Media"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 84,
+  "condition": "Epistaxis",
+  "decks": [
+   "1. Specialties::Haematology::Haemophilia",
+   "2. Medicine::Cardiology::Hypertension::Essential"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 85,
+  "condition": "Allergic rhinitis",
+  "decks": [
+   "1. Specialties::Dermatology::Atopic Dermatitis (Eczema)",
+   "2. Medicine::Respiratory::Asthma::General"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 86,
+  "condition": "Non-allergic rhinitis",
+  "decks": [
+   "2. Medicine::Respiratory::Asthma::General",
+   "2. Medicine::Infectious Diseases::Influenza"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 87,
+  "condition": "Nasal polyps",
+  "decks": [
+   "1. Specialties::Paediatric::Genetic::Cystic Fibrosis",
+   "2. Medicine::Respiratory::Asthma::General"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 88,
+  "condition": "Deviated nasal septum",
+  "decks": [
+   "3. Surgery::ENT::Obstructive Sleep Apnoea"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 89,
+  "condition": "Laryngitis",
+  "decks": [
+   "1. Specialties::Paediatric::Respiratory::Croup"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 90,
+  "condition": "Vocal cord cyst / polyp",
+  "decks": [
+   "2. Medicine::Endocrinology::Thyroid Nodules",
+   "1. Specialties::Paediatric::Respiratory::Croup"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 92,
+  "condition": "Laryngeal cancer",
+  "decks": [
+   "2. Medicine::Endocrinology::Thyroid Nodules",
+   "1. Specialties::Mental Health::Substance Use Disorder::Smoking / Tobacco Use"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 93,
+  "condition": "Carcinoma of the tongue base",
+  "decks": [
+   "1. Specialties::Dermatology::Skin Cancer::Squamous Cell Carcinoma",
+   "2. Medicine::Infectious Diseases::Sexual Health::Human Papilloma Virus (HPV)"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 94,
+  "condition": "Branchial cyst",
+  "decks": [
+   "2. Medicine::Endocrinology::Thyroid Nodules",
+   "1. Specialties::Haematology::Lymphoma::General"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 95,
+  "condition": "Cystic hygroma",
+  "decks": [
+   "2. Medicine::Endocrinology::Thyroid Nodules",
+   "1. Specialties::Haematology::Lymphoma::General"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 97,
+  "condition": "HIV / viral infections",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Gastroenteritis::Parasitic",
+   "2. Medicine::Neurology::Meningitis::Fungal"
+  ]
+ },
+ {
+  "division": "Surgery",
+  "order": 98,
+  "condition": "Massive haemorrhage",
+  "decks": [
+   "3. Surgery::Orthopaedics::Lower Limb Fractures::Pelvic Fracture",
+   "1. Specialties::Obstetrics and Gynaecology::Postpartum Haemorrhage"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 2,
+  "condition": "Sickle cell disease",
+  "decks": [
+   "1. Specialties::Haematology::Sickle Cell Disease"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 3,
+  "condition": "Haemophilia A",
+  "decks": [
+   "1. Specialties::Haematology::Haemophilia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 4,
+  "condition": "Haemophilia B",
+  "decks": [
+   "1. Specialties::Haematology::Haemophilia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 5,
+  "condition": "Disseminated intravascular coagulation",
+  "decks": [
+   "1. Specialties::Haematology::Disseminated Intravascular Coagulation"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 6,
+  "condition": "Lymphoma",
+  "decks": [
+   "1. Specialties::Haematology::Lymphoma"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 7,
+  "condition": "Patient on anticoagulant therapy",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Patient on Anti-coagulation Therapy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 8,
+  "condition": "Patient on antiplatelet therapy",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Patient on Anti-platelet Therapy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 9,
+  "condition": "Von Willebrand disease",
+  "decks": [
+   "1. Specialties::Haematology::Haemophilia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 11,
+  "condition": "Dermatitis (atopic, contact, irritant)",
+  "decks": [
+   "1. Specialties::Dermatology::Atopic Dermatitis (Eczema)",
+   "1. Specialties::Dermatology::Contact Dermatitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 12,
+  "condition": "Atopic dermatitis / eczema",
+  "decks": [
+   "1. Specialties::Dermatology::Atopic Dermatitis (Eczema)"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 13,
+  "condition": "Psoriasis",
+  "decks": [
+   "1. Specialties::Dermatology::Psoriasis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 14,
+  "condition": "Bacterial skin infections (impetigo, folliculitis, cellulitis)",
+  "decks": [
+   "1. Specialties::Dermatology::Impetigo",
+   "1. Specialties::Dermatology::Folliculitis",
+   "1. Specialties::Dermatology::Cellulitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 15,
+  "condition": "Impetigo",
+  "decks": [
+   "1. Specialties::Dermatology::Impetigo"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 16,
+  "condition": "Cellulitis",
+  "decks": [
+   "1. Specialties::Dermatology::Cellulitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 17,
+  "condition": "Fungal skin infections (candida, tinea, pityriasis versicolor)",
+  "decks": [
+   "1. Specialties::Dermatology::Fungal Infections",
+   "2. Medicine::Infectious Diseases::Candidiasis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 18,
+  "condition": "Viral skin infections (HSV, zoster, molluscum)",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Herpes Simplex Virus (HSV)",
+   "1. Specialties::Paediatric::Infection::Chickenpox"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 19,
+  "condition": "Herpes simplex virus",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Herpes Simplex Virus (HSV)"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 20,
+  "condition": "Warts / seborrhoeic keratoses",
+  "decks": [
+   "1. Specialties::Dermatology::Cutaneous Warts"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 21,
+  "condition": "Scabies",
+  "decks": [
+   "1. Specialties::Dermatology::Scabies"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 22,
+  "condition": "Basal cell carcinoma",
+  "decks": [
+   "1. Specialties::Dermatology::Skin Cancer::Basal Cell Carcinoma"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 23,
+  "condition": "Squamous cell carcinoma",
+  "decks": [
+   "1. Specialties::Dermatology::Skin Cancer::Squamous Cell Carcinoma"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 24,
+  "condition": "Malignant melanoma",
+  "decks": [
+   "1. Specialties::Dermatology::Skin Cancer::Melanoma"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 25,
+  "condition": "Bowen's disease",
+  "decks": [
+   "1. Specialties::Dermatology::Skin Cancer::Squamous Cell Carcinoma"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 26,
+  "condition": "Osteoarthritis",
+  "decks": [
+   "3. Surgery::MSK::Osteoarthritis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 27,
+  "condition": "Gout / pseudogout",
+  "decks": [
+   "3. Surgery::MSK::Crystal Arthropathy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 28,
+  "condition": "Psoriatic arthritis",
+  "decks": [
+   "3. Surgery::MSK::Psoriatic Arthritis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 29,
+  "condition": "Septic arthritis",
+  "decks": [
+   "1. Specialties::Paediatric::Infection::Septic Arthritis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 30,
+  "condition": "Bursitis",
+  "decks": [
+   "3. Surgery::MSK::Bursitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 31,
+  "condition": "Tendinopathy",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Rotator Cuff Disease::2) Tendinopathy",
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Tennis Elbow",
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb::Golfer's Elbow",
+   "3. Surgery::MSK::Soft Tissue Injury::Lower Limb::Achilles Tendon Rupture"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 32,
+  "condition": "Soft tissue injury",
+  "decks": [
+   "3. Surgery::MSK::Soft Tissue Injury::Sprains & Strains",
+   "3. Surgery::MSK::Soft Tissue Injury::Lower Limb",
+   "3. Surgery::MSK::Soft Tissue Injury::Upper Limb"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 34,
+  "condition": "Bone cancer (incl. metastatic)",
+  "decks": [
+   "2. Medicine::Palliative care::Metastatic Disease::Metastatic Bone Disease"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 35,
+  "condition": "Cancer pain",
+  "decks": [
+   "2. Medicine::Palliative care::Pain Management"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 36,
+  "condition": "Chronic back pain",
+  "decks": [
+   "2. Medicine::Neurology::Spinal Cord Compression::Herniated Disc"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 37,
+  "condition": "Delirium",
+  "decks": [
+   "1. Specialties::Mental Health::Delirium"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 38,
+  "condition": "Dementia",
+  "decks": [
+   "2. Medicine::Neurology::Dementia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 39,
+  "condition": "Alzheimer's and vascular dementia",
+  "decks": [
+   "2. Medicine::Neurology::Dementia::Alzheimer's",
+   "2. Medicine::Neurology::Dementia::Vascular"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 40,
+  "condition": "Parkinson's disease",
+  "decks": [
+   "2. Medicine::Neurology::Parkinson's Disease"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 42,
+  "condition": "Visual field defects",
+  "decks": [
+   "3. Surgery::Opthamology::Visual Field Defects"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 43,
+  "condition": "Hypoxia",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 44,
+  "condition": "Depression",
+  "decks": [
+   "1. Specialties::Mental Health::Depression"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 45,
+  "condition": "Anxiety disorders (GAD)",
+  "decks": [
+   "1. Specialties::Mental Health::Generalised Anxiety Disorder"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 46,
+  "condition": "OCD",
+  "decks": [
+   "1. Specialties::Mental Health::OCD"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 47,
+  "condition": "Acute stress reaction",
+  "decks": [
+   "1. Specialties::Mental Health::Acute Stress Disorder"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 48,
+  "condition": "Bipolar affective disorder",
+  "decks": [
+   "1. Specialties::Mental Health::Bipolar"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 49,
+  "condition": "Schizophrenia",
+  "decks": [
+   "1. Specialties::Mental Health::Schizophrenia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 50,
+  "condition": "Somatisation",
+  "decks": [
+   "1. Specialties::Mental Health::Somatisation"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 51,
+  "condition": "Wernicke's encephalopathy",
+  "decks": [
+   "2. Medicine::Neurology::Wernicke's Encephalopathy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 52,
+  "condition": "Drug overdose / alcohol misuse",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose",
+   "1. Specialties::Mental Health::Substance Use Disorder::Alcohol Use"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 53,
+  "condition": "HIV / hepatitis",
+  "decks": [
+   "2. Medicine::Gastroenterology::Hepatitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 55,
+  "condition": "Cervical cancer",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Cervical Cancer"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 56,
+  "condition": "Human papillomavirus (HPV)",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Sexual Health::Human Papilloma Virus (HPV)"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 57,
+  "condition": "Endometrial cancer",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Endometrial Cancer"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 58,
+  "condition": "Ovarian cancer",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Ovarian Cancer"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 59,
+  "condition": "Fibroids",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Fibroids"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 60,
+  "condition": "Endometriosis",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Endometriosis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 61,
+  "condition": "Menopause",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Menopause"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 62,
+  "condition": "Unwanted pregnancy / termination",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Termination of Pregnancy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 63,
+  "condition": "Chlamydia",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Sexual Health::Chlamydia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 64,
+  "condition": "Gonorrhoea",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Sexual Health::Gonorrhoea"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 65,
+  "condition": "Syphilis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Sexual Health::Syphilis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 66,
+  "condition": "Trichomonas vaginalis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Sexual Health::Trichomonas Vaginalis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 67,
+  "condition": "Bacterial vaginosis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Sexual Health::Bacterial Vaginosis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 68,
+  "condition": "Candidiasis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Candidiasis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 69,
+  "condition": "Pre-eclampsia / gestational hypertension",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Pre-eclampsia",
+   "1. Specialties::Obstetrics and Gynaecology::Gestational Hypertension"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 70,
+  "condition": "Diabetes in pregnancy (gestational and pre-existing)",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Gestational Diabetes"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 71,
+  "condition": "Obesity in pregnancy",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Obesity"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 72,
+  "condition": "VTE in pregnancy and puerperium",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::DVT / PE"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 73,
+  "condition": "Postpartum haemorrhage",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Postpartum Haemorrhage"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 74,
+  "condition": "Cord prolapse",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Cord Prolapse"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 75,
+  "condition": "Bronchiolitis",
+  "decks": [
+   "1. Specialties::Paediatric::Respiratory::Bronchiolitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 76,
+  "condition": "Croup",
+  "decks": [
+   "1. Specialties::Paediatric::Respiratory::Croup"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 77,
+  "condition": "Whooping cough",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Whooping Cough"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 78,
+  "condition": "Influenza",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Influenza"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 79,
+  "condition": "Cystic fibrosis",
+  "decks": [
+   "1. Specialties::Paediatric::Genetic::Cystic Fibrosis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 80,
+  "condition": "Obstructive sleep apnoea",
+  "decks": [
+   "3. Surgery::ENT::Obstructive Sleep Apnoea"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 81,
+  "condition": "Measles",
+  "decks": [
+   "1. Specialties::Paediatric::Infection::Measles"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 82,
+  "condition": "Rubella",
+  "decks": [
+   "1. Specialties::Paediatric::Infection::Rubella"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 83,
+  "condition": "Kawasaki disease",
+  "decks": [
+   "1. Specialties::Paediatric::Infection::Kawasaki Disease"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 84,
+  "condition": "Meningitis",
+  "decks": [
+   "1. Specialties::Paediatric::Neurosciences::Meningitis",
+   "2. Medicine::Neurology::Meningitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 85,
+  "condition": "Febrile convulsion",
+  "decks": [
+   "1. Specialties::Paediatric::Neurosciences::Febrile Convulsions"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 86,
+  "condition": "Henoch-Schönlein purpura",
+  "decks": [
+   "1. Specialties::Paediatric::Other::Henoch-Schönlein Purpura"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 87,
+  "condition": "Peritonitis",
+  "decks": [
+   "2. Medicine::Infectious Diseases::Peritonitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 88,
+  "condition": "Pyloric stenosis",
+  "decks": [
+   "1. Specialties::Paediatric::Gastroenterology::Pyloric Stenosis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 89,
+  "condition": "Intussusception",
+  "decks": [
+   "1. Specialties::Paediatric::Gastroenterology::Intussusception"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 90,
+  "condition": "Biliary atresia",
+  "decks": [
+   "1. Specialties::Paediatric::Gastroenterology::Biliary Atresia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 91,
+  "condition": "Testicular / ovarian torsion",
+  "decks": [
+   "1. Specialties::Paediatric::Gastroenterology::Testicular Torsion"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 93,
+  "condition": "Cerebral palsy / HIE",
+  "decks": [
+   "1. Specialties::Paediatric::Neurosciences::Cerebral Palsy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 94,
+  "condition": "Muscular dystrophies",
+  "decks": [
+   "1. Specialties::Paediatric::Developmental::Duchenne Muscular Dystrophy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 95,
+  "condition": "ADHD",
+  "decks": [
+   "1. Specialties::Paediatric::Developmental::ADHD"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 96,
+  "condition": "Autism spectrum disorder",
+  "decks": [
+   "1. Specialties::Paediatric::Developmental::Autism Spectrum Disorder"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 97,
+  "condition": "Shaken baby syndrome / non-accidental injury",
+  "decks": [
+   "1. Specialties::Paediatric::Other::Non-accidental injury"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 99,
+  "condition": "Haemolytic anaemia",
+  "decks": [
+   "1. Specialties::Haematology::Transfusion Reactions",
+   "1. Specialties::Haematology::Haemoglobinopathies"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 100,
+  "condition": "Adverse drug reactions (skin)",
+  "decks": [
+   "1. Specialties::Dermatology::Urticaria",
+   "1. Specialties::Dermatology::Contact Dermatitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 101,
+  "condition": "Autoimmune skin disease",
+  "decks": [
+   "3. Surgery::MSK::Systemic Lupus Erythematosus",
+   "1. Specialties::Dermatology::Psoriasis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 102,
+  "condition": "Ganglion cyst",
+  "decks": [
+   "3. Surgery::MSK::Bursitis",
+   "3. Surgery::MSK::Osteoarthritis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 103,
+  "condition": "Lipoma",
+  "decks": [
+   "3. Surgery::Breast::Breast Cysts",
+   "3. Surgery::Breast::Fibroadenoma"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 104,
+  "condition": "Systemic sclerosis",
+  "decks": [
+   "3. Surgery::MSK::Systemic Lupus Erythematosus"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 105,
+  "condition": "Mobility / balance problems",
+  "decks": [
+   "2. Medicine::Neurology::Parkinson's Disease",
+   "3. Surgery::MSK::Osteoporosis",
+   "3. Surgery::Orthopaedics::Lower Limb Fractures::Hip Fracture"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 106,
+  "condition": "Adverse drug effects / polypharmacy",
+  "decks": [
+   "3. Surgery::Anaesthetics and Perioperative Care::Patient on Anti-coagulation Therapy",
+   "3. Surgery::Anaesthetics and Perioperative Care::Patient on Anti-platelet Therapy"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 107,
+  "condition": "Malnutrition",
+  "decks": [
+   "1. Specialties::Mental Health::Anorexia Nervosa",
+   "2. Medicine::Gastroenterology::Coeliac Disease"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 108,
+  "condition": "Phobic disorders",
+  "decks": [
+   "1. Specialties::Mental Health::Generalised Anxiety Disorder",
+   "1. Specialties::Mental Health::Personality Disorders::Avoidant"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 109,
+  "condition": "Schizoaffective disorder",
+  "decks": [
+   "1. Specialties::Mental Health::Schizophrenia",
+   "1. Specialties::Mental Health::Bipolar"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 110,
+  "condition": "Contraception",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Menopause",
+   "1. Specialties::Obstetrics and Gynaecology::Fibroids"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 111,
+  "condition": "Reversal of sterilisation / fertility",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Endometriosis",
+   "1. Specialties::Obstetrics and Gynaecology::Pelvic Inflammatory Disease"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 112,
+  "condition": "Preterm labour",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Placenta Praevia",
+   "1. Specialties::Obstetrics and Gynaecology::Placental Abruption"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 113,
+  "condition": "Premature rupture of membranes",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Cord Prolapse"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 114,
+  "condition": "Pain relief in labour",
+  "decks": [
+   "2. Medicine::Palliative care::Pain Management"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 115,
+  "condition": "Small / large for gestational age",
+  "decks": [
+   "1. Specialties::Obstetrics and Gynaecology::Gestational Diabetes",
+   "1. Specialties::Obstetrics and Gynaecology::Pre-eclampsia"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 116,
+  "condition": "Nipple pain / cracked nipples",
+  "decks": [
+   "3. Surgery::Breast::Mastitis"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 117,
+  "condition": "Upper respiratory tract infection",
+  "decks": [
+   "3. Surgery::ENT::Tonsillitis",
+   "1. Specialties::Paediatric::Respiratory::Croup"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 118,
+  "condition": "Tetralogy of Fallot",
+  "decks": [
+   "2. Medicine::Neurology::Brain Abscess"
+  ]
+ },
+ {
+  "division": "Specialties",
+  "order": 119,
+  "condition": "Transposition of the great arteries",
+  "decks": [
+   "2. Medicine::Neurology::Brain Abscess",
+   "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
+  ]
+ }
+]
