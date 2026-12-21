@@ -1,10 +1,26 @@
 {
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "start": "2026-12-20T20:45:00+00:00",
+   "end": "2026-12-20T21:45:00+00:00",
+   "condition": "Multiple sclerosis",
+   "division": "Medicine",
+   "cards": 15,
+   "part": "1/2",
+   "kind": "study",
+   "decks": [
+    "2. Medicine::Neurology::Multiple Sclerosis"
+   ],
+   "extra": "",
+   "status": "done"
+  }
+ ],
  "last_plan": [
   {
    "date": "2026-12-21",
-   "start": "2026-12-21T17:30:00+00:00",
-   "end": "2026-12-21T18:30:00+00:00",
+   "start": "2026-12-21T21:25:00+00:00",
+   "end": "2026-12-21T22:25:00+00:00",
    "condition": "Giant cell arteritis",
    "division": "Medicine",
    "cards": 30,
@@ -3433,25 +3449,10 @@
     "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
    ],
    "extra": "Covered by: Mastoiditis, Respiratory arrest"
-  },
-  {
-   "date": "2026-12-20",
-   "start": "2026-12-20T20:45:00+00:00",
-   "end": "2026-12-20T21:45:00+00:00",
-   "condition": "Multiple sclerosis",
-   "division": "Medicine",
-   "cards": 15,
-   "part": "1/2",
-   "kind": "study",
-   "decks": [
-    "2. Medicine::Neurology::Multiple Sclerosis"
-   ],
-   "extra": "",
-   "status": "done"
   }
  ],
  "summary": {
-  "run": "2026-12-20T21:46+00:00",
+  "run": "2026-12-21T21:20+00:00",
   "daily": 47,
   "remaining_cards": 3984,
   "conditions_left": 218,
