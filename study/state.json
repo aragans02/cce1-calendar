@@ -14,6 +14,21 @@
    ],
    "extra": "",
    "status": "done"
+  },
+  {
+   "date": "2026-12-21",
+   "start": "2026-12-21T21:25:00+00:00",
+   "end": "2026-12-21T22:25:00+00:00",
+   "condition": "Giant cell arteritis",
+   "division": "Medicine",
+   "cards": 30,
+   "part": "",
+   "kind": "study",
+   "decks": [
+    "3. Surgery::Opthamology::Central Retinal Artery Occlusion"
+   ],
+   "extra": "",
+   "status": "done"
   }
  ],
  "last_plan": [
@@ -3392,25 +3407,10 @@
     "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
    ],
    "extra": "Covered by: Mastoiditis, Respiratory arrest"
-  },
-  {
-   "date": "2026-12-21",
-   "start": "2026-12-21T21:25:00+00:00",
-   "end": "2026-12-21T22:25:00+00:00",
-   "condition": "Giant cell arteritis",
-   "division": "Medicine",
-   "cards": 30,
-   "part": "",
-   "kind": "study",
-   "decks": [
-    "3. Surgery::Opthamology::Central Retinal Artery Occlusion"
-   ],
-   "extra": "",
-   "status": "done"
   }
  ],
  "summary": {
-  "run": "2026-12-21T22:59+00:00",
+  "run": "2026-12-22T12:21+00:00",
   "daily": 49,
   "remaining_cards": 3954,
   "conditions_left": 216,
