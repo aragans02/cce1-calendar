@@ -33,20 +33,6 @@
  ],
  "last_plan": [
   {
-   "date": "2026-12-22",
-   "start": "2026-12-22T17:30:00+00:00",
-   "end": "2026-12-22T18:30:00+00:00",
-   "condition": "Multiple myeloma",
-   "division": "Medicine",
-   "cards": 34,
-   "part": "",
-   "kind": "study",
-   "decks": [
-    "1. Specialties::Haematology::Myeloma"
-   ],
-   "extra": ""
-  },
-  {
    "date": "2026-12-23",
    "start": "2026-12-23T17:30:00+00:00",
    "end": "2026-12-23T18:30:00+00:00",
@@ -75,13 +61,27 @@
    "extra": ""
   },
   {
+   "date": "2026-12-24",
+   "start": "2026-12-24T18:35:00+00:00",
+   "end": "2026-12-24T19:35:00+00:00",
+   "condition": "Hepatitis",
+   "division": "Medicine",
+   "cards": 10,
+   "part": "1/3",
+   "kind": "study",
+   "decks": [
+    "2. Medicine::Gastroenterology::Hepatitis"
+   ],
+   "extra": ""
+  },
+  {
    "date": "2026-12-25",
    "start": "2026-12-25T17:30:00+00:00",
    "end": "2026-12-25T18:30:00+00:00",
    "condition": "Hepatitis",
    "division": "Medicine",
-   "cards": 49,
-   "part": "1/2",
+   "cards": 51,
+   "part": "2/3",
    "kind": "study",
    "decks": [
     "2. Medicine::Gastroenterology::Hepatitis"
@@ -94,8 +94,8 @@
    "end": "2026-12-26T18:30:00+00:00",
    "condition": "Hepatitis",
    "division": "Medicine",
-   "cards": 54,
-   "part": "2/2",
+   "cards": 42,
+   "part": "3/3",
    "kind": "study",
    "decks": [
     "2. Medicine::Gastroenterology::Hepatitis"
@@ -103,9 +103,9 @@
    "extra": ""
   },
   {
-   "date": "2026-12-27",
-   "start": "2026-12-27T17:30:00+00:00",
-   "end": "2026-12-27T18:30:00+00:00",
+   "date": "2026-12-26",
+   "start": "2026-12-26T18:35:00+00:00",
+   "end": "2026-12-26T19:35:00+00:00",
    "condition": "Viral gastroenteritis",
    "division": "Medicine",
    "cards": 24,
@@ -118,8 +118,8 @@
   },
   {
    "date": "2026-12-27",
-   "start": "2026-12-27T18:35:00+00:00",
-   "end": "2026-12-27T19:35:00+00:00",
+   "start": "2026-12-27T17:30:00+00:00",
+   "end": "2026-12-27T18:30:00+00:00",
    "condition": "Glandular fever",
    "division": "Medicine",
    "cards": 24,
@@ -131,13 +131,27 @@
    "extra": ""
   },
   {
+   "date": "2026-12-27",
+   "start": "2026-12-27T18:35:00+00:00",
+   "end": "2026-12-27T19:35:00+00:00",
+   "condition": "Poisoning / drug overdose",
+   "division": "Medicine",
+   "cards": 27,
+   "part": "1/4",
+   "kind": "study",
+   "decks": [
+    "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
+   ],
+   "extra": ""
+  },
+  {
    "date": "2026-12-28",
    "start": "2026-12-28T17:30:00+00:00",
    "end": "2026-12-28T18:30:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
-   "cards": 49,
-   "part": "1/3",
+   "cards": 51,
+   "part": "2/4",
    "kind": "study",
    "decks": [
     "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
@@ -150,8 +164,8 @@
    "end": "2026-12-29T18:30:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
-   "cards": 49,
-   "part": "2/3",
+   "cards": 51,
+   "part": "3/4",
    "kind": "study",
    "decks": [
     "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
@@ -164,8 +178,8 @@
    "end": "2026-12-30T18:30:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
-   "cards": 58,
-   "part": "3/3",
+   "cards": 27,
+   "part": "4/4",
    "kind": "study",
    "decks": [
     "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
@@ -173,9 +187,9 @@
    "extra": ""
   },
   {
-   "date": "2026-12-31",
-   "start": "2026-12-31T17:30:00+00:00",
-   "end": "2026-12-31T18:30:00+00:00",
+   "date": "2026-12-30",
+   "start": "2026-12-30T18:35:00+00:00",
+   "end": "2026-12-30T19:35:00+00:00",
    "condition": "Drug / alcohol withdrawal",
    "division": "Medicine",
    "cards": 26,
@@ -188,9 +202,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-01",
-   "start": "2027-01-01T17:30:00+00:00",
-   "end": "2027-01-01T18:30:00+00:00",
+   "date": "2026-12-31",
+   "start": "2026-12-31T17:30:00+00:00",
+   "end": "2026-12-31T18:30:00+00:00",
    "condition": "Allergic disorders",
    "division": "Medicine",
    "cards": 41,
@@ -203,12 +217,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-02",
-   "start": "2027-01-02T17:30:00+00:00",
-   "end": "2027-01-02T18:30:00+00:00",
+   "date": "2026-12-31",
+   "start": "2026-12-31T18:35:00+00:00",
+   "end": "2026-12-31T19:35:00+00:00",
    "condition": "Electrolyte abnormalities",
    "division": "Medicine",
-   "cards": 49,
+   "cards": 10,
    "part": "1/2",
    "kind": "study",
    "decks": [
@@ -219,12 +233,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-03",
-   "start": "2027-01-03T17:30:00+00:00",
-   "end": "2027-01-03T18:30:00+00:00",
+   "date": "2027-01-01",
+   "start": "2027-01-01T17:30:00+00:00",
+   "end": "2027-01-01T18:30:00+00:00",
    "condition": "Electrolyte abnormalities",
    "division": "Medicine",
-   "cards": 17,
+   "cards": 56,
    "part": "2/2",
    "kind": "study",
    "decks": [
@@ -235,9 +249,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-03",
-   "start": "2027-01-03T18:35:00+00:00",
-   "end": "2027-01-03T19:35:00+00:00",
+   "date": "2027-01-02",
+   "start": "2027-01-02T17:30:00+00:00",
+   "end": "2027-01-02T18:30:00+00:00",
    "condition": "Guillain-Barré syndrome",
    "division": "Medicine",
    "cards": 33,
@@ -249,9 +263,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-04",
-   "start": "2027-01-04T17:30:00+00:00",
-   "end": "2027-01-04T18:30:00+00:00",
+   "date": "2027-01-02",
+   "start": "2027-01-02T18:35:00+00:00",
+   "end": "2027-01-02T19:35:00+00:00",
    "condition": "Sepsis",
    "division": "Medicine",
    "cards": 30,
@@ -264,57 +278,41 @@
    "extra": ""
   },
   {
+   "date": "2027-01-03",
+   "start": "2027-01-03T17:30:00+00:00",
+   "end": "2027-01-03T18:30:00+00:00",
+   "condition": "Fever of unknown origin",
+   "division": "Medicine",
+   "cards": 51,
+   "part": "1/2",
+   "kind": "study",
+   "decks": [
+    "2. Medicine::Cardiology::Infective Endocarditis",
+    "2. Medicine::Respiratory::Tuberculosis",
+    "1. Specialties::Haematology::Lymphoma"
+   ],
+   "extra": ""
+  },
+  {
+   "date": "2027-01-04",
+   "start": "2027-01-04T17:30:00+00:00",
+   "end": "2027-01-04T18:30:00+00:00",
+   "condition": "Fever of unknown origin",
+   "division": "Medicine",
+   "cards": 42,
+   "part": "2/2",
+   "kind": "study",
+   "decks": [
+    "2. Medicine::Cardiology::Infective Endocarditis",
+    "2. Medicine::Respiratory::Tuberculosis",
+    "1. Specialties::Haematology::Lymphoma"
+   ],
+   "extra": ""
+  },
+  {
    "date": "2027-01-04",
    "start": "2027-01-04T18:35:00+00:00",
    "end": "2027-01-04T19:35:00+00:00",
-   "condition": "Fever of unknown origin",
-   "division": "Medicine",
-   "cards": 19,
-   "part": "1/3",
-   "kind": "study",
-   "decks": [
-    "2. Medicine::Cardiology::Infective Endocarditis",
-    "2. Medicine::Respiratory::Tuberculosis",
-    "1. Specialties::Haematology::Lymphoma"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-01-05",
-   "start": "2027-01-05T17:30:00+00:00",
-   "end": "2027-01-05T18:30:00+00:00",
-   "condition": "Fever of unknown origin",
-   "division": "Medicine",
-   "cards": 49,
-   "part": "2/3",
-   "kind": "study",
-   "decks": [
-    "2. Medicine::Cardiology::Infective Endocarditis",
-    "2. Medicine::Respiratory::Tuberculosis",
-    "1. Specialties::Haematology::Lymphoma"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-01-06",
-   "start": "2027-01-06T17:30:00+00:00",
-   "end": "2027-01-06T18:30:00+00:00",
-   "condition": "Fever of unknown origin",
-   "division": "Medicine",
-   "cards": 25,
-   "part": "3/3",
-   "kind": "study",
-   "decks": [
-    "2. Medicine::Cardiology::Infective Endocarditis",
-    "2. Medicine::Respiratory::Tuberculosis",
-    "1. Specialties::Haematology::Lymphoma"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-01-06",
-   "start": "2027-01-06T18:35:00+00:00",
-   "end": "2027-01-06T19:35:00+00:00",
    "condition": "Peritonsillar cellulitis / abscess (quinsy)",
    "division": "Medicine",
    "cards": 25,
@@ -326,9 +324,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-07",
-   "start": "2027-01-07T17:30:00+00:00",
-   "end": "2027-01-07T18:30:00+00:00",
+   "date": "2027-01-05",
+   "start": "2027-01-05T17:30:00+00:00",
+   "end": "2027-01-05T18:30:00+00:00",
    "condition": "Rhinosinusitis",
    "division": "Medicine",
    "cards": 25,
@@ -340,9 +338,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-07",
-   "start": "2027-01-07T18:35:00+00:00",
-   "end": "2027-01-07T19:35:00+00:00",
+   "date": "2027-01-05",
+   "start": "2027-01-05T18:35:00+00:00",
+   "end": "2027-01-05T19:35:00+00:00",
    "condition": "Adverse drug effects",
    "division": "Medicine",
    "cards": 0,
@@ -355,9 +353,9 @@
    "extra": "Covered by: Poisoning / drug overdose"
   },
   {
-   "date": "2027-01-07",
-   "start": "2027-01-07T19:40:00+00:00",
-   "end": "2027-01-07T20:40:00+00:00",
+   "date": "2027-01-05",
+   "start": "2027-01-05T19:40:00+00:00",
+   "end": "2027-01-05T20:40:00+00:00",
    "condition": "Respiratory arrest",
    "division": "Medicine",
    "cards": 27,
@@ -370,9 +368,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-08",
-   "start": "2027-01-08T17:30:00+00:00",
-   "end": "2027-01-08T18:30:00+00:00",
+   "date": "2027-01-06",
+   "start": "2027-01-06T17:30:00+00:00",
+   "end": "2027-01-06T18:30:00+00:00",
    "condition": "Trauma",
    "division": "Medicine",
    "cards": 30,
@@ -385,9 +383,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-08",
-   "start": "2027-01-08T18:35:00+00:00",
-   "end": "2027-01-08T19:35:00+00:00",
+   "date": "2027-01-06",
+   "start": "2027-01-06T18:35:00+00:00",
+   "end": "2027-01-06T19:35:00+00:00",
    "condition": "ARDS",
    "division": "Medicine",
    "cards": 0,
@@ -399,9 +397,9 @@
    "extra": "Covered by: Respiratory arrest"
   },
   {
-   "date": "2027-01-08",
-   "start": "2027-01-08T19:40:00+00:00",
-   "end": "2027-01-08T20:40:00+00:00",
+   "date": "2027-01-06",
+   "start": "2027-01-06T19:40:00+00:00",
+   "end": "2027-01-06T20:40:00+00:00",
    "condition": "Baker's cyst",
    "division": "Medicine",
    "cards": 33,
@@ -414,9 +412,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-09",
-   "start": "2027-01-09T17:30:00+00:00",
-   "end": "2027-01-09T18:30:00+00:00",
+   "date": "2027-01-07",
+   "start": "2027-01-07T17:30:00+00:00",
+   "end": "2027-01-07T18:30:00+00:00",
    "condition": "Lymphoedema",
    "division": "Medicine",
    "cards": 30,
@@ -428,9 +426,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-09",
-   "start": "2027-01-09T18:35:00+00:00",
-   "end": "2027-01-09T19:35:00+00:00",
+   "date": "2027-01-07",
+   "start": "2027-01-07T18:35:00+00:00",
+   "end": "2027-01-07T19:35:00+00:00",
    "condition": "Obesity",
    "division": "Medicine",
    "cards": 27,
@@ -443,9 +441,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-10",
-   "start": "2027-01-10T17:30:00+00:00",
-   "end": "2027-01-10T18:30:00+00:00",
+   "date": "2027-01-08",
+   "start": "2027-01-08T17:30:00+00:00",
+   "end": "2027-01-08T18:30:00+00:00",
    "condition": "Anal fissure",
    "division": "Surgery",
    "cards": 23,
@@ -457,9 +455,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-10",
-   "start": "2027-01-10T18:35:00+00:00",
-   "end": "2027-01-10T19:35:00+00:00",
+   "date": "2027-01-08",
+   "start": "2027-01-08T18:35:00+00:00",
+   "end": "2027-01-08T19:35:00+00:00",
    "condition": "Constipation",
    "division": "Surgery",
    "cards": 25,
@@ -472,9 +470,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-11",
-   "start": "2027-01-11T17:30:00+00:00",
-   "end": "2027-01-11T18:30:00+00:00",
+   "date": "2027-01-09",
+   "start": "2027-01-09T17:30:00+00:00",
+   "end": "2027-01-09T18:30:00+00:00",
    "condition": "Ectopic pregnancy",
    "division": "Surgery",
    "cards": 35,
@@ -486,9 +484,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-12",
-   "start": "2027-01-12T17:30:00+00:00",
-   "end": "2027-01-12T18:30:00+00:00",
+   "date": "2027-01-09",
+   "start": "2027-01-09T18:35:00+00:00",
+   "end": "2027-01-09T19:35:00+00:00",
    "condition": "Breast cancer",
    "division": "Surgery",
    "cards": 32,
@@ -500,9 +498,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-12",
-   "start": "2027-01-12T18:35:00+00:00",
-   "end": "2027-01-12T19:35:00+00:00",
+   "date": "2027-01-10",
+   "start": "2027-01-10T17:30:00+00:00",
+   "end": "2027-01-10T18:30:00+00:00",
    "condition": "Fibroadenoma",
    "division": "Surgery",
    "cards": 15,
@@ -514,9 +512,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-12",
-   "start": "2027-01-12T19:40:00+00:00",
-   "end": "2027-01-12T20:40:00+00:00",
+   "date": "2027-01-10",
+   "start": "2027-01-10T18:35:00+00:00",
+   "end": "2027-01-10T19:35:00+00:00",
    "condition": "Fibrocystic change / breast cysts",
    "division": "Surgery",
    "cards": 16,
@@ -528,9 +526,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-13",
-   "start": "2027-01-13T17:30:00+00:00",
-   "end": "2027-01-13T18:30:00+00:00",
+   "date": "2027-01-10",
+   "start": "2027-01-10T19:40:00+00:00",
+   "end": "2027-01-10T20:40:00+00:00",
    "condition": "Breast abscess / mastitis",
    "division": "Surgery",
    "cards": 13,
@@ -543,13 +541,13 @@
    "extra": ""
   },
   {
-   "date": "2027-01-13",
-   "start": "2027-01-13T18:35:00+00:00",
-   "end": "2027-01-13T19:35:00+00:00",
+   "date": "2027-01-11",
+   "start": "2027-01-11T17:30:00+00:00",
+   "end": "2027-01-11T18:30:00+00:00",
    "condition": "Urinary tract calculi",
    "division": "Surgery",
-   "cards": 36,
-   "part": "1/2",
+   "cards": 67,
+   "part": "",
    "kind": "study",
    "decks": [
     "3. Surgery::Urology::Urinary Tract Calculi (Stones)"
@@ -557,23 +555,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-14",
-   "start": "2027-01-14T17:30:00+00:00",
-   "end": "2027-01-14T18:30:00+00:00",
-   "condition": "Urinary tract calculi",
-   "division": "Surgery",
-   "cards": 31,
-   "part": "2/2",
-   "kind": "study",
-   "decks": [
-    "3. Surgery::Urology::Urinary Tract Calculi (Stones)"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-01-14",
-   "start": "2027-01-14T18:35:00+00:00",
-   "end": "2027-01-14T19:35:00+00:00",
+   "date": "2027-01-12",
+   "start": "2027-01-12T17:30:00+00:00",
+   "end": "2027-01-12T18:30:00+00:00",
    "condition": "Bladder cancer",
    "division": "Surgery",
    "cards": 33,
@@ -585,9 +569,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-15",
-   "start": "2027-01-15T17:30:00+00:00",
-   "end": "2027-01-15T18:30:00+00:00",
+   "date": "2027-01-12",
+   "start": "2027-01-12T18:35:00+00:00",
+   "end": "2027-01-12T19:35:00+00:00",
    "condition": "Testicular cancer",
    "division": "Surgery",
    "cards": 11,
@@ -599,9 +583,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-15",
-   "start": "2027-01-15T18:35:00+00:00",
-   "end": "2027-01-15T19:35:00+00:00",
+   "date": "2027-01-12",
+   "start": "2027-01-12T19:40:00+00:00",
+   "end": "2027-01-12T20:40:00+00:00",
    "condition": "Epididymo-orchitis",
    "division": "Surgery",
    "cards": 21,
@@ -613,13 +597,13 @@
    "extra": ""
   },
   {
-   "date": "2027-01-15",
-   "start": "2027-01-15T19:40:00+00:00",
-   "end": "2027-01-15T20:40:00+00:00",
+   "date": "2027-01-13",
+   "start": "2027-01-13T17:30:00+00:00",
+   "end": "2027-01-13T18:30:00+00:00",
    "condition": "Hernias",
    "division": "Surgery",
-   "cards": 17,
-   "part": "1/2",
+   "cards": 61,
+   "part": "",
    "kind": "study",
    "decks": [
     "3. Surgery::General Surgery::Hernias"
@@ -627,23 +611,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-16",
-   "start": "2027-01-16T17:30:00+00:00",
-   "end": "2027-01-16T18:30:00+00:00",
-   "condition": "Hernias",
-   "division": "Surgery",
-   "cards": 44,
-   "part": "2/2",
-   "kind": "study",
-   "decks": [
-    "3. Surgery::General Surgery::Hernias"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-01-16",
-   "start": "2027-01-16T18:35:00+00:00",
-   "end": "2027-01-16T19:35:00+00:00",
+   "date": "2027-01-14",
+   "start": "2027-01-14T17:30:00+00:00",
+   "end": "2027-01-14T18:30:00+00:00",
    "condition": "Collagen vascular disorders (SLE, RA)",
    "division": "Surgery",
    "cards": 0,
@@ -656,12 +626,12 @@
    "extra": "Covered by: Rheumatoid arthritis, Systemic lupus erythematosus"
   },
   {
-   "date": "2027-01-17",
-   "start": "2027-01-17T17:30:00+00:00",
-   "end": "2027-01-17T18:30:00+00:00",
+   "date": "2027-01-14",
+   "start": "2027-01-14T18:35:00+00:00",
+   "end": "2027-01-14T19:35:00+00:00",
    "condition": "Lower limb soft tissue injury",
    "division": "Surgery",
-   "cards": 49,
+   "cards": 51,
    "part": "1/2",
    "kind": "study",
    "decks": [
@@ -670,12 +640,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-18",
-   "start": "2027-01-18T17:30:00+00:00",
-   "end": "2027-01-18T18:30:00+00:00",
+   "date": "2027-01-15",
+   "start": "2027-01-15T17:30:00+00:00",
+   "end": "2027-01-15T18:30:00+00:00",
    "condition": "Lower limb soft tissue injury",
    "division": "Surgery",
-   "cards": 39,
+   "cards": 37,
    "part": "2/2",
    "kind": "study",
    "decks": [
@@ -684,9 +654,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-18",
-   "start": "2027-01-18T18:35:00+00:00",
-   "end": "2027-01-18T19:35:00+00:00",
+   "date": "2027-01-15",
+   "start": "2027-01-15T18:35:00+00:00",
+   "end": "2027-01-15T19:35:00+00:00",
    "condition": "ACL rupture",
    "division": "Surgery",
    "cards": 0,
@@ -698,9 +668,9 @@
    "extra": "Covered by: Lower limb soft tissue injury"
   },
   {
-   "date": "2027-01-18",
-   "start": "2027-01-18T19:40:00+00:00",
-   "end": "2027-01-18T20:40:00+00:00",
+   "date": "2027-01-15",
+   "start": "2027-01-15T19:40:00+00:00",
+   "end": "2027-01-15T20:40:00+00:00",
    "condition": "Ankle sprain",
    "division": "Surgery",
    "cards": 0,
@@ -712,9 +682,9 @@
    "extra": "Covered by: Lower limb soft tissue injury"
   },
   {
-   "date": "2027-01-19",
-   "start": "2027-01-19T17:30:00+00:00",
-   "end": "2027-01-19T18:30:00+00:00",
+   "date": "2027-01-16",
+   "start": "2027-01-16T17:30:00+00:00",
+   "end": "2027-01-16T18:30:00+00:00",
    "condition": "Rotator cuff injury",
    "division": "Surgery",
    "cards": 40,
@@ -726,9 +696,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-19",
-   "start": "2027-01-19T18:35:00+00:00",
-   "end": "2027-01-19T19:35:00+00:00",
+   "date": "2027-01-16",
+   "start": "2027-01-16T18:35:00+00:00",
+   "end": "2027-01-16T19:35:00+00:00",
    "condition": "Frozen shoulder",
    "division": "Surgery",
    "cards": 15,
@@ -740,9 +710,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-20",
-   "start": "2027-01-20T17:30:00+00:00",
-   "end": "2027-01-20T18:30:00+00:00",
+   "date": "2027-01-17",
+   "start": "2027-01-17T17:30:00+00:00",
+   "end": "2027-01-17T18:30:00+00:00",
    "condition": "Lower limb fracture",
    "division": "Surgery",
    "cards": 42,
@@ -755,9 +725,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-20",
-   "start": "2027-01-20T18:35:00+00:00",
-   "end": "2027-01-20T19:35:00+00:00",
+   "date": "2027-01-17",
+   "start": "2027-01-17T18:35:00+00:00",
+   "end": "2027-01-17T19:35:00+00:00",
    "condition": "Neck of femur fracture",
    "division": "Surgery",
    "cards": 0,
@@ -769,9 +739,9 @@
    "extra": "Covered by: Lower limb fracture"
   },
   {
-   "date": "2027-01-20",
-   "start": "2027-01-20T19:40:00+00:00",
-   "end": "2027-01-20T20:40:00+00:00",
+   "date": "2027-01-17",
+   "start": "2027-01-17T19:40:00+00:00",
+   "end": "2027-01-17T20:40:00+00:00",
    "condition": "Fibular fracture",
    "division": "Surgery",
    "cards": 0,
@@ -783,9 +753,9 @@
    "extra": "Covered by: Lower limb fracture"
   },
   {
-   "date": "2027-01-20",
-   "start": "2027-01-20T20:45:00+00:00",
-   "end": "2027-01-20T21:45:00+00:00",
+   "date": "2027-01-17",
+   "start": "2027-01-17T20:45:00+00:00",
+   "end": "2027-01-17T21:45:00+00:00",
    "condition": "Supracondylar elbow fracture",
    "division": "Surgery",
    "cards": 20,
@@ -797,9 +767,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-21",
-   "start": "2027-01-21T17:30:00+00:00",
-   "end": "2027-01-21T18:30:00+00:00",
+   "date": "2027-01-18",
+   "start": "2027-01-18T17:30:00+00:00",
+   "end": "2027-01-18T18:30:00+00:00",
    "condition": "Compartment syndrome",
    "division": "Surgery",
    "cards": 20,
@@ -811,12 +781,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-21",
-   "start": "2027-01-21T18:35:00+00:00",
-   "end": "2027-01-21T19:35:00+00:00",
+   "date": "2027-01-18",
+   "start": "2027-01-18T18:35:00+00:00",
+   "end": "2027-01-18T19:35:00+00:00",
    "condition": "Spinal cord compression",
    "division": "Surgery",
-   "cards": 29,
+   "cards": 31,
    "part": "1/2",
    "kind": "study",
    "decks": [
@@ -827,12 +797,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-22",
-   "start": "2027-01-22T17:30:00+00:00",
-   "end": "2027-01-22T18:30:00+00:00",
+   "date": "2027-01-19",
+   "start": "2027-01-19T17:30:00+00:00",
+   "end": "2027-01-19T18:30:00+00:00",
    "condition": "Spinal cord compression",
    "division": "Surgery",
-   "cards": 28,
+   "cards": 26,
    "part": "2/2",
    "kind": "study",
    "decks": [
@@ -843,9 +813,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-22",
-   "start": "2027-01-22T18:35:00+00:00",
-   "end": "2027-01-22T19:35:00+00:00",
+   "date": "2027-01-19",
+   "start": "2027-01-19T18:35:00+00:00",
+   "end": "2027-01-19T19:35:00+00:00",
    "condition": "Disc herniation / sciatica",
    "division": "Surgery",
    "cards": 0,
@@ -857,9 +827,9 @@
    "extra": "Covered by: Spinal cord compression"
   },
   {
-   "date": "2027-01-22",
-   "start": "2027-01-22T19:40:00+00:00",
-   "end": "2027-01-22T20:40:00+00:00",
+   "date": "2027-01-19",
+   "start": "2027-01-19T19:40:00+00:00",
+   "end": "2027-01-19T20:40:00+00:00",
    "condition": "Radiculopathies",
    "division": "Surgery",
    "cards": 35,
@@ -871,9 +841,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-23",
-   "start": "2027-01-23T17:30:00+00:00",
-   "end": "2027-01-23T18:30:00+00:00",
+   "date": "2027-01-20",
+   "start": "2027-01-20T17:30:00+00:00",
+   "end": "2027-01-20T18:30:00+00:00",
    "condition": "Cervical radiculopathy",
    "division": "Surgery",
    "cards": 0,
@@ -885,9 +855,9 @@
    "extra": "Covered by: Radiculopathies"
   },
   {
-   "date": "2027-01-23",
-   "start": "2027-01-23T18:35:00+00:00",
-   "end": "2027-01-23T19:35:00+00:00",
+   "date": "2027-01-20",
+   "start": "2027-01-20T18:35:00+00:00",
+   "end": "2027-01-20T19:35:00+00:00",
    "condition": "Spinal fracture",
    "division": "Surgery",
    "cards": 0,
@@ -899,13 +869,13 @@
    "extra": "Covered by: Trauma"
   },
   {
-   "date": "2027-01-23",
-   "start": "2027-01-23T19:40:00+00:00",
-   "end": "2027-01-23T20:40:00+00:00",
+   "date": "2027-01-20",
+   "start": "2027-01-20T19:40:00+00:00",
+   "end": "2027-01-20T20:40:00+00:00",
    "condition": "Spinal cord injury",
    "division": "Surgery",
-   "cards": 49,
-   "part": "1/2",
+   "cards": 67,
+   "part": "",
    "kind": "study",
    "decks": [
     "3. Surgery::Neurosurgery::Spinal Cord Injury"
@@ -913,23 +883,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-24",
-   "start": "2027-01-24T17:30:00+00:00",
-   "end": "2027-01-24T18:30:00+00:00",
-   "condition": "Spinal cord injury",
-   "division": "Surgery",
-   "cards": 18,
-   "part": "2/2",
-   "kind": "study",
-   "decks": [
-    "3. Surgery::Neurosurgery::Spinal Cord Injury"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-01-24",
-   "start": "2027-01-24T18:35:00+00:00",
-   "end": "2027-01-24T19:35:00+00:00",
+   "date": "2027-01-21",
+   "start": "2027-01-21T17:30:00+00:00",
+   "end": "2027-01-21T18:30:00+00:00",
    "condition": "Myasthenia gravis",
    "division": "Surgery",
    "cards": 33,
@@ -941,9 +897,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-25",
-   "start": "2027-01-25T17:30:00+00:00",
-   "end": "2027-01-25T18:30:00+00:00",
+   "date": "2027-01-21",
+   "start": "2027-01-21T18:35:00+00:00",
+   "end": "2027-01-21T19:35:00+00:00",
    "condition": "Retinal detachment",
    "division": "Surgery",
    "cards": 22,
@@ -955,9 +911,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-25",
-   "start": "2027-01-25T18:35:00+00:00",
-   "end": "2027-01-25T19:35:00+00:00",
+   "date": "2027-01-22",
+   "start": "2027-01-22T17:30:00+00:00",
+   "end": "2027-01-22T18:30:00+00:00",
    "condition": "Glaucoma (open and closed angle)",
    "division": "Surgery",
    "cards": 43,
@@ -969,9 +925,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-26",
-   "start": "2027-01-26T17:30:00+00:00",
-   "end": "2027-01-26T18:30:00+00:00",
+   "date": "2027-01-22",
+   "start": "2027-01-22T18:35:00+00:00",
+   "end": "2027-01-22T19:35:00+00:00",
    "condition": "Ocular hypertension",
    "division": "Surgery",
    "cards": 0,
@@ -983,9 +939,9 @@
    "extra": "Covered by: Glaucoma (open and closed angle)"
   },
   {
-   "date": "2027-01-26",
-   "start": "2027-01-26T18:35:00+00:00",
-   "end": "2027-01-26T19:35:00+00:00",
+   "date": "2027-01-22",
+   "start": "2027-01-22T19:40:00+00:00",
+   "end": "2027-01-22T20:40:00+00:00",
    "condition": "Acute iritis (anterior uveitis)",
    "division": "Surgery",
    "cards": 20,
@@ -997,9 +953,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-26",
-   "start": "2027-01-26T19:40:00+00:00",
-   "end": "2027-01-26T20:40:00+00:00",
+   "date": "2027-01-23",
+   "start": "2027-01-23T17:30:00+00:00",
+   "end": "2027-01-23T18:30:00+00:00",
    "condition": "Conjunctivitis",
    "division": "Surgery",
    "cards": 22,
@@ -1011,9 +967,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-26",
-   "start": "2027-01-26T20:45:00+00:00",
-   "end": "2027-01-26T21:45:00+00:00",
+   "date": "2027-01-23",
+   "start": "2027-01-23T18:35:00+00:00",
+   "end": "2027-01-23T19:35:00+00:00",
    "condition": "Allergic conjunctivitis",
    "division": "Surgery",
    "cards": 0,
@@ -1025,9 +981,9 @@
    "extra": "Covered by: Conjunctivitis"
   },
   {
-   "date": "2027-01-26",
-   "start": "2027-01-26T21:50:00+00:00",
-   "end": "2027-01-26T22:50:00+00:00",
+   "date": "2027-01-23",
+   "start": "2027-01-23T19:40:00+00:00",
+   "end": "2027-01-23T20:40:00+00:00",
    "condition": "Herpetic eye disease",
    "division": "Surgery",
    "cards": 9,
@@ -1039,9 +995,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-27",
-   "start": "2027-01-27T17:30:00+00:00",
-   "end": "2027-01-27T18:30:00+00:00",
+   "date": "2027-01-23",
+   "start": "2027-01-23T20:45:00+00:00",
+   "end": "2027-01-23T21:45:00+00:00",
    "condition": "Optic neuritis",
    "division": "Surgery",
    "cards": 14,
@@ -1053,9 +1009,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-27",
-   "start": "2027-01-27T18:35:00+00:00",
-   "end": "2027-01-27T19:35:00+00:00",
+   "date": "2027-01-24",
+   "start": "2027-01-24T17:30:00+00:00",
+   "end": "2027-01-24T18:30:00+00:00",
    "condition": "Otitis media",
    "division": "Surgery",
    "cards": 35,
@@ -1067,9 +1023,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-28",
-   "start": "2027-01-28T17:30:00+00:00",
-   "end": "2027-01-28T18:30:00+00:00",
+   "date": "2027-01-24",
+   "start": "2027-01-24T18:35:00+00:00",
+   "end": "2027-01-24T19:35:00+00:00",
    "condition": "Otitis externa",
    "division": "Surgery",
    "cards": 30,
@@ -1081,9 +1037,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-28",
-   "start": "2027-01-28T18:35:00+00:00",
-   "end": "2027-01-28T19:35:00+00:00",
+   "date": "2027-01-25",
+   "start": "2027-01-25T17:30:00+00:00",
+   "end": "2027-01-25T18:30:00+00:00",
    "condition": "Tonsillitis",
    "division": "Surgery",
    "cards": 0,
@@ -1095,9 +1051,9 @@
    "extra": "Covered by: Peritonsillar cellulitis / abscess (quinsy)"
   },
   {
-   "date": "2027-01-28",
-   "start": "2027-01-28T19:40:00+00:00",
-   "end": "2027-01-28T20:40:00+00:00",
+   "date": "2027-01-25",
+   "start": "2027-01-25T18:35:00+00:00",
+   "end": "2027-01-25T19:35:00+00:00",
    "condition": "Acoustic neuroma / CPA tumour",
    "division": "Surgery",
    "cards": 19,
@@ -1109,12 +1065,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-29",
-   "start": "2027-01-29T17:30:00+00:00",
-   "end": "2027-01-29T18:30:00+00:00",
+   "date": "2027-01-25",
+   "start": "2027-01-25T19:40:00+00:00",
+   "end": "2027-01-25T20:40:00+00:00",
    "condition": "Leukaemia",
    "division": "Surgery",
-   "cards": 49,
+   "cards": 32,
    "part": "1/3",
    "kind": "study",
    "decks": [
@@ -1124,12 +1080,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-30",
-   "start": "2027-01-30T17:30:00+00:00",
-   "end": "2027-01-30T18:30:00+00:00",
+   "date": "2027-01-26",
+   "start": "2027-01-26T17:30:00+00:00",
+   "end": "2027-01-26T18:30:00+00:00",
    "condition": "Leukaemia",
    "division": "Surgery",
-   "cards": 49,
+   "cards": 51,
    "part": "2/3",
    "kind": "study",
    "decks": [
@@ -1139,12 +1095,12 @@
    "extra": ""
   },
   {
-   "date": "2027-01-31",
-   "start": "2027-01-31T17:30:00+00:00",
-   "end": "2027-01-31T18:30:00+00:00",
+   "date": "2027-01-27",
+   "start": "2027-01-27T17:30:00+00:00",
+   "end": "2027-01-27T18:30:00+00:00",
    "condition": "Leukaemia",
    "division": "Surgery",
-   "cards": 21,
+   "cards": 36,
    "part": "3/3",
    "kind": "study",
    "decks": [
@@ -1154,9 +1110,9 @@
    "extra": ""
   },
   {
-   "date": "2027-01-31",
-   "start": "2027-01-31T18:35:00+00:00",
-   "end": "2027-01-31T19:35:00+00:00",
+   "date": "2027-01-27",
+   "start": "2027-01-27T18:35:00+00:00",
+   "end": "2027-01-27T19:35:00+00:00",
    "condition": "Cervical lymphadenopathy",
    "division": "Surgery",
    "cards": 0,
@@ -1168,9 +1124,9 @@
    "extra": "Covered by: Fever of unknown origin"
   },
   {
-   "date": "2027-01-31",
-   "start": "2027-01-31T19:40:00+00:00",
-   "end": "2027-01-31T20:40:00+00:00",
+   "date": "2027-01-28",
+   "start": "2027-01-28T17:30:00+00:00",
+   "end": "2027-01-28T18:30:00+00:00",
    "condition": "Salivary gland disease",
    "division": "Surgery",
    "cards": 33,
@@ -1182,9 +1138,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-01",
-   "start": "2027-02-01T17:30:00+00:00",
-   "end": "2027-02-01T18:30:00+00:00",
+   "date": "2027-01-28",
+   "start": "2027-01-28T18:35:00+00:00",
+   "end": "2027-01-28T19:35:00+00:00",
    "condition": "Anaphylaxis",
    "division": "Surgery",
    "cards": 0,
@@ -1196,9 +1152,9 @@
    "extra": "Covered by: Allergic disorders"
   },
   {
-   "date": "2027-02-01",
-   "start": "2027-02-01T18:35:00+00:00",
-   "end": "2027-02-01T19:35:00+00:00",
+   "date": "2027-01-28",
+   "start": "2027-01-28T19:40:00+00:00",
+   "end": "2027-01-28T20:40:00+00:00",
    "condition": "Respiratory failure",
    "division": "Surgery",
    "cards": 0,
@@ -1210,13 +1166,13 @@
    "extra": "Covered by: Respiratory arrest"
   },
   {
-   "date": "2027-02-01",
-   "start": "2027-02-01T19:40:00+00:00",
-   "end": "2027-02-01T20:40:00+00:00",
+   "date": "2027-01-28",
+   "start": "2027-01-28T20:45:00+00:00",
+   "end": "2027-01-28T21:45:00+00:00",
    "condition": "Substance use / adverse drug effects",
    "division": "Surgery",
-   "cards": 57,
-   "part": "",
+   "cards": 18,
+   "part": "1/2",
    "kind": "study",
    "decks": [
     "1. Specialties::Mental Health::Substance Use Disorder"
@@ -1224,9 +1180,23 @@
    "extra": ""
   },
   {
-   "date": "2027-02-02",
-   "start": "2027-02-02T17:30:00+00:00",
-   "end": "2027-02-02T18:30:00+00:00",
+   "date": "2027-01-29",
+   "start": "2027-01-29T17:30:00+00:00",
+   "end": "2027-01-29T18:30:00+00:00",
+   "condition": "Substance use / adverse drug effects",
+   "division": "Surgery",
+   "cards": 39,
+   "part": "2/2",
+   "kind": "study",
+   "decks": [
+    "1. Specialties::Mental Health::Substance Use Disorder"
+   ],
+   "extra": ""
+  },
+  {
+   "date": "2027-01-29",
+   "start": "2027-01-29T18:35:00+00:00",
+   "end": "2027-01-29T19:35:00+00:00",
    "condition": "Fat necrosis",
    "division": "Surgery",
    "cards": 0,
@@ -1238,9 +1208,9 @@
    "extra": "Covered by: Breast cancer"
   },
   {
-   "date": "2027-02-02",
-   "start": "2027-02-02T18:35:00+00:00",
-   "end": "2027-02-02T19:35:00+00:00",
+   "date": "2027-01-29",
+   "start": "2027-01-29T19:40:00+00:00",
+   "end": "2027-01-29T20:40:00+00:00",
    "condition": "Lipoma / epidermoid cyst",
    "division": "Surgery",
    "cards": 14,
@@ -1253,9 +1223,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-02",
-   "start": "2027-02-02T19:40:00+00:00",
-   "end": "2027-02-02T20:40:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-30T17:30:00+00:00",
+   "end": "2027-01-30T18:30:00+00:00",
    "condition": "Hydrocoele",
    "division": "Surgery",
    "cards": 0,
@@ -1268,9 +1238,9 @@
    "extra": "Covered by: Hernias, Testicular cancer"
   },
   {
-   "date": "2027-02-02",
-   "start": "2027-02-02T20:45:00+00:00",
-   "end": "2027-02-02T21:45:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-30T18:35:00+00:00",
+   "end": "2027-01-30T19:35:00+00:00",
    "condition": "Varicocoele",
    "division": "Surgery",
    "cards": 0,
@@ -1283,9 +1253,9 @@
    "extra": "Covered by: Epididymo-orchitis, Testicular cancer"
   },
   {
-   "date": "2027-02-02",
-   "start": "2027-02-02T21:50:00+00:00",
-   "end": "2027-02-02T22:50:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-30T19:40:00+00:00",
+   "end": "2027-01-30T20:40:00+00:00",
    "condition": "ACJ dislocation",
    "division": "Surgery",
    "cards": 36,
@@ -1298,9 +1268,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-03",
-   "start": "2027-02-03T17:30:00+00:00",
-   "end": "2027-02-03T18:30:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-30T20:45:00+00:00",
+   "end": "2027-01-30T21:45:00+00:00",
    "condition": "Hip dislocation",
    "division": "Surgery",
    "cards": 0,
@@ -1313,9 +1283,9 @@
    "extra": "Covered by: ACJ dislocation, Lower limb fracture"
   },
   {
-   "date": "2027-02-03",
-   "start": "2027-02-03T18:35:00+00:00",
-   "end": "2027-02-03T19:35:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-30T21:50:00+00:00",
+   "end": "2027-01-30T22:50:00+00:00",
    "condition": "Carpal tunnel syndrome",
    "division": "Surgery",
    "cards": 0,
@@ -1327,9 +1297,9 @@
    "extra": "Covered by: Radiculopathies"
   },
   {
-   "date": "2027-02-03",
-   "start": "2027-02-03T19:40:00+00:00",
-   "end": "2027-02-03T20:40:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-30T22:55:00+00:00",
+   "end": "2027-01-30T23:55:00+00:00",
    "condition": "Common peroneal nerve injury",
    "division": "Surgery",
    "cards": 0,
@@ -1341,9 +1311,9 @@
    "extra": "Covered by: Radiculopathies"
   },
   {
-   "date": "2027-02-03",
-   "start": "2027-02-03T20:45:00+00:00",
-   "end": "2027-02-03T21:45:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-31T00:00:00+00:00",
+   "end": "2027-01-31T01:00:00+00:00",
    "condition": "Corneal abrasion",
    "division": "Surgery",
    "cards": 0,
@@ -1355,9 +1325,9 @@
    "extra": "Covered by: Herpetic eye disease"
   },
   {
-   "date": "2027-02-03",
-   "start": "2027-02-03T21:50:00+00:00",
-   "end": "2027-02-03T22:50:00+00:00",
+   "date": "2027-01-30",
+   "start": "2027-01-31T01:05:00+00:00",
+   "end": "2027-01-31T02:05:00+00:00",
    "condition": "Retinal haemorrhage",
    "division": "Surgery",
    "cards": 31,
@@ -1369,9 +1339,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-03",
-   "start": "2027-02-03T22:55:00+00:00",
-   "end": "2027-02-03T23:55:00+00:00",
+   "date": "2027-01-31",
+   "start": "2027-01-31T17:30:00+00:00",
+   "end": "2027-01-31T18:30:00+00:00",
    "condition": "Mastoiditis",
    "division": "Surgery",
    "cards": 21,
@@ -1384,9 +1354,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-04T17:30:00+00:00",
-   "end": "2027-02-04T18:30:00+00:00",
+   "date": "2027-01-31",
+   "start": "2027-01-31T18:35:00+00:00",
+   "end": "2027-01-31T19:35:00+00:00",
    "condition": "Cholesteatoma",
    "division": "Surgery",
    "cards": 0,
@@ -1398,9 +1368,9 @@
    "extra": "Covered by: Otitis media"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-04T18:35:00+00:00",
-   "end": "2027-02-04T19:35:00+00:00",
+   "date": "2027-01-31",
+   "start": "2027-01-31T19:40:00+00:00",
+   "end": "2027-01-31T20:40:00+00:00",
    "condition": "Otosclerosis",
    "division": "Surgery",
    "cards": 0,
@@ -1412,9 +1382,9 @@
    "extra": "Covered by: Otitis media"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-04T19:40:00+00:00",
-   "end": "2027-02-04T20:40:00+00:00",
+   "date": "2027-01-31",
+   "start": "2027-01-31T20:45:00+00:00",
+   "end": "2027-01-31T21:45:00+00:00",
    "condition": "Congenital sensorineural hearing loss",
    "division": "Surgery",
    "cards": 30,
@@ -1427,9 +1397,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-04T20:45:00+00:00",
-   "end": "2027-02-04T21:45:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-01T17:30:00+00:00",
+   "end": "2027-02-01T18:30:00+00:00",
    "condition": "Earwax impaction",
    "division": "Surgery",
    "cards": 0,
@@ -1441,9 +1411,9 @@
    "extra": "Covered by: Otitis externa"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-04T21:50:00+00:00",
-   "end": "2027-02-04T22:50:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-01T18:35:00+00:00",
+   "end": "2027-02-01T19:35:00+00:00",
    "condition": "Foreign body (ear / nose)",
    "division": "Surgery",
    "cards": 0,
@@ -1455,9 +1425,9 @@
    "extra": "Covered by: Otitis externa"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-04T22:55:00+00:00",
-   "end": "2027-02-04T23:55:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-01T19:40:00+00:00",
+   "end": "2027-02-01T20:40:00+00:00",
    "condition": "Ototoxic drugs",
    "division": "Surgery",
    "cards": 0,
@@ -1470,9 +1440,9 @@
    "extra": "Covered by: Poisoning / drug overdose"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-05T00:00:00+00:00",
-   "end": "2027-02-05T01:00:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-01T20:45:00+00:00",
+   "end": "2027-02-01T21:45:00+00:00",
    "condition": "Labyrinthitis",
    "division": "Surgery",
    "cards": 0,
@@ -1485,9 +1455,9 @@
    "extra": "Covered by: Acoustic neuroma / CPA tumour"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-05T01:05:00+00:00",
-   "end": "2027-02-05T02:05:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-01T21:50:00+00:00",
+   "end": "2027-02-01T22:50:00+00:00",
    "condition": "Vestibular neuritis",
    "division": "Surgery",
    "cards": 0,
@@ -1500,9 +1470,9 @@
    "extra": "Covered by: Acoustic neuroma / CPA tumour"
   },
   {
-   "date": "2027-02-04",
-   "start": "2027-02-05T02:10:00+00:00",
-   "end": "2027-02-05T03:10:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-01T22:55:00+00:00",
+   "end": "2027-02-01T23:55:00+00:00",
    "condition": "Ramsay Hunt syndrome",
    "division": "Surgery",
    "cards": 19,
@@ -1515,9 +1485,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-05",
-   "start": "2027-02-05T17:30:00+00:00",
-   "end": "2027-02-05T18:30:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-02T00:00:00+00:00",
+   "end": "2027-02-02T01:00:00+00:00",
    "condition": "Referred ear pain (e.g. dental)",
    "division": "Surgery",
    "cards": 0,
@@ -1529,9 +1499,9 @@
    "extra": "Covered by: Otitis media"
   },
   {
-   "date": "2027-02-05",
-   "start": "2027-02-05T18:35:00+00:00",
-   "end": "2027-02-05T19:35:00+00:00",
+   "date": "2027-02-01",
+   "start": "2027-02-02T01:05:00+00:00",
+   "end": "2027-02-02T02:05:00+00:00",
    "condition": "Epistaxis",
    "division": "Surgery",
    "cards": 23,
@@ -1544,9 +1514,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-06",
-   "start": "2027-02-06T17:30:00+00:00",
-   "end": "2027-02-06T18:30:00+00:00",
+   "date": "2027-02-02",
+   "start": "2027-02-02T17:30:00+00:00",
+   "end": "2027-02-02T18:30:00+00:00",
    "condition": "Allergic rhinitis",
    "division": "Surgery",
    "cards": 49,
@@ -1559,9 +1529,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-07",
-   "start": "2027-02-07T17:30:00+00:00",
-   "end": "2027-02-07T18:30:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-03T17:30:00+00:00",
+   "end": "2027-02-03T18:30:00+00:00",
    "condition": "Non-allergic rhinitis",
    "division": "Surgery",
    "cards": 24,
@@ -1574,9 +1544,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-07",
-   "start": "2027-02-07T18:35:00+00:00",
-   "end": "2027-02-07T19:35:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-03T18:35:00+00:00",
+   "end": "2027-02-03T19:35:00+00:00",
    "condition": "Nasal polyps",
    "division": "Surgery",
    "cards": 13,
@@ -1589,9 +1559,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-07",
-   "start": "2027-02-07T19:40:00+00:00",
-   "end": "2027-02-07T20:40:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-03T19:40:00+00:00",
+   "end": "2027-02-03T20:40:00+00:00",
    "condition": "Deviated nasal septum",
    "division": "Surgery",
    "cards": 0,
@@ -1603,9 +1573,9 @@
    "extra": "Covered by: Obesity"
   },
   {
-   "date": "2027-02-07",
-   "start": "2027-02-07T20:45:00+00:00",
-   "end": "2027-02-07T21:45:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-03T20:45:00+00:00",
+   "end": "2027-02-03T21:45:00+00:00",
    "condition": "Laryngitis",
    "division": "Surgery",
    "cards": 10,
@@ -1617,9 +1587,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-07",
-   "start": "2027-02-07T21:50:00+00:00",
-   "end": "2027-02-07T22:50:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-03T21:50:00+00:00",
+   "end": "2027-02-03T22:50:00+00:00",
    "condition": "Vocal cord cyst / polyp",
    "division": "Surgery",
    "cards": 0,
@@ -1632,9 +1602,9 @@
    "extra": "Covered by: Laryngitis"
   },
   {
-   "date": "2027-02-07",
-   "start": "2027-02-07T22:55:00+00:00",
-   "end": "2027-02-07T23:55:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-03T22:55:00+00:00",
+   "end": "2027-02-03T23:55:00+00:00",
    "condition": "Laryngeal cancer",
    "division": "Surgery",
    "cards": 0,
@@ -1647,9 +1617,9 @@
    "extra": "Covered by: Substance use / adverse drug effects"
   },
   {
-   "date": "2027-02-08",
-   "start": "2027-02-08T17:30:00+00:00",
-   "end": "2027-02-08T18:30:00+00:00",
+   "date": "2027-02-03",
+   "start": "2027-02-04T00:00:00+00:00",
+   "end": "2027-02-04T01:00:00+00:00",
    "condition": "Carcinoma of the tongue base",
    "division": "Surgery",
    "cards": 21,
@@ -1662,9 +1632,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-08",
-   "start": "2027-02-08T18:35:00+00:00",
-   "end": "2027-02-08T19:35:00+00:00",
+   "date": "2027-02-04",
+   "start": "2027-02-04T17:30:00+00:00",
+   "end": "2027-02-04T18:30:00+00:00",
    "condition": "Branchial cyst",
    "division": "Surgery",
    "cards": 0,
@@ -1677,9 +1647,9 @@
    "extra": "Covered by: Fever of unknown origin"
   },
   {
-   "date": "2027-02-08",
-   "start": "2027-02-08T19:40:00+00:00",
-   "end": "2027-02-08T20:40:00+00:00",
+   "date": "2027-02-04",
+   "start": "2027-02-04T18:35:00+00:00",
+   "end": "2027-02-04T19:35:00+00:00",
    "condition": "Cystic hygroma",
    "division": "Surgery",
    "cards": 0,
@@ -1692,9 +1662,9 @@
    "extra": "Covered by: Fever of unknown origin"
   },
   {
-   "date": "2027-02-08",
-   "start": "2027-02-08T20:45:00+00:00",
-   "end": "2027-02-08T21:45:00+00:00",
+   "date": "2027-02-04",
+   "start": "2027-02-04T19:40:00+00:00",
+   "end": "2027-02-04T20:40:00+00:00",
    "condition": "HIV / viral infections",
    "division": "Surgery",
    "cards": 33,
@@ -1707,9 +1677,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-09",
-   "start": "2027-02-09T17:30:00+00:00",
-   "end": "2027-02-09T18:30:00+00:00",
+   "date": "2027-02-04",
+   "start": "2027-02-04T20:45:00+00:00",
+   "end": "2027-02-04T21:45:00+00:00",
    "condition": "Massive haemorrhage",
    "division": "Surgery",
    "cards": 11,
@@ -1722,12 +1692,12 @@
    "extra": ""
   },
   {
-   "date": "2027-02-09",
-   "start": "2027-02-09T18:35:00+00:00",
-   "end": "2027-02-09T19:35:00+00:00",
+   "date": "2027-02-05",
+   "start": "2027-02-05T17:30:00+00:00",
+   "end": "2027-02-05T18:30:00+00:00",
    "condition": "Sickle cell disease",
    "division": "Specialties",
-   "cards": 38,
+   "cards": 51,
    "part": "1/2",
    "kind": "study",
    "decks": [
@@ -1736,12 +1706,12 @@
    "extra": ""
   },
   {
-   "date": "2027-02-10",
-   "start": "2027-02-10T17:30:00+00:00",
-   "end": "2027-02-10T18:30:00+00:00",
+   "date": "2027-02-06",
+   "start": "2027-02-06T17:30:00+00:00",
+   "end": "2027-02-06T18:30:00+00:00",
    "condition": "Sickle cell disease",
    "division": "Specialties",
-   "cards": 34,
+   "cards": 21,
    "part": "2/2",
    "kind": "study",
    "decks": [
@@ -1750,9 +1720,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-10",
-   "start": "2027-02-10T18:35:00+00:00",
-   "end": "2027-02-10T19:35:00+00:00",
+   "date": "2027-02-06",
+   "start": "2027-02-06T18:35:00+00:00",
+   "end": "2027-02-06T19:35:00+00:00",
    "condition": "Haemophilia A",
    "division": "Specialties",
    "cards": 0,
@@ -1764,9 +1734,9 @@
    "extra": "Covered by: Epistaxis"
   },
   {
-   "date": "2027-02-10",
-   "start": "2027-02-10T19:40:00+00:00",
-   "end": "2027-02-10T20:40:00+00:00",
+   "date": "2027-02-06",
+   "start": "2027-02-06T19:40:00+00:00",
+   "end": "2027-02-06T20:40:00+00:00",
    "condition": "Haemophilia B",
    "division": "Specialties",
    "cards": 0,
@@ -1778,9 +1748,9 @@
    "extra": "Covered by: Epistaxis"
   },
   {
-   "date": "2027-02-10",
-   "start": "2027-02-10T20:45:00+00:00",
-   "end": "2027-02-10T21:45:00+00:00",
+   "date": "2027-02-06",
+   "start": "2027-02-06T20:45:00+00:00",
+   "end": "2027-02-06T21:45:00+00:00",
    "condition": "Disseminated intravascular coagulation",
    "division": "Specialties",
    "cards": 24,
@@ -1792,9 +1762,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-11",
-   "start": "2027-02-11T17:30:00+00:00",
-   "end": "2027-02-11T18:30:00+00:00",
+   "date": "2027-02-06",
+   "start": "2027-02-06T21:50:00+00:00",
+   "end": "2027-02-06T22:50:00+00:00",
    "condition": "Lymphoma",
    "division": "Specialties",
    "cards": 0,
@@ -1806,9 +1776,9 @@
    "extra": "Covered by: Fever of unknown origin"
   },
   {
-   "date": "2027-02-11",
-   "start": "2027-02-11T18:35:00+00:00",
-   "end": "2027-02-11T19:35:00+00:00",
+   "date": "2027-02-07",
+   "start": "2027-02-07T17:30:00+00:00",
+   "end": "2027-02-07T18:30:00+00:00",
    "condition": "Patient on anticoagulant therapy",
    "division": "Specialties",
    "cards": 27,
@@ -1820,9 +1790,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-11",
-   "start": "2027-02-11T19:40:00+00:00",
-   "end": "2027-02-11T20:40:00+00:00",
+   "date": "2027-02-07",
+   "start": "2027-02-07T18:35:00+00:00",
+   "end": "2027-02-07T19:35:00+00:00",
    "condition": "Patient on antiplatelet therapy",
    "division": "Specialties",
    "cards": 10,
@@ -1834,9 +1804,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-11",
-   "start": "2027-02-11T20:45:00+00:00",
-   "end": "2027-02-11T21:45:00+00:00",
+   "date": "2027-02-07",
+   "start": "2027-02-07T19:40:00+00:00",
+   "end": "2027-02-07T20:40:00+00:00",
    "condition": "Von Willebrand disease",
    "division": "Specialties",
    "cards": 0,
@@ -1848,9 +1818,9 @@
    "extra": "Covered by: Epistaxis"
   },
   {
-   "date": "2027-02-12",
-   "start": "2027-02-12T17:30:00+00:00",
-   "end": "2027-02-12T18:30:00+00:00",
+   "date": "2027-02-07",
+   "start": "2027-02-07T20:45:00+00:00",
+   "end": "2027-02-07T21:45:00+00:00",
    "condition": "Dermatitis (atopic, contact, irritant)",
    "division": "Specialties",
    "cards": 30,
@@ -1863,9 +1833,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-12",
-   "start": "2027-02-12T18:35:00+00:00",
-   "end": "2027-02-12T19:35:00+00:00",
+   "date": "2027-02-08",
+   "start": "2027-02-08T17:30:00+00:00",
+   "end": "2027-02-08T18:30:00+00:00",
    "condition": "Atopic dermatitis / eczema",
    "division": "Specialties",
    "cards": 0,
@@ -1877,9 +1847,9 @@
    "extra": "Covered by: Allergic rhinitis"
   },
   {
-   "date": "2027-02-12",
-   "start": "2027-02-12T19:40:00+00:00",
-   "end": "2027-02-12T20:40:00+00:00",
+   "date": "2027-02-08",
+   "start": "2027-02-08T18:35:00+00:00",
+   "end": "2027-02-08T19:35:00+00:00",
    "condition": "Psoriasis",
    "division": "Specialties",
    "cards": 27,
@@ -1891,9 +1861,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-13",
-   "start": "2027-02-13T17:30:00+00:00",
-   "end": "2027-02-13T18:30:00+00:00",
+   "date": "2027-02-08",
+   "start": "2027-02-08T19:40:00+00:00",
+   "end": "2027-02-08T20:40:00+00:00",
    "condition": "Bacterial skin infections (impetigo, folliculitis, cellulitis)",
    "division": "Specialties",
    "cards": 35,
@@ -1907,9 +1877,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-13",
-   "start": "2027-02-13T18:35:00+00:00",
-   "end": "2027-02-13T19:35:00+00:00",
+   "date": "2027-02-09",
+   "start": "2027-02-09T17:30:00+00:00",
+   "end": "2027-02-09T18:30:00+00:00",
    "condition": "Impetigo",
    "division": "Specialties",
    "cards": 0,
@@ -1921,9 +1891,9 @@
    "extra": "Covered by: Bacterial skin infections (impetigo, folliculitis, cellulitis)"
   },
   {
-   "date": "2027-02-13",
-   "start": "2027-02-13T19:40:00+00:00",
-   "end": "2027-02-13T20:40:00+00:00",
+   "date": "2027-02-09",
+   "start": "2027-02-09T18:35:00+00:00",
+   "end": "2027-02-09T19:35:00+00:00",
    "condition": "Cellulitis",
    "division": "Specialties",
    "cards": 0,
@@ -1935,13 +1905,13 @@
    "extra": "Covered by: Lymphoedema"
   },
   {
-   "date": "2027-02-13",
-   "start": "2027-02-13T20:45:00+00:00",
-   "end": "2027-02-13T21:45:00+00:00",
+   "date": "2027-02-09",
+   "start": "2027-02-09T19:40:00+00:00",
+   "end": "2027-02-09T20:40:00+00:00",
    "condition": "Fungal skin infections (candida, tinea, pityriasis versicolor)",
    "division": "Specialties",
-   "cards": 14,
-   "part": "1/3",
+   "cards": 51,
+   "part": "1/2",
    "kind": "study",
    "decks": [
     "1. Specialties::Dermatology::Fungal Infections",
@@ -1950,13 +1920,13 @@
    "extra": ""
   },
   {
-   "date": "2027-02-14",
-   "start": "2027-02-14T17:30:00+00:00",
-   "end": "2027-02-14T18:30:00+00:00",
+   "date": "2027-02-10",
+   "start": "2027-02-10T17:30:00+00:00",
+   "end": "2027-02-10T18:30:00+00:00",
    "condition": "Fungal skin infections (candida, tinea, pityriasis versicolor)",
    "division": "Specialties",
    "cards": 49,
-   "part": "2/3",
+   "part": "2/2",
    "kind": "study",
    "decks": [
     "1. Specialties::Dermatology::Fungal Infections",
@@ -1965,24 +1935,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-15",
-   "start": "2027-02-15T17:30:00+00:00",
-   "end": "2027-02-15T18:30:00+00:00",
-   "condition": "Fungal skin infections (candida, tinea, pityriasis versicolor)",
-   "division": "Specialties",
-   "cards": 37,
-   "part": "3/3",
-   "kind": "study",
-   "decks": [
-    "1. Specialties::Dermatology::Fungal Infections",
-    "2. Medicine::Infectious Diseases::Candidiasis"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-02-16",
-   "start": "2027-02-16T17:30:00+00:00",
-   "end": "2027-02-16T18:30:00+00:00",
+   "date": "2027-02-11",
+   "start": "2027-02-11T17:30:00+00:00",
+   "end": "2027-02-11T18:30:00+00:00",
    "condition": "Viral skin infections (HSV, zoster, molluscum)",
    "division": "Specialties",
    "cards": 37,
@@ -1995,9 +1950,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-16",
-   "start": "2027-02-16T18:35:00+00:00",
-   "end": "2027-02-16T19:35:00+00:00",
+   "date": "2027-02-11",
+   "start": "2027-02-11T18:35:00+00:00",
+   "end": "2027-02-11T19:35:00+00:00",
    "condition": "Herpes simplex virus",
    "division": "Specialties",
    "cards": 0,
@@ -2009,9 +1964,9 @@
    "extra": "Covered by: Viral skin infections (HSV, zoster, molluscum)"
   },
   {
-   "date": "2027-02-16",
-   "start": "2027-02-16T19:40:00+00:00",
-   "end": "2027-02-16T20:40:00+00:00",
+   "date": "2027-02-11",
+   "start": "2027-02-11T19:40:00+00:00",
+   "end": "2027-02-11T20:40:00+00:00",
    "condition": "Warts / seborrhoeic keratoses",
    "division": "Specialties",
    "cards": 21,
@@ -2023,9 +1978,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-17",
-   "start": "2027-02-17T17:30:00+00:00",
-   "end": "2027-02-17T18:30:00+00:00",
+   "date": "2027-02-12",
+   "start": "2027-02-12T17:30:00+00:00",
+   "end": "2027-02-12T18:30:00+00:00",
    "condition": "Scabies",
    "division": "Specialties",
    "cards": 23,
@@ -2037,9 +1992,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-17",
-   "start": "2027-02-17T18:35:00+00:00",
-   "end": "2027-02-17T19:35:00+00:00",
+   "date": "2027-02-12",
+   "start": "2027-02-12T18:35:00+00:00",
+   "end": "2027-02-12T19:35:00+00:00",
    "condition": "Basal cell carcinoma",
    "division": "Specialties",
    "cards": 20,
@@ -2051,9 +2006,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-17",
-   "start": "2027-02-17T19:40:00+00:00",
-   "end": "2027-02-17T20:40:00+00:00",
+   "date": "2027-02-12",
+   "start": "2027-02-12T19:40:00+00:00",
+   "end": "2027-02-12T20:40:00+00:00",
    "condition": "Squamous cell carcinoma",
    "division": "Specialties",
    "cards": 0,
@@ -2065,9 +2020,9 @@
    "extra": "Covered by: Carcinoma of the tongue base"
   },
   {
-   "date": "2027-02-18",
-   "start": "2027-02-18T17:30:00+00:00",
-   "end": "2027-02-18T18:30:00+00:00",
+   "date": "2027-02-13",
+   "start": "2027-02-13T17:30:00+00:00",
+   "end": "2027-02-13T18:30:00+00:00",
    "condition": "Malignant melanoma",
    "division": "Specialties",
    "cards": 35,
@@ -2079,9 +2034,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-18",
-   "start": "2027-02-18T18:35:00+00:00",
-   "end": "2027-02-18T19:35:00+00:00",
+   "date": "2027-02-13",
+   "start": "2027-02-13T18:35:00+00:00",
+   "end": "2027-02-13T19:35:00+00:00",
    "condition": "Bowen's disease",
    "division": "Specialties",
    "cards": 0,
@@ -2093,9 +2048,9 @@
    "extra": "Covered by: Carcinoma of the tongue base"
   },
   {
-   "date": "2027-02-18",
-   "start": "2027-02-18T19:40:00+00:00",
-   "end": "2027-02-18T20:40:00+00:00",
+   "date": "2027-02-13",
+   "start": "2027-02-13T19:40:00+00:00",
+   "end": "2027-02-13T20:40:00+00:00",
    "condition": "Osteoarthritis",
    "division": "Specialties",
    "cards": 0,
@@ -2107,9 +2062,9 @@
    "extra": "Covered by: Baker's cyst"
   },
   {
-   "date": "2027-02-19",
-   "start": "2027-02-19T17:30:00+00:00",
-   "end": "2027-02-19T18:30:00+00:00",
+   "date": "2027-02-14",
+   "start": "2027-02-14T17:30:00+00:00",
+   "end": "2027-02-14T18:30:00+00:00",
    "condition": "Gout / pseudogout",
    "division": "Specialties",
    "cards": 43,
@@ -2121,9 +2076,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-19",
-   "start": "2027-02-19T18:35:00+00:00",
-   "end": "2027-02-19T19:35:00+00:00",
+   "date": "2027-02-14",
+   "start": "2027-02-14T18:35:00+00:00",
+   "end": "2027-02-14T19:35:00+00:00",
    "condition": "Psoriatic arthritis",
    "division": "Specialties",
    "cards": 15,
@@ -2135,9 +2090,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-20",
-   "start": "2027-02-20T17:30:00+00:00",
-   "end": "2027-02-20T18:30:00+00:00",
+   "date": "2027-02-15",
+   "start": "2027-02-15T17:30:00+00:00",
+   "end": "2027-02-15T18:30:00+00:00",
    "condition": "Septic arthritis",
    "division": "Specialties",
    "cards": 10,
@@ -2149,9 +2104,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-20",
-   "start": "2027-02-20T18:35:00+00:00",
-   "end": "2027-02-20T19:35:00+00:00",
+   "date": "2027-02-15",
+   "start": "2027-02-15T18:35:00+00:00",
+   "end": "2027-02-15T19:35:00+00:00",
    "condition": "Bursitis",
    "division": "Specialties",
    "cards": 26,
@@ -2163,9 +2118,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-20",
-   "start": "2027-02-20T19:40:00+00:00",
-   "end": "2027-02-20T20:40:00+00:00",
+   "date": "2027-02-15",
+   "start": "2027-02-15T19:40:00+00:00",
+   "end": "2027-02-15T20:40:00+00:00",
    "condition": "Tendinopathy",
    "division": "Specialties",
    "cards": 25,
@@ -2180,9 +2135,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-21",
-   "start": "2027-02-21T17:30:00+00:00",
-   "end": "2027-02-21T18:30:00+00:00",
+   "date": "2027-02-16",
+   "start": "2027-02-16T17:30:00+00:00",
+   "end": "2027-02-16T18:30:00+00:00",
    "condition": "Soft tissue injury",
    "division": "Specialties",
    "cards": 0,
@@ -2196,9 +2151,9 @@
    "extra": "Covered by: ACJ dislocation, Frozen shoulder, Lower limb soft tissue injury, Rotator cuff injury, Tendinopathy"
   },
   {
-   "date": "2027-02-21",
-   "start": "2027-02-21T18:35:00+00:00",
-   "end": "2027-02-21T19:35:00+00:00",
+   "date": "2027-02-16",
+   "start": "2027-02-16T18:35:00+00:00",
+   "end": "2027-02-16T19:35:00+00:00",
    "condition": "Bone cancer (incl. metastatic)",
    "division": "Specialties",
    "cards": 9,
@@ -2210,9 +2165,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-21",
-   "start": "2027-02-21T19:40:00+00:00",
-   "end": "2027-02-21T20:40:00+00:00",
+   "date": "2027-02-16",
+   "start": "2027-02-16T19:40:00+00:00",
+   "end": "2027-02-16T20:40:00+00:00",
    "condition": "Cancer pain",
    "division": "Specialties",
    "cards": 22,
@@ -2224,9 +2179,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-21",
-   "start": "2027-02-21T20:45:00+00:00",
-   "end": "2027-02-21T21:45:00+00:00",
+   "date": "2027-02-16",
+   "start": "2027-02-16T20:45:00+00:00",
+   "end": "2027-02-16T21:45:00+00:00",
    "condition": "Chronic back pain",
    "division": "Specialties",
    "cards": 0,
@@ -2238,9 +2193,9 @@
    "extra": "Covered by: Spinal cord compression"
   },
   {
-   "date": "2027-02-21",
-   "start": "2027-02-21T21:50:00+00:00",
-   "end": "2027-02-21T22:50:00+00:00",
+   "date": "2027-02-16",
+   "start": "2027-02-16T21:50:00+00:00",
+   "end": "2027-02-16T22:50:00+00:00",
    "condition": "Delirium",
    "division": "Specialties",
    "cards": 14,
@@ -2252,12 +2207,12 @@
    "extra": ""
   },
   {
-   "date": "2027-02-22",
-   "start": "2027-02-22T17:30:00+00:00",
-   "end": "2027-02-22T18:30:00+00:00",
+   "date": "2027-02-17",
+   "start": "2027-02-17T17:30:00+00:00",
+   "end": "2027-02-17T18:30:00+00:00",
    "condition": "Dementia",
    "division": "Specialties",
-   "cards": 49,
+   "cards": 51,
    "part": "1/2",
    "kind": "study",
    "decks": [
@@ -2266,12 +2221,12 @@
    "extra": ""
   },
   {
-   "date": "2027-02-23",
-   "start": "2027-02-23T17:30:00+00:00",
-   "end": "2027-02-23T18:30:00+00:00",
+   "date": "2027-02-18",
+   "start": "2027-02-18T17:30:00+00:00",
+   "end": "2027-02-18T18:30:00+00:00",
    "condition": "Dementia",
    "division": "Specialties",
-   "cards": 21,
+   "cards": 19,
    "part": "2/2",
    "kind": "study",
    "decks": [
@@ -2280,9 +2235,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-23",
-   "start": "2027-02-23T18:35:00+00:00",
-   "end": "2027-02-23T19:35:00+00:00",
+   "date": "2027-02-18",
+   "start": "2027-02-18T18:35:00+00:00",
+   "end": "2027-02-18T19:35:00+00:00",
    "condition": "Alzheimer's and vascular dementia",
    "division": "Specialties",
    "cards": 0,
@@ -2295,9 +2250,9 @@
    "extra": "Covered by: Dementia"
   },
   {
-   "date": "2027-02-23",
-   "start": "2027-02-23T19:40:00+00:00",
-   "end": "2027-02-23T20:40:00+00:00",
+   "date": "2027-02-18",
+   "start": "2027-02-18T19:40:00+00:00",
+   "end": "2027-02-18T20:40:00+00:00",
    "condition": "Parkinson's disease",
    "division": "Specialties",
    "cards": 33,
@@ -2309,9 +2264,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-24",
-   "start": "2027-02-24T17:30:00+00:00",
-   "end": "2027-02-24T18:30:00+00:00",
+   "date": "2027-02-19",
+   "start": "2027-02-19T17:30:00+00:00",
+   "end": "2027-02-19T18:30:00+00:00",
    "condition": "Visual field defects",
    "division": "Specialties",
    "cards": 26,
@@ -2323,9 +2278,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-24",
-   "start": "2027-02-24T18:35:00+00:00",
-   "end": "2027-02-24T19:35:00+00:00",
+   "date": "2027-02-19",
+   "start": "2027-02-19T18:35:00+00:00",
+   "end": "2027-02-19T19:35:00+00:00",
    "condition": "Hypoxia",
    "division": "Specialties",
    "cards": 0,
@@ -2337,9 +2292,9 @@
    "extra": "Covered by: Respiratory arrest"
   },
   {
-   "date": "2027-02-24",
-   "start": "2027-02-24T19:40:00+00:00",
-   "end": "2027-02-24T20:40:00+00:00",
+   "date": "2027-02-19",
+   "start": "2027-02-19T19:40:00+00:00",
+   "end": "2027-02-19T20:40:00+00:00",
    "condition": "Depression",
    "division": "Specialties",
    "cards": 17,
@@ -2351,9 +2306,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-24",
-   "start": "2027-02-24T20:45:00+00:00",
-   "end": "2027-02-24T21:45:00+00:00",
+   "date": "2027-02-19",
+   "start": "2027-02-19T20:45:00+00:00",
+   "end": "2027-02-19T21:45:00+00:00",
    "condition": "Anxiety disorders (GAD)",
    "division": "Specialties",
    "cards": 8,
@@ -2365,9 +2320,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-25T17:30:00+00:00",
-   "end": "2027-02-25T18:30:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-20T17:30:00+00:00",
+   "end": "2027-02-20T18:30:00+00:00",
    "condition": "OCD",
    "division": "Specialties",
    "cards": 8,
@@ -2379,9 +2334,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-25T18:35:00+00:00",
-   "end": "2027-02-25T19:35:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-20T18:35:00+00:00",
+   "end": "2027-02-20T19:35:00+00:00",
    "condition": "Acute stress reaction",
    "division": "Specialties",
    "cards": 4,
@@ -2393,9 +2348,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-25T19:40:00+00:00",
-   "end": "2027-02-25T20:40:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-20T19:40:00+00:00",
+   "end": "2027-02-20T20:40:00+00:00",
    "condition": "Bipolar affective disorder",
    "division": "Specialties",
    "cards": 5,
@@ -2407,9 +2362,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-25T20:45:00+00:00",
-   "end": "2027-02-25T21:45:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-20T20:45:00+00:00",
+   "end": "2027-02-20T21:45:00+00:00",
    "condition": "Schizophrenia",
    "division": "Specialties",
    "cards": 6,
@@ -2421,9 +2376,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-25T21:50:00+00:00",
-   "end": "2027-02-25T22:50:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-20T21:50:00+00:00",
+   "end": "2027-02-20T22:50:00+00:00",
    "condition": "Somatisation",
    "division": "Specialties",
    "cards": 5,
@@ -2435,9 +2390,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-25T22:55:00+00:00",
-   "end": "2027-02-25T23:55:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-20T22:55:00+00:00",
+   "end": "2027-02-20T23:55:00+00:00",
    "condition": "Wernicke's encephalopathy",
    "division": "Specialties",
    "cards": 11,
@@ -2449,9 +2404,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-26T00:00:00+00:00",
-   "end": "2027-02-26T01:00:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-21T00:00:00+00:00",
+   "end": "2027-02-21T01:00:00+00:00",
    "condition": "Drug overdose / alcohol misuse",
    "division": "Specialties",
    "cards": 0,
@@ -2464,9 +2419,9 @@
    "extra": "Covered by: Poisoning / drug overdose, Substance use / adverse drug effects"
   },
   {
-   "date": "2027-02-25",
-   "start": "2027-02-26T01:05:00+00:00",
-   "end": "2027-02-26T02:05:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-21T01:05:00+00:00",
+   "end": "2027-02-21T02:05:00+00:00",
    "condition": "HIV / hepatitis",
    "division": "Specialties",
    "cards": 0,
@@ -2478,9 +2433,9 @@
    "extra": "Covered by: Hepatitis"
   },
   {
-   "date": "2027-02-26",
-   "start": "2027-02-26T17:30:00+00:00",
-   "end": "2027-02-26T18:30:00+00:00",
+   "date": "2027-02-20",
+   "start": "2027-02-21T02:10:00+00:00",
+   "end": "2027-02-21T03:10:00+00:00",
    "condition": "Cervical cancer",
    "division": "Specialties",
    "cards": 29,
@@ -2492,9 +2447,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-26",
-   "start": "2027-02-26T18:35:00+00:00",
-   "end": "2027-02-26T19:35:00+00:00",
+   "date": "2027-02-21",
+   "start": "2027-02-21T17:30:00+00:00",
+   "end": "2027-02-21T18:30:00+00:00",
    "condition": "Human papillomavirus (HPV)",
    "division": "Specialties",
    "cards": 0,
@@ -2506,9 +2461,9 @@
    "extra": "Covered by: Carcinoma of the tongue base"
   },
   {
-   "date": "2027-02-26",
-   "start": "2027-02-26T19:40:00+00:00",
-   "end": "2027-02-26T20:40:00+00:00",
+   "date": "2027-02-21",
+   "start": "2027-02-21T18:35:00+00:00",
+   "end": "2027-02-21T19:35:00+00:00",
    "condition": "Endometrial cancer",
    "division": "Specialties",
    "cards": 27,
@@ -2520,9 +2475,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-27",
-   "start": "2027-02-27T17:30:00+00:00",
-   "end": "2027-02-27T18:30:00+00:00",
+   "date": "2027-02-21",
+   "start": "2027-02-21T19:40:00+00:00",
+   "end": "2027-02-21T20:40:00+00:00",
    "condition": "Ovarian cancer",
    "division": "Specialties",
    "cards": 13,
@@ -2534,9 +2489,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-27",
-   "start": "2027-02-27T18:35:00+00:00",
-   "end": "2027-02-27T19:35:00+00:00",
+   "date": "2027-02-21",
+   "start": "2027-02-21T20:45:00+00:00",
+   "end": "2027-02-21T21:45:00+00:00",
    "condition": "Fibroids",
    "division": "Specialties",
    "cards": 16,
@@ -2548,9 +2503,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-27",
-   "start": "2027-02-27T19:40:00+00:00",
-   "end": "2027-02-27T20:40:00+00:00",
+   "date": "2027-02-22",
+   "start": "2027-02-22T17:30:00+00:00",
+   "end": "2027-02-22T18:30:00+00:00",
    "condition": "Endometriosis",
    "division": "Specialties",
    "cards": 9,
@@ -2562,9 +2517,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-27",
-   "start": "2027-02-27T20:45:00+00:00",
-   "end": "2027-02-27T21:45:00+00:00",
+   "date": "2027-02-22",
+   "start": "2027-02-22T18:35:00+00:00",
+   "end": "2027-02-22T19:35:00+00:00",
    "condition": "Menopause",
    "division": "Specialties",
    "cards": 22,
@@ -2576,9 +2531,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-28",
-   "start": "2027-02-28T17:30:00+00:00",
-   "end": "2027-02-28T18:30:00+00:00",
+   "date": "2027-02-22",
+   "start": "2027-02-22T19:40:00+00:00",
+   "end": "2027-02-22T20:40:00+00:00",
    "condition": "Unwanted pregnancy / termination",
    "division": "Specialties",
    "cards": 6,
@@ -2590,9 +2545,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-28",
-   "start": "2027-02-28T18:35:00+00:00",
-   "end": "2027-02-28T19:35:00+00:00",
+   "date": "2027-02-22",
+   "start": "2027-02-22T20:45:00+00:00",
+   "end": "2027-02-22T21:45:00+00:00",
    "condition": "Chlamydia",
    "division": "Specialties",
    "cards": 17,
@@ -2604,9 +2559,9 @@
    "extra": ""
   },
   {
-   "date": "2027-02-28",
-   "start": "2027-02-28T19:40:00+00:00",
-   "end": "2027-02-28T20:40:00+00:00",
+   "date": "2027-02-23",
+   "start": "2027-02-23T17:30:00+00:00",
+   "end": "2027-02-23T18:30:00+00:00",
    "condition": "Gonorrhoea",
    "division": "Specialties",
    "cards": 19,
@@ -2618,13 +2573,13 @@
    "extra": ""
   },
   {
-   "date": "2027-03-01",
-   "start": "2027-03-01T17:30:00+00:00",
-   "end": "2027-03-01T18:30:00+00:00",
+   "date": "2027-02-23",
+   "start": "2027-02-23T18:35:00+00:00",
+   "end": "2027-02-23T19:35:00+00:00",
    "condition": "Syphilis",
    "division": "Specialties",
-   "cards": 52,
-   "part": "",
+   "cards": 32,
+   "part": "1/2",
    "kind": "study",
    "decks": [
     "2. Medicine::Infectious Diseases::Sexual Health::Syphilis"
@@ -2632,9 +2587,23 @@
    "extra": ""
   },
   {
-   "date": "2027-03-02",
-   "start": "2027-03-02T17:30:00+00:00",
-   "end": "2027-03-02T18:30:00+00:00",
+   "date": "2027-02-24",
+   "start": "2027-02-24T17:30:00+00:00",
+   "end": "2027-02-24T18:30:00+00:00",
+   "condition": "Syphilis",
+   "division": "Specialties",
+   "cards": 20,
+   "part": "2/2",
+   "kind": "study",
+   "decks": [
+    "2. Medicine::Infectious Diseases::Sexual Health::Syphilis"
+   ],
+   "extra": ""
+  },
+  {
+   "date": "2027-02-24",
+   "start": "2027-02-24T18:35:00+00:00",
+   "end": "2027-02-24T19:35:00+00:00",
    "condition": "Trichomonas vaginalis",
    "division": "Specialties",
    "cards": 17,
@@ -2646,9 +2615,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-02",
-   "start": "2027-03-02T18:35:00+00:00",
-   "end": "2027-03-02T19:35:00+00:00",
+   "date": "2027-02-24",
+   "start": "2027-02-24T19:40:00+00:00",
+   "end": "2027-02-24T20:40:00+00:00",
    "condition": "Bacterial vaginosis",
    "division": "Specialties",
    "cards": 16,
@@ -2660,9 +2629,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-02",
-   "start": "2027-03-02T19:40:00+00:00",
-   "end": "2027-03-02T20:40:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-25T17:30:00+00:00",
+   "end": "2027-02-25T18:30:00+00:00",
    "condition": "Candidiasis",
    "division": "Specialties",
    "cards": 0,
@@ -2674,9 +2643,9 @@
    "extra": "Covered by: Fungal skin infections (candida, tinea, pityriasis versicolor)"
   },
   {
-   "date": "2027-03-02",
-   "start": "2027-03-02T20:45:00+00:00",
-   "end": "2027-03-02T21:45:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-25T18:35:00+00:00",
+   "end": "2027-02-25T19:35:00+00:00",
    "condition": "Pre-eclampsia / gestational hypertension",
    "division": "Specialties",
    "cards": 27,
@@ -2689,9 +2658,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-03T17:30:00+00:00",
-   "end": "2027-03-03T18:30:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-25T19:40:00+00:00",
+   "end": "2027-02-25T20:40:00+00:00",
    "condition": "Diabetes in pregnancy (gestational and pre-existing)",
    "division": "Specialties",
    "cards": 13,
@@ -2703,9 +2672,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-03T18:35:00+00:00",
-   "end": "2027-03-03T19:35:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-25T20:45:00+00:00",
+   "end": "2027-02-25T21:45:00+00:00",
    "condition": "Obesity in pregnancy",
    "division": "Specialties",
    "cards": 0,
@@ -2717,9 +2686,9 @@
    "extra": "Covered by: Obesity"
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-03T19:40:00+00:00",
-   "end": "2027-03-03T20:40:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-25T21:50:00+00:00",
+   "end": "2027-02-25T22:50:00+00:00",
    "condition": "VTE in pregnancy and puerperium",
    "division": "Specialties",
    "cards": 5,
@@ -2731,9 +2700,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-03T20:45:00+00:00",
-   "end": "2027-03-03T21:45:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-25T22:55:00+00:00",
+   "end": "2027-02-25T23:55:00+00:00",
    "condition": "Postpartum haemorrhage",
    "division": "Specialties",
    "cards": 0,
@@ -2745,9 +2714,9 @@
    "extra": "Covered by: Massive haemorrhage"
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-03T21:50:00+00:00",
-   "end": "2027-03-03T22:50:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-26T00:00:00+00:00",
+   "end": "2027-02-26T01:00:00+00:00",
    "condition": "Cord prolapse",
    "division": "Specialties",
    "cards": 5,
@@ -2759,9 +2728,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-03T22:55:00+00:00",
-   "end": "2027-03-03T23:55:00+00:00",
+   "date": "2027-02-25",
+   "start": "2027-02-26T01:05:00+00:00",
+   "end": "2027-02-26T02:05:00+00:00",
    "condition": "Bronchiolitis",
    "division": "Specialties",
    "cards": 7,
@@ -2773,9 +2742,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-04T00:00:00+00:00",
-   "end": "2027-03-04T01:00:00+00:00",
+   "date": "2027-02-26",
+   "start": "2027-02-26T17:30:00+00:00",
+   "end": "2027-02-26T18:30:00+00:00",
    "condition": "Croup",
    "division": "Specialties",
    "cards": 0,
@@ -2787,9 +2756,9 @@
    "extra": "Covered by: Laryngitis"
   },
   {
-   "date": "2027-03-03",
-   "start": "2027-03-04T01:05:00+00:00",
-   "end": "2027-03-04T02:05:00+00:00",
+   "date": "2027-02-26",
+   "start": "2027-02-26T18:35:00+00:00",
+   "end": "2027-02-26T19:35:00+00:00",
    "condition": "Whooping cough",
    "division": "Specialties",
    "cards": 19,
@@ -2801,9 +2770,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-04T17:30:00+00:00",
-   "end": "2027-03-04T18:30:00+00:00",
+   "date": "2027-02-26",
+   "start": "2027-02-26T19:40:00+00:00",
+   "end": "2027-02-26T20:40:00+00:00",
    "condition": "Influenza",
    "division": "Specialties",
    "cards": 0,
@@ -2815,9 +2784,9 @@
    "extra": "Covered by: Non-allergic rhinitis"
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-04T18:35:00+00:00",
-   "end": "2027-03-04T19:35:00+00:00",
+   "date": "2027-02-26",
+   "start": "2027-02-26T20:45:00+00:00",
+   "end": "2027-02-26T21:45:00+00:00",
    "condition": "Cystic fibrosis",
    "division": "Specialties",
    "cards": 0,
@@ -2829,9 +2798,9 @@
    "extra": "Covered by: Nasal polyps"
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-04T19:40:00+00:00",
-   "end": "2027-03-04T20:40:00+00:00",
+   "date": "2027-02-26",
+   "start": "2027-02-26T21:50:00+00:00",
+   "end": "2027-02-26T22:50:00+00:00",
    "condition": "Obstructive sleep apnoea",
    "division": "Specialties",
    "cards": 0,
@@ -2843,9 +2812,9 @@
    "extra": "Covered by: Obesity"
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-04T20:45:00+00:00",
-   "end": "2027-03-04T21:45:00+00:00",
+   "date": "2027-02-26",
+   "start": "2027-02-26T22:55:00+00:00",
+   "end": "2027-02-26T23:55:00+00:00",
    "condition": "Measles",
    "division": "Specialties",
    "cards": 35,
@@ -2857,9 +2826,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-04T21:50:00+00:00",
-   "end": "2027-03-04T22:50:00+00:00",
+   "date": "2027-02-27",
+   "start": "2027-02-27T17:30:00+00:00",
+   "end": "2027-02-27T18:30:00+00:00",
    "condition": "Rubella",
    "division": "Specialties",
    "cards": 0,
@@ -2871,9 +2840,9 @@
    "extra": "Covered by: Congenital sensorineural hearing loss"
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-04T22:55:00+00:00",
-   "end": "2027-03-04T23:55:00+00:00",
+   "date": "2027-02-27",
+   "start": "2027-02-27T18:35:00+00:00",
+   "end": "2027-02-27T19:35:00+00:00",
    "condition": "Kawasaki disease",
    "division": "Specialties",
    "cards": 10,
@@ -2885,9 +2854,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-04",
-   "start": "2027-03-05T00:00:00+00:00",
-   "end": "2027-03-05T01:00:00+00:00",
+   "date": "2027-02-27",
+   "start": "2027-02-27T19:40:00+00:00",
+   "end": "2027-02-27T20:40:00+00:00",
    "condition": "Meningitis",
    "division": "Specialties",
    "cards": 11,
@@ -2900,9 +2869,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-05",
-   "start": "2027-03-05T17:30:00+00:00",
-   "end": "2027-03-05T18:30:00+00:00",
+   "date": "2027-02-27",
+   "start": "2027-02-27T20:45:00+00:00",
+   "end": "2027-02-27T21:45:00+00:00",
    "condition": "Febrile convulsion",
    "division": "Specialties",
    "cards": 14,
@@ -2914,9 +2883,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-05",
-   "start": "2027-03-05T18:35:00+00:00",
-   "end": "2027-03-05T19:35:00+00:00",
+   "date": "2027-02-27",
+   "start": "2027-02-27T21:50:00+00:00",
+   "end": "2027-02-27T22:50:00+00:00",
    "condition": "Henoch-Schönlein purpura",
    "division": "Specialties",
    "cards": 11,
@@ -2928,9 +2897,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-05",
-   "start": "2027-03-05T19:40:00+00:00",
-   "end": "2027-03-05T20:40:00+00:00",
+   "date": "2027-02-27",
+   "start": "2027-02-27T22:55:00+00:00",
+   "end": "2027-02-27T23:55:00+00:00",
    "condition": "Peritonitis",
    "division": "Specialties",
    "cards": 17,
@@ -2942,9 +2911,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-05",
-   "start": "2027-03-05T20:45:00+00:00",
-   "end": "2027-03-05T21:45:00+00:00",
+   "date": "2027-02-28",
+   "start": "2027-02-28T17:30:00+00:00",
+   "end": "2027-02-28T18:30:00+00:00",
    "condition": "Pyloric stenosis",
    "division": "Specialties",
    "cards": 14,
@@ -2956,9 +2925,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-06",
-   "start": "2027-03-06T17:30:00+00:00",
-   "end": "2027-03-06T18:30:00+00:00",
+   "date": "2027-02-28",
+   "start": "2027-02-28T18:35:00+00:00",
+   "end": "2027-02-28T19:35:00+00:00",
    "condition": "Intussusception",
    "division": "Specialties",
    "cards": 15,
@@ -2970,9 +2939,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-06",
-   "start": "2027-03-06T18:35:00+00:00",
-   "end": "2027-03-06T19:35:00+00:00",
+   "date": "2027-02-28",
+   "start": "2027-02-28T19:40:00+00:00",
+   "end": "2027-02-28T20:40:00+00:00",
    "condition": "Biliary atresia",
    "division": "Specialties",
    "cards": 11,
@@ -2984,9 +2953,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-06",
-   "start": "2027-03-06T19:40:00+00:00",
-   "end": "2027-03-06T20:40:00+00:00",
+   "date": "2027-02-28",
+   "start": "2027-02-28T20:45:00+00:00",
+   "end": "2027-02-28T21:45:00+00:00",
    "condition": "Testicular / ovarian torsion",
    "division": "Specialties",
    "cards": 7,
@@ -2998,9 +2967,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-06",
-   "start": "2027-03-06T20:45:00+00:00",
-   "end": "2027-03-06T21:45:00+00:00",
+   "date": "2027-02-28",
+   "start": "2027-02-28T21:50:00+00:00",
+   "end": "2027-02-28T22:50:00+00:00",
    "condition": "Cerebral palsy / HIE",
    "division": "Specialties",
    "cards": 6,
@@ -3012,9 +2981,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-06",
-   "start": "2027-03-06T21:50:00+00:00",
-   "end": "2027-03-06T22:50:00+00:00",
+   "date": "2027-03-01",
+   "start": "2027-03-01T17:30:00+00:00",
+   "end": "2027-03-01T18:30:00+00:00",
    "condition": "Muscular dystrophies",
    "division": "Specialties",
    "cards": 10,
@@ -3026,9 +2995,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-07",
-   "start": "2027-03-07T17:30:00+00:00",
-   "end": "2027-03-07T18:30:00+00:00",
+   "date": "2027-03-01",
+   "start": "2027-03-01T18:35:00+00:00",
+   "end": "2027-03-01T19:35:00+00:00",
    "condition": "ADHD",
    "division": "Specialties",
    "cards": 15,
@@ -3040,9 +3009,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-07",
-   "start": "2027-03-07T18:35:00+00:00",
-   "end": "2027-03-07T19:35:00+00:00",
+   "date": "2027-03-01",
+   "start": "2027-03-01T19:40:00+00:00",
+   "end": "2027-03-01T20:40:00+00:00",
    "condition": "Autism spectrum disorder",
    "division": "Specialties",
    "cards": 12,
@@ -3054,9 +3023,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-07",
-   "start": "2027-03-07T19:40:00+00:00",
-   "end": "2027-03-07T20:40:00+00:00",
+   "date": "2027-03-01",
+   "start": "2027-03-01T20:45:00+00:00",
+   "end": "2027-03-01T21:45:00+00:00",
    "condition": "Shaken baby syndrome / non-accidental injury",
    "division": "Specialties",
    "cards": 8,
@@ -3068,13 +3037,13 @@
    "extra": ""
   },
   {
-   "date": "2027-03-07",
-   "start": "2027-03-07T20:45:00+00:00",
-   "end": "2027-03-07T21:45:00+00:00",
+   "date": "2027-03-02",
+   "start": "2027-03-02T17:30:00+00:00",
+   "end": "2027-03-02T18:30:00+00:00",
    "condition": "Haemolytic anaemia",
    "division": "Specialties",
-   "cards": 14,
-   "part": "1/3",
+   "cards": 51,
+   "part": "1/2",
    "kind": "study",
    "decks": [
     "1. Specialties::Haematology::Transfusion Reactions",
@@ -3083,13 +3052,13 @@
    "extra": ""
   },
   {
-   "date": "2027-03-08",
-   "start": "2027-03-08T17:30:00+00:00",
-   "end": "2027-03-08T18:30:00+00:00",
+   "date": "2027-03-03",
+   "start": "2027-03-03T17:30:00+00:00",
+   "end": "2027-03-03T18:30:00+00:00",
    "condition": "Haemolytic anaemia",
    "division": "Specialties",
-   "cards": 49,
-   "part": "2/3",
+   "cards": 40,
+   "part": "2/2",
    "kind": "study",
    "decks": [
     "1. Specialties::Haematology::Transfusion Reactions",
@@ -3098,24 +3067,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-09",
-   "start": "2027-03-09T17:30:00+00:00",
-   "end": "2027-03-09T18:30:00+00:00",
-   "condition": "Haemolytic anaemia",
-   "division": "Specialties",
-   "cards": 28,
-   "part": "3/3",
-   "kind": "study",
-   "decks": [
-    "1. Specialties::Haematology::Transfusion Reactions",
-    "1. Specialties::Haematology::Haemoglobinopathies"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2027-03-09",
-   "start": "2027-03-09T18:35:00+00:00",
-   "end": "2027-03-09T19:35:00+00:00",
+   "date": "2027-03-03",
+   "start": "2027-03-03T18:35:00+00:00",
+   "end": "2027-03-03T19:35:00+00:00",
    "condition": "Adverse drug reactions (skin)",
    "division": "Specialties",
    "cards": 0,
@@ -3128,9 +3082,9 @@
    "extra": "Covered by: Dermatitis (atopic, contact, irritant)"
   },
   {
-   "date": "2027-03-09",
-   "start": "2027-03-09T19:40:00+00:00",
-   "end": "2027-03-09T20:40:00+00:00",
+   "date": "2027-03-03",
+   "start": "2027-03-03T19:40:00+00:00",
+   "end": "2027-03-03T20:40:00+00:00",
    "condition": "Autoimmune skin disease",
    "division": "Specialties",
    "cards": 0,
@@ -3143,9 +3097,9 @@
    "extra": "Covered by: Psoriasis, Systemic lupus erythematosus"
   },
   {
-   "date": "2027-03-09",
-   "start": "2027-03-09T20:45:00+00:00",
-   "end": "2027-03-09T21:45:00+00:00",
+   "date": "2027-03-03",
+   "start": "2027-03-03T20:45:00+00:00",
+   "end": "2027-03-03T21:45:00+00:00",
    "condition": "Ganglion cyst",
    "division": "Specialties",
    "cards": 0,
@@ -3158,9 +3112,9 @@
    "extra": "Covered by: Baker's cyst, Bursitis"
   },
   {
-   "date": "2027-03-09",
-   "start": "2027-03-09T21:50:00+00:00",
-   "end": "2027-03-09T22:50:00+00:00",
+   "date": "2027-03-03",
+   "start": "2027-03-03T21:50:00+00:00",
+   "end": "2027-03-03T22:50:00+00:00",
    "condition": "Lipoma",
    "division": "Specialties",
    "cards": 0,
@@ -3173,9 +3127,9 @@
    "extra": "Covered by: Fibroadenoma, Fibrocystic change / breast cysts"
   },
   {
-   "date": "2027-03-09",
-   "start": "2027-03-09T22:55:00+00:00",
-   "end": "2027-03-09T23:55:00+00:00",
+   "date": "2027-03-03",
+   "start": "2027-03-03T22:55:00+00:00",
+   "end": "2027-03-03T23:55:00+00:00",
    "condition": "Systemic sclerosis",
    "division": "Specialties",
    "cards": 0,
@@ -3187,9 +3141,9 @@
    "extra": "Covered by: Systemic lupus erythematosus"
   },
   {
-   "date": "2027-03-09",
-   "start": "2027-03-10T00:00:00+00:00",
-   "end": "2027-03-10T01:00:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-04T17:30:00+00:00",
+   "end": "2027-03-04T18:30:00+00:00",
    "condition": "Mobility / balance problems",
    "division": "Specialties",
    "cards": 30,
@@ -3203,9 +3157,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-10T17:30:00+00:00",
-   "end": "2027-03-10T18:30:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-04T18:35:00+00:00",
+   "end": "2027-03-04T19:35:00+00:00",
    "condition": "Adverse drug effects / polypharmacy",
    "division": "Specialties",
    "cards": 0,
@@ -3218,9 +3172,9 @@
    "extra": "Covered by: Patient on anticoagulant therapy, Patient on antiplatelet therapy"
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-10T18:35:00+00:00",
-   "end": "2027-03-10T19:35:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-04T19:40:00+00:00",
+   "end": "2027-03-04T20:40:00+00:00",
    "condition": "Malnutrition",
    "division": "Specialties",
    "cards": 9,
@@ -3233,9 +3187,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-10T19:40:00+00:00",
-   "end": "2027-03-10T20:40:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-04T20:45:00+00:00",
+   "end": "2027-03-04T21:45:00+00:00",
    "condition": "Phobic disorders",
    "division": "Specialties",
    "cards": 3,
@@ -3248,9 +3202,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-10T20:45:00+00:00",
-   "end": "2027-03-10T21:45:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-04T21:50:00+00:00",
+   "end": "2027-03-04T22:50:00+00:00",
    "condition": "Schizoaffective disorder",
    "division": "Specialties",
    "cards": 0,
@@ -3263,9 +3217,9 @@
    "extra": "Covered by: Bipolar affective disorder, Schizophrenia"
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-10T21:50:00+00:00",
-   "end": "2027-03-10T22:50:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-04T22:55:00+00:00",
+   "end": "2027-03-04T23:55:00+00:00",
    "condition": "Contraception",
    "division": "Specialties",
    "cards": 0,
@@ -3278,9 +3232,9 @@
    "extra": "Covered by: Fibroids, Menopause"
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-10T22:55:00+00:00",
-   "end": "2027-03-10T23:55:00+00:00",
+   "date": "2027-03-04",
+   "start": "2027-03-05T00:00:00+00:00",
+   "end": "2027-03-05T01:00:00+00:00",
    "condition": "Reversal of sterilisation / fertility",
    "division": "Specialties",
    "cards": 10,
@@ -3293,9 +3247,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-10",
-   "start": "2027-03-11T00:00:00+00:00",
-   "end": "2027-03-11T01:00:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-05T17:30:00+00:00",
+   "end": "2027-03-05T18:30:00+00:00",
    "condition": "Preterm labour",
    "division": "Specialties",
    "cards": 38,
@@ -3308,9 +3262,9 @@
    "extra": ""
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-11T17:30:00+00:00",
-   "end": "2027-03-11T18:30:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-05T18:35:00+00:00",
+   "end": "2027-03-05T19:35:00+00:00",
    "condition": "Premature rupture of membranes",
    "division": "Specialties",
    "cards": 0,
@@ -3322,9 +3276,9 @@
    "extra": "Covered by: Cord prolapse"
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-11T18:35:00+00:00",
-   "end": "2027-03-11T19:35:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-05T19:40:00+00:00",
+   "end": "2027-03-05T20:40:00+00:00",
    "condition": "Pain relief in labour",
    "division": "Specialties",
    "cards": 0,
@@ -3336,9 +3290,9 @@
    "extra": "Covered by: Cancer pain"
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-11T19:40:00+00:00",
-   "end": "2027-03-11T20:40:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-05T20:45:00+00:00",
+   "end": "2027-03-05T21:45:00+00:00",
    "condition": "Small / large for gestational age",
    "division": "Specialties",
    "cards": 0,
@@ -3351,9 +3305,9 @@
    "extra": "Covered by: Diabetes in pregnancy (gestational and pre-existing), Pre-eclampsia / gestational hypertension"
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-11T20:45:00+00:00",
-   "end": "2027-03-11T21:45:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-05T21:50:00+00:00",
+   "end": "2027-03-05T22:50:00+00:00",
    "condition": "Nipple pain / cracked nipples",
    "division": "Specialties",
    "cards": 0,
@@ -3365,9 +3319,9 @@
    "extra": "Covered by: Breast abscess / mastitis"
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-11T21:50:00+00:00",
-   "end": "2027-03-11T22:50:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-05T22:55:00+00:00",
+   "end": "2027-03-05T23:55:00+00:00",
    "condition": "Upper respiratory tract infection",
    "division": "Specialties",
    "cards": 0,
@@ -3380,9 +3334,9 @@
    "extra": "Covered by: Laryngitis, Peritonsillar cellulitis / abscess (quinsy)"
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-11T22:55:00+00:00",
-   "end": "2027-03-11T23:55:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-06T00:00:00+00:00",
+   "end": "2027-03-06T01:00:00+00:00",
    "condition": "Tetralogy of Fallot",
    "division": "Specialties",
    "cards": 0,
@@ -3394,9 +3348,9 @@
    "extra": "Covered by: Mastoiditis"
   },
   {
-   "date": "2027-03-11",
-   "start": "2027-03-12T00:00:00+00:00",
-   "end": "2027-03-12T01:00:00+00:00",
+   "date": "2027-03-05",
+   "start": "2027-03-06T01:05:00+00:00",
+   "end": "2027-03-06T02:05:00+00:00",
    "condition": "Transposition of the great arteries",
    "division": "Specialties",
    "cards": 0,
@@ -3407,15 +3361,30 @@
     "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
    ],
    "extra": "Covered by: Mastoiditis, Respiratory arrest"
+  },
+  {
+   "date": "2026-12-22",
+   "start": "2026-12-22T17:30:00+00:00",
+   "end": "2026-12-22T18:30:00+00:00",
+   "condition": "Multiple myeloma",
+   "division": "Medicine",
+   "cards": 34,
+   "part": "",
+   "kind": "study",
+   "decks": [
+    "1. Specialties::Haematology::Myeloma"
+   ],
+   "extra": "",
+   "status": "done"
   }
  ],
  "summary": {
-  "run": "2026-12-22T17:21+00:00",
-  "daily": 49,
-  "remaining_cards": 3954,
-  "conditions_left": 216,
-  "finish": "2027-03-11",
+  "run": "2026-12-22T21:21+00:00",
+  "daily": 51,
+  "remaining_cards": 3920,
+  "conditions_left": 215,
+  "finish": "2027-03-05",
   "required_per_day": 25,
-  "recent_per_day": 48.2
+  "recent_per_day": 50.6
  }
 }
