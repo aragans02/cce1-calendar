@@ -19,6 +19,7 @@ CFG = {
     "latest_start_today": "22:30",  # after this, today's plan moves to tomorrow
     "min_per_card": 0.6,      # minutes per new card, from your Anki history
     "event_minutes": 60,      # every condition gets a 1-hour slot
+    "min_reviews": 10,        # shortest review block, minutes
     "gap": 5,                 # minutes between events
     "min_daily": 20,          # never plan fewer new cards than this per day
     "max_daily": 150,         # or more than this
@@ -42,6 +43,7 @@ def esc(s):
 def main():
     decks = json.load(open(sys.argv[1]))
     pace = json.load(open(sys.argv[2]))
+    reviews = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {"sec_per_review": 15, "due_by_offset": {}}
     conds = json.load(open(os.path.join(HERE, "conditions.json")))
     state_path = os.path.join(HERE, "state.json")
     state = json.load(open(state_path)) if os.path.exists(state_path) else {"history": [], "last_plan": []}
@@ -78,12 +80,20 @@ def main():
         key = (ev["date"], ev["condition"], ev.get("part", ""))
         if d < today and key not in seen:
             ev = dict(ev)
-            ev["status"] = "done" if ev["condition"] in complete else "moved"
+            if ev.get("kind") == "reviews":
+                ev["status"] = "past"
+            else:
+                ev["status"] = "done" if ev["condition"] in complete else "moved"
             hist.append(ev)
     # Today's events for conditions you have already finished stay on today, ticked.
     kept_today = []
     for ev in state.get("last_plan", []):
-        if ev["date"] == today.isoformat() and ev["condition"] in complete:
+        if ev["date"] != today.isoformat():
+            continue
+        if ev.get("kind") == "reviews":
+            if int(reviews["due_by_offset"].get("0", 0)) == 0:
+                ev = dict(ev); ev["status"] = "done"; kept_today.append(ev)
+        elif ev["condition"] in complete:
             ev = dict(ev); ev["status"] = "done"; kept_today.append(ev)
 
     remaining = sum(u["new"] for u in units)
@@ -123,6 +133,21 @@ def main():
                      "condition": cond["condition"], "division": cond["division"], "cards": cards,
                      "part": part, "kind": kind, "decks": cond["decks"], "extra": extra})
 
+    # Anki reviews for the whole Medicine deck come first each evening, sized by what is due.
+    spr = float(reviews.get("sec_per_review", 15))
+    for off, n in sorted(((int(k), int(v)) for k, v in reviews["due_by_offset"].items())):
+        if n <= 0:
+            continue
+        d = today + timedelta(days=off)
+        t = clock.get(d) or day_start(d)
+        mins = max(CFG["min_reviews"], 5 * math.ceil(n * spr / 60 / 5))
+        end = t + timedelta(minutes=mins)
+        clock[d] = end + timedelta(minutes=CFG["gap"])
+        plan.append({"date": d.isoformat(), "start": t.isoformat(), "end": end.isoformat(),
+                     "condition": "Anki reviews", "division": "Medicine deck", "cards": n, "part": "",
+                     "kind": "reviews", "decks": ["Medicine (all subdecks)"],
+                     "extra": f"about {mins} min at your average of {spr:.0f} s per review"})
+
     last_day_of = {}
     for u in units:
         if u["new"] == 0:
@@ -155,7 +180,7 @@ def main():
         if left <= 0:
             day, left = day + timedelta(days=1), daily
 
-    finish = max((date.fromisoformat(p["date"]) for p in plan), default=today)
+    finish = max((date.fromisoformat(p["date"]) for p in plan if p["kind"] != "reviews"), default=today)
 
     # Write the feed.
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aragan//Phase 2 study plan//EN",
@@ -173,6 +198,9 @@ def main():
 
     def describe(ev):
         lines_ = [f"{ev['division']}"]
+        if ev["kind"] == "reviews":
+            return (f"{ev['cards']} reviews due in your Medicine deck ({ev['extra']}).\n"
+                    "Forecast from Anki's schedule; it is refreshed every sync, and new cards you learn add to later days.")
         if ev["kind"] == "recap":
             lines_.append(ev["extra"] + ". Quick recap of how this condition fits into those decks.")
         else:
@@ -182,18 +210,25 @@ def main():
         return "\n".join(lines_)
 
     for ev in hist:
+        if ev.get("kind") == "reviews":
+            lines += vevent(ev, f"Anki reviews · {ev['cards']} due", describe(ev))
+            continue
         tag = "✓ " if ev["status"] == "done" else "Moved: "
         lines += vevent(ev, tag + ev["condition"] + (f" ({ev['part']})" if ev.get("part") else ""),
                         describe(ev) + ("\n\nNot finished on the day, so it was rescheduled." if ev["status"] == "moved" else ""))
     for ev in kept_today:
-        lines += vevent(ev, "✓ " + ev["condition"], describe(ev))
-    for i, ev in enumerate(plan):
-        if ev["kind"] == "recap":
+        lines += vevent(ev, "✓ " + (ev["condition"] if ev.get("kind") != "reviews" else "Anki reviews done"), describe(ev))
+    shown = False
+    for ev in sorted(plan, key=lambda e: e["start"]):
+        if ev["kind"] == "reviews":
+            title = f"Anki reviews · {ev['cards']} due"
+        elif ev["kind"] == "recap":
             title = f"Recap: {ev['condition']}"
         else:
             title = f"{ev['condition']}" + (f" ({ev['part']})" if ev["part"] else "") + f" · {ev['cards']} cards"
         desc = describe(ev)
-        if i == 0:
+        if not shown and ev["kind"] != "reviews":
+            shown = True
             desc += (f"\n\nPlan: {daily} new cards a day, {remaining} left across {len(units)} conditions."
                      f" On this pace you finish on {finish.strftime('%d %b %Y')} (target {deadline.strftime('%d %b %Y')}).")
         lines += vevent(ev, title, desc)
