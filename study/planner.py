@@ -18,7 +18,8 @@ CFG = {
     "start": "17:30",         # first event of the evening
     "latest_start_today": "22:30",  # after this, today's plan moves to tomorrow
     "min_per_card": 0.6,      # minutes per new card, from your Anki history
-    "event_minutes": 60,      # every condition gets a 1-hour slot
+    "buffer": 1.2,            # 20% extra time for distractions and hard cards
+    "recap_minutes": 10,      # short recap when a condition's cards sit in an earlier deck
     "min_reviews": 10,        # shortest review block, minutes
     "gap": 5,                 # minutes between events
     "min_daily": 20,          # never plan fewer new cards than this per day
@@ -126,7 +127,10 @@ def main():
 
     def add(d, cond, cards, part, kind, extra=""):
         t = clock.get(d) or day_start(d)
-        mins = CFG["event_minutes"]
+        if kind == "study":
+            mins = max(10, 5 * math.ceil(cards * spn / 60 * CFG["buffer"] / 5))
+        else:
+            mins = CFG["recap_minutes"]
         end = t + timedelta(minutes=mins)
         clock[d] = end + timedelta(minutes=CFG["gap"])
         plan.append({"date": d.isoformat(), "start": t.isoformat(), "end": end.isoformat(),
@@ -135,18 +139,19 @@ def main():
 
     # Anki reviews for the whole Medicine deck come first each evening, sized by what is due.
     spr = float(reviews.get("sec_per_review", 15))
+    spn = float(pace.get("sec_per_new", 23))
     for off, n in sorted(((int(k), int(v)) for k, v in reviews["due_by_offset"].items())):
         if n <= 0:
             continue
         d = today + timedelta(days=off)
         t = clock.get(d) or day_start(d)
-        mins = max(CFG["min_reviews"], 5 * math.ceil(n * spr / 60 / 5))
+        mins = max(CFG["min_reviews"], 5 * math.ceil(n * spr / 60 * CFG["buffer"] / 5))
         end = t + timedelta(minutes=mins)
         clock[d] = end + timedelta(minutes=CFG["gap"])
         plan.append({"date": d.isoformat(), "start": t.isoformat(), "end": end.isoformat(),
                      "condition": "Anki reviews", "division": "Medicine deck", "cards": n, "part": "",
                      "kind": "reviews", "decks": ["Medicine (all subdecks)"],
-                     "extra": f"about {mins} min at your average of {spr:.0f} s per review"})
+                     "extra": f"{mins} min: your average of {spr:.0f} s per review plus 20% extra"})
 
     last_day_of = {}
     for u in units:
@@ -204,7 +209,8 @@ def main():
         if ev["kind"] == "recap":
             lines_.append(ev["extra"] + ". Quick recap of how this condition fits into those decks.")
         else:
-            lines_.append(f"{ev['cards']} new cards" + (f" (part {ev['part']})" if ev["part"] else ""))
+            lines_.append(f"{ev['cards']} new cards" + (f" (part {ev['part']})" if ev["part"] else "")
+                          + f". Timed at your average of {spn:.0f} s per new card, learning steps included, plus 20% extra.")
         lines_.append("Decks:")
         lines_ += ["- " + p for p in ev["decks"]]
         return "\n".join(lines_)
