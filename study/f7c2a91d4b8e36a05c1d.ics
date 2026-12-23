@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2b9b9d3fb8ac2be691ea@phase2-study
-DTSTAMP:20261222T221536Z
+DTSTAMP:20261223T122118Z
 DTSTART:20261220T204500Z
 DTEND:20261220T214500Z
 SUMMARY:✓ Multiple sclerosis (1/2)
@@ -19,7 +19,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5262e97d0e09a39515d2@phase2-study
-DTSTAMP:20261222T221536Z
+DTSTAMP:20261223T122118Z
 DTSTART:20261221T212500Z
 DTEND:20261221T222500Z
 SUMMARY:✓ Giant cell arteritis
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:66df3b3d3d603e84d2c8@phase2-study
-DTSTAMP:20261222T221536Z
+DTSTAMP:20261223T122118Z
 DTSTART:20261222T173000Z
 DTEND:20261222T183000Z
 SUMMARY:✓ Multiple myeloma
@@ -39,18 +39,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:36eb3fd898665a7bee6a@phase2-study
-DTSTAMP:20261222T221536Z
+DTSTAMP:20261223T122118Z
 DTSTART:20261223T173000Z
 DTEND:20261223T183000Z
 SUMMARY:Rheumatoid arthritis · 45 cards
 DESCRIPTION:Medicine\n45 new cards\nDecks:\n- 3. Surgery::MSK::Rheumatoid A
- rthritis\n\nPlan: 51 new cards a day\, 3920 left across 215 conditions. On
-  this pace you finish on 05 Mar 2027 (target 31 May 2027).
+ rthritis\n\nPlan: 45 new cards a day\, 3920 left across 215 conditions. On
+  this pace you finish on 16 Mar 2027 (target 31 May 2027).
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:59f68ab20629ab744b44@phase2-study
-DTSTAMP:20261222T221536Z
+DTSTAMP:20261223T122118Z
 DTSTART:20261224T173000Z
 DTEND:20261224T183000Z
 SUMMARY:Systemic lupus erythematosus · 41 cards
@@ -59,40 +59,30 @@ DESCRIPTION:Medicine\n41 new cards\nDecks:\n- 3. Surgery::MSK::Systemic Lup
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:120379627c0cb0258110@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261224T183500Z
-DTEND:20261224T193500Z
-SUMMARY:Hepatitis (1/3) · 10 cards
-DESCRIPTION:Medicine\n10 new cards (part 1/3)\nDecks:\n- 2. Medicine::Gastr
- oenterology::Hepatitis
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:fed4aff0a5f25ed3420d@phase2-study
-DTSTAMP:20261222T221536Z
+UID:a8f29052e745a3ac172e@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20261225T173000Z
 DTEND:20261225T183000Z
-SUMMARY:Hepatitis (2/3) · 51 cards
-DESCRIPTION:Medicine\n51 new cards (part 2/3)\nDecks:\n- 2. Medicine::Gastr
+SUMMARY:Hepatitis (1/2) · 45 cards
+DESCRIPTION:Medicine\n45 new cards (part 1/2)\nDecks:\n- 2. Medicine::Gastr
  oenterology::Hepatitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4b4f1d50d9ed83714db5@phase2-study
-DTSTAMP:20261222T221536Z
+UID:917f0179ec593a528dfe@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20261226T173000Z
 DTEND:20261226T183000Z
-SUMMARY:Hepatitis (3/3) · 42 cards
-DESCRIPTION:Medicine\n42 new cards (part 3/3)\nDecks:\n- 2. Medicine::Gastr
+SUMMARY:Hepatitis (2/2) · 58 cards
+DESCRIPTION:Medicine\n58 new cards (part 2/2)\nDecks:\n- 2. Medicine::Gastr
  oenterology::Hepatitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:bb8998798848ff419978@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261226T183500Z
-DTEND:20261226T193500Z
+UID:858cb85e3cf726441068@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20261227T173000Z
+DTEND:20261227T183000Z
 SUMMARY:Viral gastroenteritis · 24 cards
 DESCRIPTION:Medicine\n24 new cards\nDecks:\n- 2. Medicine::Infectious Disea
  ses::Gastroenteritis::Viral
@@ -100,59 +90,59 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a26306cedde07407b63a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261227T173000Z
-DTEND:20261227T183000Z
+DTSTAMP:20261223T122118Z
+DTSTART:20261227T183500Z
+DTEND:20261227T193500Z
 SUMMARY:Glandular fever · 24 cards
 DESCRIPTION:Medicine\n24 new cards\nDecks:\n- 3. Surgery::ENT::Infectious M
  ononucleosis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f9a974467ba993c715a2@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261227T183500Z
-DTEND:20261227T193500Z
-SUMMARY:Poisoning / drug overdose (1/4) · 27 cards
-DESCRIPTION:Medicine\n27 new cards (part 1/4)\nDecks:\n- 3. Surgery::Anaest
- hetics and Perioperative Care::Drug Overdose
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:ca145c61324d502d4373@phase2-study
-DTSTAMP:20261222T221536Z
+UID:2911444189356f0f2733@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20261228T173000Z
 DTEND:20261228T183000Z
-SUMMARY:Poisoning / drug overdose (2/4) · 51 cards
-DESCRIPTION:Medicine\n51 new cards (part 2/4)\nDecks:\n- 3. Surgery::Anaest
+SUMMARY:Poisoning / drug overdose (1/4) · 45 cards
+DESCRIPTION:Medicine\n45 new cards (part 1/4)\nDecks:\n- 3. Surgery::Anaest
  hetics and Perioperative Care::Drug Overdose
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4cf69b694ab2c734e643@phase2-study
-DTSTAMP:20261222T221536Z
+UID:eb5a7bfc9f774cf47a0a@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20261229T173000Z
 DTEND:20261229T183000Z
-SUMMARY:Poisoning / drug overdose (3/4) · 51 cards
-DESCRIPTION:Medicine\n51 new cards (part 3/4)\nDecks:\n- 3. Surgery::Anaest
+SUMMARY:Poisoning / drug overdose (2/4) · 45 cards
+DESCRIPTION:Medicine\n45 new cards (part 2/4)\nDecks:\n- 3. Surgery::Anaest
  hetics and Perioperative Care::Drug Overdose
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:208a21d7a8fc699687e6@phase2-study
-DTSTAMP:20261222T221536Z
+UID:c8928a742b43fc2d9d5e@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20261230T173000Z
 DTEND:20261230T183000Z
-SUMMARY:Poisoning / drug overdose (4/4) · 27 cards
-DESCRIPTION:Medicine\n27 new cards (part 4/4)\nDecks:\n- 3. Surgery::Anaest
+SUMMARY:Poisoning / drug overdose (3/4) · 45 cards
+DESCRIPTION:Medicine\n45 new cards (part 3/4)\nDecks:\n- 3. Surgery::Anaest
  hetics and Perioperative Care::Drug Overdose
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1543efa6ce9ecddc6544@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261230T183500Z
-DTEND:20261230T193500Z
+UID:b425085459e03cc112ec@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20261231T173000Z
+DTEND:20261231T183000Z
+SUMMARY:Poisoning / drug overdose (4/4) · 21 cards
+DESCRIPTION:Medicine\n21 new cards (part 4/4)\nDecks:\n- 3. Surgery::Anaest
+ hetics and Perioperative Care::Drug Overdose
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f532b98c93d093584695@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20261231T183500Z
+DTEND:20261231T193500Z
 SUMMARY:Drug / alcohol withdrawal · 26 cards
 DESCRIPTION:Medicine\n26 new cards\nDecks:\n- 1. Specialties::Mental Health
  ::Substance Use Disorder::Alcohol Withdrawal / Delirium Tremens\n- 1. Spec
@@ -160,52 +150,52 @@ DESCRIPTION:Medicine\n26 new cards\nDecks:\n- 1. Specialties::Mental Health
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:eda20c6d590196e1d91c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261231T173000Z
-DTEND:20261231T183000Z
+UID:40693c56215f9d2d310a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270101T173000Z
+DTEND:20270101T183000Z
 SUMMARY:Allergic disorders · 41 cards
 DESCRIPTION:Medicine\n41 new cards\nDecks:\n- 3. Surgery::Anaesthetics and 
  Perioperative Care::Anaphylaxis\n- 1. Specialties::Dermatology::Urticaria
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9ae5927239aceae14b53@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20261231T183500Z
-DTEND:20261231T193500Z
-SUMMARY:Electrolyte abnormalities (1/2) · 10 cards
-DESCRIPTION:Medicine\n10 new cards (part 1/2)\nDecks:\n- 2. Medicine::Endoc
- rinology::Hyperparathyroidism\n- 2. Medicine::Endocrinology::Hypoparathyro
- idism\n- 2. Medicine::Renal::Acid-base Abnormality
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:cc97eaac33183bf2d106@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270101T173000Z
-DTEND:20270101T183000Z
-SUMMARY:Electrolyte abnormalities (2/2) · 56 cards
-DESCRIPTION:Medicine\n56 new cards (part 2/2)\nDecks:\n- 2. Medicine::Endoc
- rinology::Hyperparathyroidism\n- 2. Medicine::Endocrinology::Hypoparathyro
- idism\n- 2. Medicine::Renal::Acid-base Abnormality
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:e9e41e159bd613733cf4@phase2-study
-DTSTAMP:20261222T221536Z
+UID:078afe1622a47081ae22@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20270102T173000Z
 DTEND:20270102T183000Z
+SUMMARY:Electrolyte abnormalities (1/2) · 45 cards
+DESCRIPTION:Medicine\n45 new cards (part 1/2)\nDecks:\n- 2. Medicine::Endoc
+ rinology::Hyperparathyroidism\n- 2. Medicine::Endocrinology::Hypoparathyro
+ idism\n- 2. Medicine::Renal::Acid-base Abnormality
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:33bcc9fc4e018a4d67e0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270103T173000Z
+DTEND:20270103T183000Z
+SUMMARY:Electrolyte abnormalities (2/2) · 21 cards
+DESCRIPTION:Medicine\n21 new cards (part 2/2)\nDecks:\n- 2. Medicine::Endoc
+ rinology::Hyperparathyroidism\n- 2. Medicine::Endocrinology::Hypoparathyro
+ idism\n- 2. Medicine::Renal::Acid-base Abnormality
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9db0a2a56f746165f75f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270103T183500Z
+DTEND:20270103T193500Z
 SUMMARY:Guillain-Barré syndrome · 33 cards
 DESCRIPTION:Medicine\n33 new cards\nDecks:\n- 2. Medicine::Infectious Disea
  ses::Gastroenteritis::Bacterial
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:552e54452f0366e9e6f8@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270102T183500Z
-DTEND:20270102T193500Z
+UID:11b4b89b000c69d6a0b8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270104T173000Z
+DTEND:20270104T183000Z
 SUMMARY:Sepsis · 30 cards
 DESCRIPTION:Medicine\n30 new cards\nDecks:\n- 2. Medicine::Infectious Disea
  ses::Toxic Shock Syndrome\n- 2. Medicine::Infectious Diseases::Hospital-ac
@@ -213,51 +203,62 @@ DESCRIPTION:Medicine\n30 new cards\nDecks:\n- 2. Medicine::Infectious Disea
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:68dbcd2fa4d6b2d2a249@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270103T173000Z
-DTEND:20270103T183000Z
-SUMMARY:Fever of unknown origin (1/2) · 51 cards
-DESCRIPTION:Medicine\n51 new cards (part 1/2)\nDecks:\n- 2. Medicine::Cardi
- ology::Infective Endocarditis\n- 2. Medicine::Respiratory::Tuberculosis\n-
-  1. Specialties::Haematology::Lymphoma
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:3ddb6bdf76242647cf64@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270104T173000Z
-DTEND:20270104T183000Z
-SUMMARY:Fever of unknown origin (2/2) · 42 cards
-DESCRIPTION:Medicine\n42 new cards (part 2/2)\nDecks:\n- 2. Medicine::Cardi
- ology::Infective Endocarditis\n- 2. Medicine::Respiratory::Tuberculosis\n-
-  1. Specialties::Haematology::Lymphoma
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:eba841982ccad4c04857@phase2-study
-DTSTAMP:20261222T221536Z
+UID:9174a466a2bd3ab5c057@phase2-study
+DTSTAMP:20261223T122118Z
 DTSTART:20270104T183500Z
 DTEND:20270104T193500Z
+SUMMARY:Fever of unknown origin (1/3) · 15 cards
+DESCRIPTION:Medicine\n15 new cards (part 1/3)\nDecks:\n- 2. Medicine::Cardi
+ ology::Infective Endocarditis\n- 2. Medicine::Respiratory::Tuberculosis\n-
+  1. Specialties::Haematology::Lymphoma
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1d2b77572284d4617c8a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270105T173000Z
+DTEND:20270105T183000Z
+SUMMARY:Fever of unknown origin (2/3) · 45 cards
+DESCRIPTION:Medicine\n45 new cards (part 2/3)\nDecks:\n- 2. Medicine::Cardi
+ ology::Infective Endocarditis\n- 2. Medicine::Respiratory::Tuberculosis\n-
+  1. Specialties::Haematology::Lymphoma
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:baa10f19e4dcce5ce08b@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Fever of unknown origin (3/3) · 33 cards
+DESCRIPTION:Medicine\n33 new cards (part 3/3)\nDecks:\n- 2. Medicine::Cardi
+ ology::Infective Endocarditis\n- 2. Medicine::Respiratory::Tuberculosis\n-
+  1. Specialties::Haematology::Lymphoma
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ca418ad0ed856b64ba2e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270106T183500Z
+DTEND:20270106T193500Z
 SUMMARY:Peritonsillar cellulitis / abscess (quinsy) · 25 cards
 DESCRIPTION:Medicine\n25 new cards\nDecks:\n- 3. Surgery::ENT::Tonsillitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b25a31e64d09516a69a8@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270105T173000Z
-DTEND:20270105T183000Z
+UID:418ee769a7738abc1b13@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270107T173000Z
+DTEND:20270107T183000Z
 SUMMARY:Rhinosinusitis · 25 cards
 DESCRIPTION:Medicine\n25 new cards\nDecks:\n- 3. Surgery::Opthamology::Orbi
  tal Cellulitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:86659c32f8d369558510@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270105T183500Z
-DTEND:20270105T193500Z
+UID:2af5a31a2ad14f7e326f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270107T183500Z
+DTEND:20270107T193500Z
 SUMMARY:Recap: Adverse drug effects
 DESCRIPTION:Medicine\nCovered by: Poisoning / drug overdose. Quick recap of
   how this condition fits into those decks.\nDecks:\n- 3. Surgery::Anaesthe
@@ -266,10 +267,10 @@ DESCRIPTION:Medicine\nCovered by: Poisoning / drug overdose. Quick recap of
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:791e3d2efc1e63a89171@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270105T194000Z
-DTEND:20270105T204000Z
+UID:222ff67c85880fc72483@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270107T194000Z
+DTEND:20270107T204000Z
 SUMMARY:Respiratory arrest · 27 cards
 DESCRIPTION:Medicine\n27 new cards\nDecks:\n- 2. Medicine::Cardiology::Adva
  nced Life Support\n- 3. Surgery::Anaesthetics and Perioperative Care::Resp
@@ -277,10 +278,10 @@ DESCRIPTION:Medicine\n27 new cards\nDecks:\n- 2. Medicine::Cardiology::Adva
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2203d6ce1837a8b37194@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270106T173000Z
-DTEND:20270106T183000Z
+UID:9e88567946e5c962135d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270108T173000Z
+DTEND:20270108T183000Z
 SUMMARY:Trauma · 30 cards
 DESCRIPTION:Medicine\n30 new cards\nDecks:\n- 3. Surgery::Orthopaedics::Low
  er Limb Fractures::Pelvic Fracture\n- 3. Surgery::Orthopaedics::Spinal Fra
@@ -288,10 +289,10 @@ DESCRIPTION:Medicine\n30 new cards\nDecks:\n- 3. Surgery::Orthopaedics::Low
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:771f24ab9e610bae722a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270106T183500Z
-DTEND:20270106T193500Z
+UID:9fc5223faa5ddb076353@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270108T183500Z
+DTEND:20270108T193500Z
 SUMMARY:Recap: ARDS
 DESCRIPTION:Medicine\nCovered by: Respiratory arrest. Quick recap of how th
  is condition fits into those decks.\nDecks:\n- 3. Surgery::Anaesthetics an
@@ -299,50 +300,50 @@ DESCRIPTION:Medicine\nCovered by: Respiratory arrest. Quick recap of how th
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:89b06c4136962b09b8be@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270106T194000Z
-DTEND:20270106T204000Z
+UID:0641ed9d5265f07fb6b4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
 SUMMARY:Baker's cyst · 33 cards
 DESCRIPTION:Medicine\n33 new cards\nDecks:\n- 3. Surgery::MSK::Osteoarthrit
  is\n- 2. Medicine::Cardiology::Deep Vein Thrombosis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:01c30cbc1da682af0d59@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270107T173000Z
-DTEND:20270107T183000Z
+UID:f5dc960cfcb8d7678783@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270110T173000Z
+DTEND:20270110T183000Z
 SUMMARY:Lymphoedema · 30 cards
 DESCRIPTION:Medicine\n30 new cards\nDecks:\n- 1. Specialties::Dermatology::
  Cellulitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7a53fc344e06f2ed03a3@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270107T183500Z
-DTEND:20270107T193500Z
+UID:d1ad8338bdd8dd4b4f1d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270110T183500Z
+DTEND:20270110T193500Z
 SUMMARY:Obesity · 27 cards
 DESCRIPTION:Medicine\n27 new cards\nDecks:\n- 1. Specialties::Obstetrics an
  d Gynaecology::Obesity\n- 3. Surgery::ENT::Obstructive Sleep Apnoea
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0367864969b16a48d797@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270108T173000Z
-DTEND:20270108T183000Z
+UID:183c05685b5bc64bc10b@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270111T173000Z
+DTEND:20270111T183000Z
 SUMMARY:Anal fissure · 23 cards
 DESCRIPTION:Surgery\n23 new cards\nDecks:\n- 3. Surgery::General Surgery::A
  nal Fissures
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f94501e2fdfb7bbe0b72@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270108T183500Z
-DTEND:20270108T193500Z
+UID:952cf05ee6a05cfd54d8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270111T183500Z
+DTEND:20270111T193500Z
 SUMMARY:Constipation · 25 cards
 DESCRIPTION:Surgery\n25 new cards\nDecks:\n- 2. Medicine::Palliative care::
  Symptoms of Terminal Illness::Constipation\n- 1. Specialties::Paediatric::
@@ -350,110 +351,130 @@ DESCRIPTION:Surgery\n25 new cards\nDecks:\n- 2. Medicine::Palliative care::
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9b81343bd9836c17fd6b@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270109T173000Z
-DTEND:20270109T183000Z
+UID:fc39fd8b3422dce2c88e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270112T173000Z
+DTEND:20270112T183000Z
 SUMMARY:Ectopic pregnancy · 35 cards
 DESCRIPTION:Surgery\n35 new cards\nDecks:\n- 1. Specialties::Obstetrics and
   Gynaecology::Ectopic Pregnancy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d12169be092c3b4d549f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270109T183500Z
-DTEND:20270109T193500Z
+UID:f54e83cf13cc78d5f371@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
 SUMMARY:Breast cancer · 32 cards
 DESCRIPTION:Surgery\n32 new cards\nDecks:\n- 3. Surgery::Breast::Breast Can
  cer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9b4c0108b49d9466bc81@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270110T173000Z
-DTEND:20270110T183000Z
+UID:3392dcbd6221b1800baf@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270113T183500Z
+DTEND:20270113T193500Z
 SUMMARY:Fibroadenoma · 15 cards
 DESCRIPTION:Surgery\n15 new cards\nDecks:\n- 3. Surgery::Breast::Fibroadeno
  ma
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4f9ef52ace55cd53ccbe@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270110T183500Z
-DTEND:20270110T193500Z
+UID:9089d8b5f31dcb24d20d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270114T173000Z
+DTEND:20270114T183000Z
 SUMMARY:Fibrocystic change / breast cysts · 16 cards
 DESCRIPTION:Surgery\n16 new cards\nDecks:\n- 3. Surgery::Breast::Breast Cys
  ts
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:6964e0419bf1610203df@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270110T194000Z
-DTEND:20270110T204000Z
+UID:004b27a87934cb3e9338@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270114T183500Z
+DTEND:20270114T193500Z
 SUMMARY:Breast abscess / mastitis · 13 cards
 DESCRIPTION:Surgery\n13 new cards\nDecks:\n- 3. Surgery::Breast::Abscess\n-
   3. Surgery::Breast::Mastitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0b4d13a156841bc5f12a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270111T173000Z
-DTEND:20270111T183000Z
-SUMMARY:Urinary tract calculi · 67 cards
-DESCRIPTION:Surgery\n67 new cards\nDecks:\n- 3. Surgery::Urology::Urinary T
- ract Calculi (Stones)
+UID:80b28538c401d7c90f2e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270114T194000Z
+DTEND:20270114T204000Z
+SUMMARY:Urinary tract calculi (1/2) · 16 cards
+DESCRIPTION:Surgery\n16 new cards (part 1/2)\nDecks:\n- 3. Surgery::Urology
+ ::Urinary Tract Calculi (Stones)
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:36d2ca7a91e589c1431e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270112T173000Z
-DTEND:20270112T183000Z
+UID:26db1516e27a7dd5d078@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270115T173000Z
+DTEND:20270115T183000Z
+SUMMARY:Urinary tract calculi (2/2) · 51 cards
+DESCRIPTION:Surgery\n51 new cards (part 2/2)\nDecks:\n- 3. Surgery::Urology
+ ::Urinary Tract Calculi (Stones)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c37c67cc91a7d0cbfb9a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270116T173000Z
+DTEND:20270116T183000Z
 SUMMARY:Bladder cancer · 33 cards
 DESCRIPTION:Surgery\n33 new cards\nDecks:\n- 3. Surgery::Urology::Bladder C
  ancer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b852ae2df70726be7c06@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270112T183500Z
-DTEND:20270112T193500Z
+UID:564d13b5134ffd498708@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270116T183500Z
+DTEND:20270116T193500Z
 SUMMARY:Testicular cancer · 11 cards
 DESCRIPTION:Surgery\n11 new cards\nDecks:\n- 3. Surgery::Urology::Testicula
  r Cancer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:14611eb9204692675f25@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270112T194000Z
-DTEND:20270112T204000Z
+UID:b20036bdf8f0eed64d3f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270117T173000Z
+DTEND:20270117T183000Z
 SUMMARY:Epididymo-orchitis · 21 cards
 DESCRIPTION:Surgery\n21 new cards\nDecks:\n- 3. Surgery::Urology::Epididymi
  tis & Orchitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:83b56aa312352e7c35be@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270113T173000Z
-DTEND:20270113T183000Z
-SUMMARY:Hernias · 61 cards
-DESCRIPTION:Surgery\n61 new cards\nDecks:\n- 3. Surgery::General Surgery::H
- ernias
+UID:2825a3da6cc07ff39626@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270117T183500Z
+DTEND:20270117T193500Z
+SUMMARY:Hernias (1/2) · 24 cards
+DESCRIPTION:Surgery\n24 new cards (part 1/2)\nDecks:\n- 3. Surgery::General
+  Surgery::Hernias
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:aa3bbbcdfb7937a5f2f9@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270114T173000Z
-DTEND:20270114T183000Z
+UID:45f84072ef732c1096b3@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270118T173000Z
+DTEND:20270118T183000Z
+SUMMARY:Hernias (2/2) · 37 cards
+DESCRIPTION:Surgery\n37 new cards (part 2/2)\nDecks:\n- 3. Surgery::General
+  Surgery::Hernias
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8b6ea7d0e96897d8ad4a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270118T183500Z
+DTEND:20270118T193500Z
 SUMMARY:Recap: Collagen vascular disorders (SLE\, RA)
 DESCRIPTION:Surgery\nCovered by: Rheumatoid arthritis\, Systemic lupus eryt
  hematosus. Quick recap of how this condition fits into those decks.\nDecks
@@ -462,30 +483,30 @@ DESCRIPTION:Surgery\nCovered by: Rheumatoid arthritis\, Systemic lupus eryt
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5a97d7b2fd0895c8f28d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270114T183500Z
-DTEND:20270114T193500Z
-SUMMARY:Lower limb soft tissue injury (1/2) · 51 cards
-DESCRIPTION:Surgery\n51 new cards (part 1/2)\nDecks:\n- 3. Surgery::MSK::So
+UID:1f483fca433c07b51ffb@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270119T173000Z
+DTEND:20270119T183000Z
+SUMMARY:Lower limb soft tissue injury (1/2) · 45 cards
+DESCRIPTION:Surgery\n45 new cards (part 1/2)\nDecks:\n- 3. Surgery::MSK::So
  ft Tissue Injury::Lower Limb
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3b1fc4cdcd3120c2eaec@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270115T173000Z
-DTEND:20270115T183000Z
-SUMMARY:Lower limb soft tissue injury (2/2) · 37 cards
-DESCRIPTION:Surgery\n37 new cards (part 2/2)\nDecks:\n- 3. Surgery::MSK::So
+UID:35485fdc24910e9c2f06@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Lower limb soft tissue injury (2/2) · 43 cards
+DESCRIPTION:Surgery\n43 new cards (part 2/2)\nDecks:\n- 3. Surgery::MSK::So
  ft Tissue Injury::Lower Limb
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5263eda9546fb9a438b3@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270115T183500Z
-DTEND:20270115T193500Z
+UID:2e8bceb807dbf169b45f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270120T183500Z
+DTEND:20270120T193500Z
 SUMMARY:Recap: ACL rupture
 DESCRIPTION:Surgery\nCovered by: Lower limb soft tissue injury. Quick recap
   of how this condition fits into those decks.\nDecks:\n- 3. Surgery::MSK::
@@ -493,10 +514,10 @@ DESCRIPTION:Surgery\nCovered by: Lower limb soft tissue injury. Quick recap
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:089876876ddd0fda9508@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270115T194000Z
-DTEND:20270115T204000Z
+UID:85a834289c2ae6ae1fdf@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270120T194000Z
+DTEND:20270120T204000Z
 SUMMARY:Recap: Ankle sprain
 DESCRIPTION:Surgery\nCovered by: Lower limb soft tissue injury. Quick recap
   of how this condition fits into those decks.\nDecks:\n- 3. Surgery::MSK::
@@ -504,40 +525,40 @@ DESCRIPTION:Surgery\nCovered by: Lower limb soft tissue injury. Quick recap
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ad2add8b6d6ccefba3e4@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270116T173000Z
-DTEND:20270116T183000Z
+UID:a60543a7c20c7aa4fa5b@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270121T173000Z
+DTEND:20270121T183000Z
 SUMMARY:Rotator cuff injury · 40 cards
 DESCRIPTION:Surgery\n40 new cards\nDecks:\n- 3. Surgery::MSK::Soft Tissue I
  njury::Upper Limb::Rotator Cuff Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a34ece2cec416082135f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270116T183500Z
-DTEND:20270116T193500Z
+UID:ea5794efedf088fd51bc@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270121T183500Z
+DTEND:20270121T193500Z
 SUMMARY:Frozen shoulder · 15 cards
 DESCRIPTION:Surgery\n15 new cards\nDecks:\n- 3. Surgery::MSK::Soft Tissue I
  njury::Upper Limb::Adhesive Capsulitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:bfb97f7e1ecf24335b1f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270117T173000Z
-DTEND:20270117T183000Z
+UID:098f2d556a831d39b9d4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270122T173000Z
+DTEND:20270122T183000Z
 SUMMARY:Lower limb fracture · 42 cards
 DESCRIPTION:Surgery\n42 new cards\nDecks:\n- 3. Surgery::Orthopaedics::Lowe
  r Limb Fractures\n- 3. Surgery::Orthopaedics::Fracture Overview
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:198dc340894fc8e6e111@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270117T183500Z
-DTEND:20270117T193500Z
+UID:69532fcaa6357abf8c99@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270122T183500Z
+DTEND:20270122T193500Z
 SUMMARY:Recap: Neck of femur fracture
 DESCRIPTION:Surgery\nCovered by: Lower limb fracture. Quick recap of how th
  is condition fits into those decks.\nDecks:\n- 3. Surgery::Orthopaedics::L
@@ -545,10 +566,10 @@ DESCRIPTION:Surgery\nCovered by: Lower limb fracture. Quick recap of how th
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5820cef2b944b4c3f83d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270117T194000Z
-DTEND:20270117T204000Z
+UID:febdf23960e73938bed9@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270122T194000Z
+DTEND:20270122T204000Z
 SUMMARY:Recap: Fibular fracture
 DESCRIPTION:Surgery\nCovered by: Lower limb fracture. Quick recap of how th
  is condition fits into those decks.\nDecks:\n- 3. Surgery::Orthopaedics::L
@@ -556,54 +577,42 @@ DESCRIPTION:Surgery\nCovered by: Lower limb fracture. Quick recap of how th
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9164a0b8a3f63f4061ac@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270117T204500Z
-DTEND:20270117T214500Z
+UID:7520dc1662fa32943c13@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270123T173000Z
+DTEND:20270123T183000Z
 SUMMARY:Supracondylar elbow fracture · 20 cards
 DESCRIPTION:Surgery\n20 new cards\nDecks:\n- 3. Surgery::Orthopaedics::Uppe
  r Limb Fractures::Humerus Fracture
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:34fbbb8ddcc723da651a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270118T173000Z
-DTEND:20270118T183000Z
+UID:d2c8039e6145de53f1bc@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270123T183500Z
+DTEND:20270123T193500Z
 SUMMARY:Compartment syndrome · 20 cards
 DESCRIPTION:Surgery\n20 new cards\nDecks:\n- 3. Surgery::MSK::Compartment S
  yndrome
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:03c81015a20cb41a1798@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270118T183500Z
-DTEND:20270118T193500Z
-SUMMARY:Spinal cord compression (1/2) · 31 cards
-DESCRIPTION:Surgery\n31 new cards (part 1/2)\nDecks:\n- 2. Medicine::Neurol
- ogy::Spinal Cord Compression\n- 2. Medicine::Palliative care::Metastatic D
- isease::Spinal Metastases\n- 3. Surgery::Neurosurgery::Spinal Cord Compres
- sion::Cauda Equina
+UID:dee50854410a658b7cf8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270124T173000Z
+DTEND:20270124T183000Z
+SUMMARY:Spinal cord compression · 57 cards
+DESCRIPTION:Surgery\n57 new cards\nDecks:\n- 2. Medicine::Neurology::Spinal
+  Cord Compression\n- 2. Medicine::Palliative care::Metastatic Disease::Spi
+ nal Metastases\n- 3. Surgery::Neurosurgery::Spinal Cord Compression::Cauda
+  Equina
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5340001d2fa1e50338c4@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270119T173000Z
-DTEND:20270119T183000Z
-SUMMARY:Spinal cord compression (2/2) · 26 cards
-DESCRIPTION:Surgery\n26 new cards (part 2/2)\nDecks:\n- 2. Medicine::Neurol
- ogy::Spinal Cord Compression\n- 2. Medicine::Palliative care::Metastatic D
- isease::Spinal Metastases\n- 3. Surgery::Neurosurgery::Spinal Cord Compres
- sion::Cauda Equina
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:4328bacb2d9013b94342@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270119T183500Z
-DTEND:20270119T193500Z
+UID:a6007cdcc51e50e28f64@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270125T173000Z
+DTEND:20270125T183000Z
 SUMMARY:Recap: Disc herniation / sciatica
 DESCRIPTION:Surgery\nCovered by: Spinal cord compression. Quick recap of ho
  w this condition fits into those decks.\nDecks:\n- 2. Medicine::Neurology:
@@ -611,20 +620,20 @@ DESCRIPTION:Surgery\nCovered by: Spinal cord compression. Quick recap of ho
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e3e5a1e559729c2f4d5c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270119T194000Z
-DTEND:20270119T204000Z
+UID:613bc8eeb5c483fb173f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270125T183500Z
+DTEND:20270125T193500Z
 SUMMARY:Radiculopathies · 35 cards
 DESCRIPTION:Surgery\n35 new cards\nDecks:\n- 2. Medicine::Neurology::Radicu
  lopathies
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e3ed9b7eb3f670aedee6@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270120T173000Z
-DTEND:20270120T183000Z
+UID:7e3e0243587d03e60e97@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270125T194000Z
+DTEND:20270125T204000Z
 SUMMARY:Recap: Cervical radiculopathy
 DESCRIPTION:Surgery\nCovered by: Radiculopathies. Quick recap of how this c
  ondition fits into those decks.\nDecks:\n- 2. Medicine::Neurology::Radicul
@@ -632,10 +641,10 @@ DESCRIPTION:Surgery\nCovered by: Radiculopathies. Quick recap of how this c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e2fb7c1f42fe3bc960a1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270120T183500Z
-DTEND:20270120T193500Z
+UID:0bd0c4d4d867374bcd1c@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270125T204500Z
+DTEND:20270125T214500Z
 SUMMARY:Recap: Spinal fracture
 DESCRIPTION:Surgery\nCovered by: Trauma. Quick recap of how this condition 
  fits into those decks.\nDecks:\n- 3. Surgery::Orthopaedics::Spinal Fractur
@@ -643,50 +652,60 @@ DESCRIPTION:Surgery\nCovered by: Trauma. Quick recap of how this condition
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:436c1ca48a4a5484e769@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270120T194000Z
-DTEND:20270120T204000Z
-SUMMARY:Spinal cord injury · 67 cards
-DESCRIPTION:Surgery\n67 new cards\nDecks:\n- 3. Surgery::Neurosurgery::Spin
- al Cord Injury
+UID:962a82e158186ca7dcf8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270125T215000Z
+DTEND:20270125T225000Z
+SUMMARY:Spinal cord injury (1/2) · 10 cards
+DESCRIPTION:Surgery\n10 new cards (part 1/2)\nDecks:\n- 3. Surgery::Neurosu
+ rgery::Spinal Cord Injury
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:727c7429c1f48720d1ca@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270121T173000Z
-DTEND:20270121T183000Z
+UID:ff6ac28783d9183cbb2a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270126T173000Z
+DTEND:20270126T183000Z
+SUMMARY:Spinal cord injury (2/2) · 57 cards
+DESCRIPTION:Surgery\n57 new cards (part 2/2)\nDecks:\n- 3. Surgery::Neurosu
+ rgery::Spinal Cord Injury
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4dfa527bb2911add251a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270127T173000Z
+DTEND:20270127T183000Z
 SUMMARY:Myasthenia gravis · 33 cards
 DESCRIPTION:Surgery\n33 new cards\nDecks:\n- 2. Medicine::Neurology::Myasth
  enia Gravis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:15d2b8755ab927575be7@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270121T183500Z
-DTEND:20270121T193500Z
+UID:6e4db2c88adac6d22e24@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270127T183500Z
+DTEND:20270127T193500Z
 SUMMARY:Retinal detachment · 22 cards
 DESCRIPTION:Surgery\n22 new cards\nDecks:\n- 3. Surgery::Opthamology::Retin
  al Detachment
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:52a6e2556aa8b85b4182@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270122T173000Z
-DTEND:20270122T183000Z
+UID:61663a7b56040a375b0f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270128T173000Z
+DTEND:20270128T183000Z
 SUMMARY:Glaucoma (open and closed angle) · 43 cards
 DESCRIPTION:Surgery\n43 new cards\nDecks:\n- 3. Surgery::Opthamology::Glauc
  oma
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ef978200bc35c07c1a48@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270122T183500Z
-DTEND:20270122T193500Z
+UID:69d1b42433235eb773a6@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270128T183500Z
+DTEND:20270128T193500Z
 SUMMARY:Recap: Ocular hypertension
 DESCRIPTION:Surgery\nCovered by: Glaucoma (open and closed angle). Quick re
  cap of how this condition fits into those decks.\nDecks:\n- 3. Surgery::Op
@@ -694,30 +713,30 @@ DESCRIPTION:Surgery\nCovered by: Glaucoma (open and closed angle). Quick re
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:8f8b9eedcb94d056ed7a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270122T194000Z
-DTEND:20270122T204000Z
+UID:f0d5fd52b95bf6269acb@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270129T173000Z
+DTEND:20270129T183000Z
 SUMMARY:Acute iritis (anterior uveitis) · 20 cards
 DESCRIPTION:Surgery\n20 new cards\nDecks:\n- 3. Surgery::Opthamology::Uveit
  is
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a5ddfe4ca0595b75fb84@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270123T173000Z
-DTEND:20270123T183000Z
+UID:c80478d29d09f0e512a4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270129T183500Z
+DTEND:20270129T193500Z
 SUMMARY:Conjunctivitis · 22 cards
 DESCRIPTION:Surgery\n22 new cards\nDecks:\n- 3. Surgery::Opthamology::Conju
  nctivitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ecb8dcd0f318bc763d43@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270123T183500Z
-DTEND:20270123T193500Z
+UID:00b6f55dc33ad719a2b0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270129T194000Z
+DTEND:20270129T204000Z
 SUMMARY:Recap: Allergic conjunctivitis
 DESCRIPTION:Surgery\nCovered by: Conjunctivitis. Quick recap of how this co
  ndition fits into those decks.\nDecks:\n- 3. Surgery::Opthamology::Conjunc
@@ -725,49 +744,49 @@ DESCRIPTION:Surgery\nCovered by: Conjunctivitis. Quick recap of how this co
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2a4d8c174a2cecb7d988@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270123T194000Z
-DTEND:20270123T204000Z
+UID:6d82cfb9d2c6f5ed26a0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270129T204500Z
+DTEND:20270129T214500Z
 SUMMARY:Herpetic eye disease · 9 cards
 DESCRIPTION:Surgery\n9 new cards\nDecks:\n- 3. Surgery::Opthamology::Kerati
  tis::Microbial
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3a688caf0f615e858aac@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270123T204500Z
-DTEND:20270123T214500Z
+UID:50c90e55590b10230aab@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270130T173000Z
+DTEND:20270130T183000Z
 SUMMARY:Optic neuritis · 14 cards
 DESCRIPTION:Surgery\n14 new cards\nDecks:\n- 2. Medicine::Neurology::Optic 
  Neuritis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4b5ed405aa7f594ecc7c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270124T173000Z
-DTEND:20270124T183000Z
+UID:2f0091b1bcfb0afbcead@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270130T183500Z
+DTEND:20270130T193500Z
 SUMMARY:Otitis media · 35 cards
 DESCRIPTION:Surgery\n35 new cards\nDecks:\n- 3. Surgery::ENT::Otitis::Media
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:800146c8aabdf1841ed8@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270124T183500Z
-DTEND:20270124T193500Z
+UID:16747560009b0b0590f5@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270131T173000Z
+DTEND:20270131T183000Z
 SUMMARY:Otitis externa · 30 cards
 DESCRIPTION:Surgery\n30 new cards\nDecks:\n- 3. Surgery::ENT::Otitis::Exter
  na
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:31ab59ae5efcb63eb6d4@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270125T173000Z
-DTEND:20270125T183000Z
+UID:071a2990d51ec6cc6467@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270131T183500Z
+DTEND:20270131T193500Z
 SUMMARY:Recap: Tonsillitis
 DESCRIPTION:Surgery\nCovered by: Peritonsillar cellulitis / abscess (quinsy
  ). Quick recap of how this condition fits into those decks.\nDecks:\n- 3. 
@@ -775,53 +794,53 @@ DESCRIPTION:Surgery\nCovered by: Peritonsillar cellulitis / abscess (quinsy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:993b6206717d016d8228@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270125T183500Z
-DTEND:20270125T193500Z
+UID:1802208ed7a7f646792f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270131T194000Z
+DTEND:20270131T204000Z
 SUMMARY:Acoustic neuroma / CPA tumour · 19 cards
 DESCRIPTION:Surgery\n19 new cards\nDecks:\n- 3. Surgery::ENT::Acoustic Neur
  oma
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:745f27af62920fcbc77c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270125T194000Z
-DTEND:20270125T204000Z
-SUMMARY:Leukaemia (1/3) · 32 cards
-DESCRIPTION:Surgery\n32 new cards (part 1/3)\nDecks:\n- 1. Specialties::Hae
+UID:fe3d18491dc6a86d14ed@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270201T173000Z
+DTEND:20270201T183000Z
+SUMMARY:Leukaemia (1/3) · 45 cards
+DESCRIPTION:Surgery\n45 new cards (part 1/3)\nDecks:\n- 1. Specialties::Hae
  matology::Leukaemia\n- 1. Specialties::Haematology::Myeloproliferative Dis
  orders::Chronic Myeloid Leukaemia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:fdb3f508e9e6b1c33434@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270126T173000Z
-DTEND:20270126T183000Z
-SUMMARY:Leukaemia (2/3) · 51 cards
-DESCRIPTION:Surgery\n51 new cards (part 2/3)\nDecks:\n- 1. Specialties::Hae
+UID:df83e808b341c1fbdf22@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270202T173000Z
+DTEND:20270202T183000Z
+SUMMARY:Leukaemia (2/3) · 45 cards
+DESCRIPTION:Surgery\n45 new cards (part 2/3)\nDecks:\n- 1. Specialties::Hae
  matology::Leukaemia\n- 1. Specialties::Haematology::Myeloproliferative Dis
  orders::Chronic Myeloid Leukaemia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:88042916c976b0183c20@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270127T173000Z
-DTEND:20270127T183000Z
-SUMMARY:Leukaemia (3/3) · 36 cards
-DESCRIPTION:Surgery\n36 new cards (part 3/3)\nDecks:\n- 1. Specialties::Hae
+UID:154f863e45d8f18f242e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270203T173000Z
+DTEND:20270203T183000Z
+SUMMARY:Leukaemia (3/3) · 29 cards
+DESCRIPTION:Surgery\n29 new cards (part 3/3)\nDecks:\n- 1. Specialties::Hae
  matology::Leukaemia\n- 1. Specialties::Haematology::Myeloproliferative Dis
  orders::Chronic Myeloid Leukaemia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ed9f54ce36df1bb8803e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270127T183500Z
-DTEND:20270127T193500Z
+UID:4494ba51bc1d44f3e3cf@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270203T183500Z
+DTEND:20270203T193500Z
 SUMMARY:Recap: Cervical lymphadenopathy
 DESCRIPTION:Surgery\nCovered by: Fever of unknown origin. Quick recap of ho
  w this condition fits into those decks.\nDecks:\n- 1. Specialties::Haemato
@@ -829,20 +848,20 @@ DESCRIPTION:Surgery\nCovered by: Fever of unknown origin. Quick recap of ho
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7e9f8244ec70bb8bc654@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270128T173000Z
-DTEND:20270128T183000Z
+UID:1dc061953c1a14a67722@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270204T173000Z
+DTEND:20270204T183000Z
 SUMMARY:Salivary gland disease · 33 cards
 DESCRIPTION:Surgery\n33 new cards\nDecks:\n- 1. Specialties::Paediatric::In
  fection::Mumps
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a6da5b0f97fbc62b0f02@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270128T183500Z
-DTEND:20270128T193500Z
+UID:feeb184413d040c72f57@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270204T183500Z
+DTEND:20270204T193500Z
 SUMMARY:Recap: Anaphylaxis
 DESCRIPTION:Surgery\nCovered by: Allergic disorders. Quick recap of how thi
  s condition fits into those decks.\nDecks:\n- 3. Surgery::Anaesthetics and
@@ -850,10 +869,10 @@ DESCRIPTION:Surgery\nCovered by: Allergic disorders. Quick recap of how thi
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:df3926a499a284115e61@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270128T194000Z
-DTEND:20270128T204000Z
+UID:5e50e99a4db6c4425fbb@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270204T194000Z
+DTEND:20270204T204000Z
 SUMMARY:Recap: Respiratory failure
 DESCRIPTION:Surgery\nCovered by: Respiratory arrest. Quick recap of how thi
  s condition fits into those decks.\nDecks:\n- 3. Surgery::Anaesthetics and
@@ -861,50 +880,50 @@ DESCRIPTION:Surgery\nCovered by: Respiratory arrest. Quick recap of how thi
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:528d5e8ffc19c6212d0a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270128T204500Z
-DTEND:20270128T214500Z
-SUMMARY:Substance use / adverse drug effects (1/2) · 18 cards
-DESCRIPTION:Surgery\n18 new cards (part 1/2)\nDecks:\n- 1. Specialties::Men
+UID:28a0dad141b9830ec866@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270204T204500Z
+DTEND:20270204T214500Z
+SUMMARY:Substance use / adverse drug effects (1/2) · 12 cards
+DESCRIPTION:Surgery\n12 new cards (part 1/2)\nDecks:\n- 1. Specialties::Men
  tal Health::Substance Use Disorder
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2c896c7cabb3626b48e3@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270129T173000Z
-DTEND:20270129T183000Z
-SUMMARY:Substance use / adverse drug effects (2/2) · 39 cards
-DESCRIPTION:Surgery\n39 new cards (part 2/2)\nDecks:\n- 1. Specialties::Men
+UID:8ceb2410407e7e228bb2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270205T173000Z
+DTEND:20270205T183000Z
+SUMMARY:Substance use / adverse drug effects (2/2) · 45 cards
+DESCRIPTION:Surgery\n45 new cards (part 2/2)\nDecks:\n- 1. Specialties::Men
  tal Health::Substance Use Disorder
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b571cb24d591b033cdfc@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270129T183500Z
-DTEND:20270129T193500Z
+UID:6ec7fbd94fa21e8596b0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270206T173000Z
+DTEND:20270206T183000Z
 SUMMARY:Recap: Fat necrosis
 DESCRIPTION:Surgery\nCovered by: Breast cancer. Quick recap of how this con
  dition fits into those decks.\nDecks:\n- 3. Surgery::Breast::Breast Cancer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2d855083bcda46523386@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270129T194000Z
-DTEND:20270129T204000Z
+UID:8a6f00c00d486f1c9022@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270206T183500Z
+DTEND:20270206T193500Z
 SUMMARY:Lipoma / epidermoid cyst · 14 cards
 DESCRIPTION:Surgery\n14 new cards\nDecks:\n- 3. Surgery::Breast::Breast Cys
  ts\n- 3. Surgery::Opthamology::Benign Eyelid Disorders::Chalazion
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1bc36e66c5396d46aa25@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270130T173000Z
-DTEND:20270130T183000Z
+UID:38ed1ffa022ea2fba762@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270206T194000Z
+DTEND:20270206T204000Z
 SUMMARY:Recap: Hydrocoele
 DESCRIPTION:Surgery\nCovered by: Hernias\, Testicular cancer. Quick recap o
  f how this condition fits into those decks.\nDecks:\n- 3. Surgery::General
@@ -912,10 +931,10 @@ DESCRIPTION:Surgery\nCovered by: Hernias\, Testicular cancer. Quick recap o
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9dc153ef86d1c5ce0590@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270130T183500Z
-DTEND:20270130T193500Z
+UID:84ba229d79809e74971a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270206T204500Z
+DTEND:20270206T214500Z
 SUMMARY:Recap: Varicocoele
 DESCRIPTION:Surgery\nCovered by: Epididymo-orchitis\, Testicular cancer. Qu
  ick recap of how this condition fits into those decks.\nDecks:\n- 3. Surge
@@ -924,10 +943,10 @@ DESCRIPTION:Surgery\nCovered by: Epididymo-orchitis\, Testicular cancer. Qu
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0641e9e81a418aead5ee@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270130T194000Z
-DTEND:20270130T204000Z
+UID:07577c3c8df55facbdec@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270206T215000Z
+DTEND:20270206T225000Z
 SUMMARY:ACJ dislocation · 36 cards
 DESCRIPTION:Surgery\n36 new cards\nDecks:\n- 3. Surgery::MSK::Soft Tissue I
  njury::Upper Limb::Shoulder Dislocation\n- 3. Surgery::Orthopaedics::Upper
@@ -935,10 +954,10 @@ DESCRIPTION:Surgery\n36 new cards\nDecks:\n- 3. Surgery::MSK::Soft Tissue I
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:70caa192aba8a8eb6d0d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270130T204500Z
-DTEND:20270130T214500Z
+UID:cef00bac78a1924db90d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270207T173000Z
+DTEND:20270207T183000Z
 SUMMARY:Recap: Hip dislocation
 DESCRIPTION:Surgery\nCovered by: ACJ dislocation\, Lower limb fracture. Qui
  ck recap of how this condition fits into those decks.\nDecks:\n- 3. Surger
@@ -947,10 +966,10 @@ DESCRIPTION:Surgery\nCovered by: ACJ dislocation\, Lower limb fracture. Qui
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:48e375c2dda73d392a5e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270130T215000Z
-DTEND:20270130T225000Z
+UID:e965b92ad775f636d2b6@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270207T183500Z
+DTEND:20270207T193500Z
 SUMMARY:Recap: Carpal tunnel syndrome
 DESCRIPTION:Surgery\nCovered by: Radiculopathies. Quick recap of how this c
  ondition fits into those decks.\nDecks:\n- 2. Medicine::Neurology::Radicul
@@ -958,10 +977,10 @@ DESCRIPTION:Surgery\nCovered by: Radiculopathies. Quick recap of how this c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:bb6f11edda55dc6dfae3@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270130T225500Z
-DTEND:20270130T235500Z
+UID:f4e5533a0a1b1e393035@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270207T194000Z
+DTEND:20270207T204000Z
 SUMMARY:Recap: Common peroneal nerve injury
 DESCRIPTION:Surgery\nCovered by: Radiculopathies. Quick recap of how this c
  ondition fits into those decks.\nDecks:\n- 2. Medicine::Neurology::Radicul
@@ -969,10 +988,10 @@ DESCRIPTION:Surgery\nCovered by: Radiculopathies. Quick recap of how this c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3c00d16825d59c23fd53@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270131T000000Z
-DTEND:20270131T010000Z
+UID:828d2bd877a67dc7c106@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270207T204500Z
+DTEND:20270207T214500Z
 SUMMARY:Recap: Corneal abrasion
 DESCRIPTION:Surgery\nCovered by: Herpetic eye disease. Quick recap of how t
  his condition fits into those decks.\nDecks:\n- 3. Surgery::Opthamology::K
@@ -980,40 +999,40 @@ DESCRIPTION:Surgery\nCovered by: Herpetic eye disease. Quick recap of how t
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:eed6cc15edb9b1007cb6@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270131T010500Z
-DTEND:20270131T020500Z
+UID:50c3752c03418a5b7469@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270207T215000Z
+DTEND:20270207T225000Z
 SUMMARY:Retinal haemorrhage · 31 cards
 DESCRIPTION:Surgery\n31 new cards\nDecks:\n- 3. Surgery::Opthamology::Diabe
  tic Eye Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b3385d86f02c4edc553d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270131T173000Z
-DTEND:20270131T183000Z
+UID:ea1a6e2cc125bd113438@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270207T225500Z
+DTEND:20270207T235500Z
 SUMMARY:Mastoiditis · 21 cards
 DESCRIPTION:Surgery\n21 new cards\nDecks:\n- 3. Surgery::ENT::Otitis::Media
  \n- 2. Medicine::Neurology::Brain Abscess
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3b67d198554a9f036a2b@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270131T183500Z
-DTEND:20270131T193500Z
+UID:369ca3f93f3c4938febb@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270208T173000Z
+DTEND:20270208T183000Z
 SUMMARY:Recap: Cholesteatoma
 DESCRIPTION:Surgery\nCovered by: Otitis media. Quick recap of how this cond
  ition fits into those decks.\nDecks:\n- 3. Surgery::ENT::Otitis::Media
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e24332119f89495f34ce@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270131T194000Z
-DTEND:20270131T204000Z
+UID:e819e5ae33e988e0ff2d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270208T183500Z
+DTEND:20270208T193500Z
 SUMMARY:Recap: Otosclerosis
 DESCRIPTION:Surgery\nCovered by: Otitis media. Quick recap of how this cond
  ition fits into those decks.\nDecks:\n- 3. Surgery::ENT::Otitis::Media::Ot
@@ -1021,10 +1040,10 @@ DESCRIPTION:Surgery\nCovered by: Otitis media. Quick recap of how this cond
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:690c6e5d7d85bbae8a32@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270131T204500Z
-DTEND:20270131T214500Z
+UID:a962818355eee76445b4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270208T194000Z
+DTEND:20270208T204000Z
 SUMMARY:Congenital sensorineural hearing loss · 30 cards
 DESCRIPTION:Surgery\n30 new cards\nDecks:\n- 1. Specialties::Paediatric::In
  fection::Rubella\n- 1. Specialties::Paediatric::Infection::Congenital Infe
@@ -1032,30 +1051,30 @@ DESCRIPTION:Surgery\n30 new cards\nDecks:\n- 1. Specialties::Paediatric::In
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:79ef60496c12dcc0fb18@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270201T173000Z
-DTEND:20270201T183000Z
+UID:0c429078acc6bfa5301f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270208T204500Z
+DTEND:20270208T214500Z
 SUMMARY:Recap: Earwax impaction
 DESCRIPTION:Surgery\nCovered by: Otitis externa. Quick recap of how this co
  ndition fits into those decks.\nDecks:\n- 3. Surgery::ENT::Otitis::Externa
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:59503e0dd3a8fa55ff83@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270201T183500Z
-DTEND:20270201T193500Z
+UID:c6bd0a44326f4a18bbb4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270208T215000Z
+DTEND:20270208T225000Z
 SUMMARY:Recap: Foreign body (ear / nose)
 DESCRIPTION:Surgery\nCovered by: Otitis externa. Quick recap of how this co
  ndition fits into those decks.\nDecks:\n- 3. Surgery::ENT::Otitis::Externa
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:712efc5ededf5c649b37@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270201T194000Z
-DTEND:20270201T204000Z
+UID:2d8bbeee74ba7bbfe811@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270208T225500Z
+DTEND:20270208T235500Z
 SUMMARY:Recap: Ototoxic drugs
 DESCRIPTION:Surgery\nCovered by: Poisoning / drug overdose. Quick recap of 
  how this condition fits into those decks.\nDecks:\n- 3. Surgery::ENT::Meni
@@ -1064,10 +1083,10 @@ DESCRIPTION:Surgery\nCovered by: Poisoning / drug overdose. Quick recap of
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f39ed4726127080e660f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270201T204500Z
-DTEND:20270201T214500Z
+UID:d0d77694fd3c4c55466d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270209T000000Z
+DTEND:20270209T010000Z
 SUMMARY:Recap: Labyrinthitis
 DESCRIPTION:Surgery\nCovered by: Acoustic neuroma / CPA tumour. Quick recap
   of how this condition fits into those decks.\nDecks:\n- 3. Surgery::ENT::
@@ -1075,10 +1094,10 @@ DESCRIPTION:Surgery\nCovered by: Acoustic neuroma / CPA tumour. Quick recap
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f5d9ffbbc09d8962b02d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270201T215000Z
-DTEND:20270201T225000Z
+UID:984075531024a3bf36ad@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270209T010500Z
+DTEND:20270209T020500Z
 SUMMARY:Recap: Vestibular neuritis
 DESCRIPTION:Surgery\nCovered by: Acoustic neuroma / CPA tumour. Quick recap
   of how this condition fits into those decks.\nDecks:\n- 3. Surgery::ENT::
@@ -1086,70 +1105,82 @@ DESCRIPTION:Surgery\nCovered by: Acoustic neuroma / CPA tumour. Quick recap
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:c9affc594fefa3870929@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270201T225500Z
-DTEND:20270201T235500Z
+UID:28052b7b090a551fc033@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270209T021000Z
+DTEND:20270209T031000Z
 SUMMARY:Ramsay Hunt syndrome · 19 cards
 DESCRIPTION:Surgery\n19 new cards\nDecks:\n- 2. Medicine::Neurology::Bell's
   Palsy\n- 1. Specialties::Paediatric::Infection::Chickenpox
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:c464911ee42f95f92a60@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270202T000000Z
-DTEND:20270202T010000Z
+UID:a96fc99432963cad4fc6@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270209T173000Z
+DTEND:20270209T183000Z
 SUMMARY:Recap: Referred ear pain (e.g. dental)
 DESCRIPTION:Surgery\nCovered by: Otitis media. Quick recap of how this cond
  ition fits into those decks.\nDecks:\n- 3. Surgery::ENT::Otitis::Media
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ec70fcc4876a63a93dcb@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270202T010500Z
-DTEND:20270202T020500Z
+UID:7155605c1e30130e79e0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270209T183500Z
+DTEND:20270209T193500Z
 SUMMARY:Epistaxis · 23 cards
 DESCRIPTION:Surgery\n23 new cards\nDecks:\n- 1. Specialties::Haematology::H
  aemophilia\n- 2. Medicine::Cardiology::Hypertension::Essential
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0998171bead5a48acc5e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270202T173000Z
-DTEND:20270202T183000Z
-SUMMARY:Allergic rhinitis · 49 cards
-DESCRIPTION:Surgery\n49 new cards\nDecks:\n- 1. Specialties::Dermatology::A
- topic Dermatitis (Eczema)\n- 2. Medicine::Respiratory::Asthma::General
+UID:d1978ee45490974cc938@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270209T194000Z
+DTEND:20270209T204000Z
+SUMMARY:Allergic rhinitis (1/2) · 22 cards
+DESCRIPTION:Surgery\n22 new cards (part 1/2)\nDecks:\n- 1. Specialties::Der
+ matology::Atopic Dermatitis (Eczema)\n- 2. Medicine::Respiratory::Asthma::
+ General
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0eb3bd4abd641bb5262a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270203T173000Z
-DTEND:20270203T183000Z
+UID:3c2b660a3499808476d6@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270210T173000Z
+DTEND:20270210T183000Z
+SUMMARY:Allergic rhinitis (2/2) · 27 cards
+DESCRIPTION:Surgery\n27 new cards (part 2/2)\nDecks:\n- 1. Specialties::Der
+ matology::Atopic Dermatitis (Eczema)\n- 2. Medicine::Respiratory::Asthma::
+ General
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3cc85edeedc2429e20b3@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270210T183500Z
+DTEND:20270210T193500Z
 SUMMARY:Non-allergic rhinitis · 24 cards
 DESCRIPTION:Surgery\n24 new cards\nDecks:\n- 2. Medicine::Respiratory::Asth
  ma::General\n- 2. Medicine::Infectious Diseases::Influenza
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a12d64a19b3af424891e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270203T183500Z
-DTEND:20270203T193500Z
+UID:c2dd93845c5480a9fe9d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270211T173000Z
+DTEND:20270211T183000Z
 SUMMARY:Nasal polyps · 13 cards
 DESCRIPTION:Surgery\n13 new cards\nDecks:\n- 1. Specialties::Paediatric::Ge
  netic::Cystic Fibrosis\n- 2. Medicine::Respiratory::Asthma::General
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:159706c0e3914c6f9fa0@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270203T194000Z
-DTEND:20270203T204000Z
+UID:016ca11bf4b45ae8ce6f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270211T183500Z
+DTEND:20270211T193500Z
 SUMMARY:Recap: Deviated nasal septum
 DESCRIPTION:Surgery\nCovered by: Obesity. Quick recap of how this condition
   fits into those decks.\nDecks:\n- 3. Surgery::ENT::Obstructive Sleep Apno
@@ -1157,20 +1188,20 @@ DESCRIPTION:Surgery\nCovered by: Obesity. Quick recap of how this condition
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7559e0cf7a8404198326@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270203T204500Z
-DTEND:20270203T214500Z
+UID:0cec70d16d3fa0062650@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270211T194000Z
+DTEND:20270211T204000Z
 SUMMARY:Laryngitis · 10 cards
 DESCRIPTION:Surgery\n10 new cards\nDecks:\n- 1. Specialties::Paediatric::Re
  spiratory::Croup
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2556e15d9d28f2d97fcf@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270203T215000Z
-DTEND:20270203T225000Z
+UID:a571a39f4a9c344135e8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270211T204500Z
+DTEND:20270211T214500Z
 SUMMARY:Recap: Vocal cord cyst / polyp
 DESCRIPTION:Surgery\nCovered by: Laryngitis. Quick recap of how this condit
  ion fits into those decks.\nDecks:\n- 2. Medicine::Endocrinology::Thyroid 
@@ -1178,10 +1209,10 @@ DESCRIPTION:Surgery\nCovered by: Laryngitis. Quick recap of how this condit
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e3ed33a444df58c7f64f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270203T225500Z
-DTEND:20270203T235500Z
+UID:370e94d751f658cae45e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270211T215000Z
+DTEND:20270211T225000Z
 SUMMARY:Recap: Laryngeal cancer
 DESCRIPTION:Surgery\nCovered by: Substance use / adverse drug effects. Quic
  k recap of how this condition fits into those decks.\nDecks:\n- 2. Medicin
@@ -1190,10 +1221,10 @@ DESCRIPTION:Surgery\nCovered by: Substance use / adverse drug effects. Quic
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a0f6ea227f55970708b1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270204T000000Z
-DTEND:20270204T010000Z
+UID:5cbce52948475b02e534@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270211T225500Z
+DTEND:20270211T235500Z
 SUMMARY:Carcinoma of the tongue base · 21 cards
 DESCRIPTION:Surgery\n21 new cards\nDecks:\n- 1. Specialties::Dermatology::S
  kin Cancer::Squamous Cell Carcinoma\n- 2. Medicine::Infectious Diseases::S
@@ -1201,10 +1232,10 @@ DESCRIPTION:Surgery\n21 new cards\nDecks:\n- 1. Specialties::Dermatology::S
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:6a7e69688b7d57153a19@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270204T173000Z
-DTEND:20270204T183000Z
+UID:5548aea2d456591e180d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270212T000000Z
+DTEND:20270212T010000Z
 SUMMARY:Recap: Branchial cyst
 DESCRIPTION:Surgery\nCovered by: Fever of unknown origin. Quick recap of ho
  w this condition fits into those decks.\nDecks:\n- 2. Medicine::Endocrinol
@@ -1212,10 +1243,10 @@ DESCRIPTION:Surgery\nCovered by: Fever of unknown origin. Quick recap of ho
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:21a3759940f266a217b3@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270204T183500Z
-DTEND:20270204T193500Z
+UID:7e6d315492a32414ba57@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270212T010500Z
+DTEND:20270212T020500Z
 SUMMARY:Recap: Cystic hygroma
 DESCRIPTION:Surgery\nCovered by: Fever of unknown origin. Quick recap of ho
  w this condition fits into those decks.\nDecks:\n- 2. Medicine::Endocrinol
@@ -1223,10 +1254,10 @@ DESCRIPTION:Surgery\nCovered by: Fever of unknown origin. Quick recap of ho
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2e4d0582982e508bc616@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270204T194000Z
-DTEND:20270204T204000Z
+UID:13e1e5a467041497cfd8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270212T173000Z
+DTEND:20270212T183000Z
 SUMMARY:HIV / viral infections · 33 cards
 DESCRIPTION:Surgery\n33 new cards\nDecks:\n- 2. Medicine::Infectious Diseas
  es::Gastroenteritis::Parasitic\n- 2. Medicine::Neurology::Meningitis::Fung
@@ -1234,10 +1265,10 @@ DESCRIPTION:Surgery\n33 new cards\nDecks:\n- 2. Medicine::Infectious Diseas
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:84d8dcab36938c804b13@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270204T204500Z
-DTEND:20270204T214500Z
+UID:6640c232d2066f4f95e1@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270212T183500Z
+DTEND:20270212T193500Z
 SUMMARY:Massive haemorrhage · 11 cards
 DESCRIPTION:Surgery\n11 new cards\nDecks:\n- 3. Surgery::Orthopaedics::Lowe
  r Limb Fractures::Pelvic Fracture\n- 1. Specialties::Obstetrics and Gynaec
@@ -1245,30 +1276,30 @@ DESCRIPTION:Surgery\n11 new cards\nDecks:\n- 3. Surgery::Orthopaedics::Lowe
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4496874e63caf714b92a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270205T173000Z
-DTEND:20270205T183000Z
-SUMMARY:Sickle cell disease (1/2) · 51 cards
-DESCRIPTION:Specialties\n51 new cards (part 1/2)\nDecks:\n- 1. Specialties:
+UID:3a8f710e768a07db25d0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270213T173000Z
+DTEND:20270213T183000Z
+SUMMARY:Sickle cell disease (1/2) · 45 cards
+DESCRIPTION:Specialties\n45 new cards (part 1/2)\nDecks:\n- 1. Specialties:
  :Haematology::Sickle Cell Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9eb16c574fafa689e5f2@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270206T173000Z
-DTEND:20270206T183000Z
-SUMMARY:Sickle cell disease (2/2) · 21 cards
-DESCRIPTION:Specialties\n21 new cards (part 2/2)\nDecks:\n- 1. Specialties:
+UID:790eca552f9e4277a586@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270214T173000Z
+DTEND:20270214T183000Z
+SUMMARY:Sickle cell disease (2/2) · 27 cards
+DESCRIPTION:Specialties\n27 new cards (part 2/2)\nDecks:\n- 1. Specialties:
  :Haematology::Sickle Cell Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:07572e94cb42643a01ff@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270206T183500Z
-DTEND:20270206T193500Z
+UID:0073a61153e44472287a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270214T183500Z
+DTEND:20270214T193500Z
 SUMMARY:Recap: Haemophilia A
 DESCRIPTION:Specialties\nCovered by: Epistaxis. Quick recap of how this con
  dition fits into those decks.\nDecks:\n- 1. Specialties::Haematology::Haem
@@ -1276,10 +1307,10 @@ DESCRIPTION:Specialties\nCovered by: Epistaxis. Quick recap of how this con
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d3e422a62f9741f4abed@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270206T194000Z
-DTEND:20270206T204000Z
+UID:c73c35103b88e15ac1a2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270214T194000Z
+DTEND:20270214T204000Z
 SUMMARY:Recap: Haemophilia B
 DESCRIPTION:Specialties\nCovered by: Epistaxis. Quick recap of how this con
  dition fits into those decks.\nDecks:\n- 1. Specialties::Haematology::Haem
@@ -1287,20 +1318,20 @@ DESCRIPTION:Specialties\nCovered by: Epistaxis. Quick recap of how this con
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:bc153e206eafb6b222ac@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270206T204500Z
-DTEND:20270206T214500Z
+UID:69b7a803ce36384b2060@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270214T204500Z
+DTEND:20270214T214500Z
 SUMMARY:Disseminated intravascular coagulation · 24 cards
 DESCRIPTION:Specialties\n24 new cards\nDecks:\n- 1. Specialties::Haematolog
  y::Disseminated Intravascular Coagulation
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:8115cbae1b5c77b20097@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270206T215000Z
-DTEND:20270206T225000Z
+UID:e3ae7de0161df21562f7@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270215T173000Z
+DTEND:20270215T183000Z
 SUMMARY:Recap: Lymphoma
 DESCRIPTION:Specialties\nCovered by: Fever of unknown origin. Quick recap o
  f how this condition fits into those decks.\nDecks:\n- 1. Specialties::Hae
@@ -1308,30 +1339,30 @@ DESCRIPTION:Specialties\nCovered by: Fever of unknown origin. Quick recap o
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0c3daf0d3ef1d6482983@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270207T173000Z
-DTEND:20270207T183000Z
+UID:f42453ab99e74bf35fde@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270215T183500Z
+DTEND:20270215T193500Z
 SUMMARY:Patient on anticoagulant therapy · 27 cards
 DESCRIPTION:Specialties\n27 new cards\nDecks:\n- 3. Surgery::Anaesthetics a
  nd Perioperative Care::Patient on Anti-coagulation Therapy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:532059fec44f0cac7ebe@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270207T183500Z
-DTEND:20270207T193500Z
+UID:d276b02df549d90ce891@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270215T194000Z
+DTEND:20270215T204000Z
 SUMMARY:Patient on antiplatelet therapy · 10 cards
 DESCRIPTION:Specialties\n10 new cards\nDecks:\n- 3. Surgery::Anaesthetics a
  nd Perioperative Care::Patient on Anti-platelet Therapy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:68160bf3e4560b4e52ce@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270207T194000Z
-DTEND:20270207T204000Z
+UID:b114afaefbb1c04bb967@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270215T204500Z
+DTEND:20270215T214500Z
 SUMMARY:Recap: Von Willebrand disease
 DESCRIPTION:Specialties\nCovered by: Epistaxis. Quick recap of how this con
  dition fits into those decks.\nDecks:\n- 1. Specialties::Haematology::Haem
@@ -1339,10 +1370,10 @@ DESCRIPTION:Specialties\nCovered by: Epistaxis. Quick recap of how this con
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:60dde99776542943ad30@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270207T204500Z
-DTEND:20270207T214500Z
+UID:1a666c4f8749ed2efe94@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270216T173000Z
+DTEND:20270216T183000Z
 SUMMARY:Dermatitis (atopic\, contact\, irritant) · 30 cards
 DESCRIPTION:Specialties\n30 new cards\nDecks:\n- 1. Specialties::Dermatolog
  y::Atopic Dermatitis (Eczema)\n- 1. Specialties::Dermatology::Contact Derm
@@ -1350,10 +1381,10 @@ DESCRIPTION:Specialties\n30 new cards\nDecks:\n- 1. Specialties::Dermatolog
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:279c2bf87bd06f2c19d2@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270208T173000Z
-DTEND:20270208T183000Z
+UID:c28f2a7336d041298c44@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270216T183500Z
+DTEND:20270216T193500Z
 SUMMARY:Recap: Atopic dermatitis / eczema
 DESCRIPTION:Specialties\nCovered by: Allergic rhinitis. Quick recap of how 
  this condition fits into those decks.\nDecks:\n- 1. Specialties::Dermatolo
@@ -1361,20 +1392,20 @@ DESCRIPTION:Specialties\nCovered by: Allergic rhinitis. Quick recap of how
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:47ce8c00eb380889e276@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270208T183500Z
-DTEND:20270208T193500Z
+UID:aa3acb5b56164ce70be8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270216T194000Z
+DTEND:20270216T204000Z
 SUMMARY:Psoriasis · 27 cards
 DESCRIPTION:Specialties\n27 new cards\nDecks:\n- 1. Specialties::Dermatolog
  y::Psoriasis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:44e67fbad57e6024c10b@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270208T194000Z
-DTEND:20270208T204000Z
+UID:d582492b1cbc027a45fd@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270217T173000Z
+DTEND:20270217T183000Z
 SUMMARY:Bacterial skin infections (impetigo\, folliculitis\, cellulitis) ·
   35 cards
 DESCRIPTION:Specialties\n35 new cards\nDecks:\n- 1. Specialties::Dermatolog
@@ -1383,10 +1414,10 @@ DESCRIPTION:Specialties\n35 new cards\nDecks:\n- 1. Specialties::Dermatolog
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4b9754429c1063930c63@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270209T173000Z
-DTEND:20270209T183000Z
+UID:faba643a205f4fa50aca@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270217T183500Z
+DTEND:20270217T193500Z
 SUMMARY:Recap: Impetigo
 DESCRIPTION:Specialties\nCovered by: Bacterial skin infections (impetigo\, 
  folliculitis\, cellulitis). Quick recap of how this condition fits into th
@@ -1394,10 +1425,10 @@ DESCRIPTION:Specialties\nCovered by: Bacterial skin infections (impetigo\,
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1b8b7559c7dae54b0d79@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270209T183500Z
-DTEND:20270209T193500Z
+UID:38b0cc03b18b83dab736@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270217T194000Z
+DTEND:20270217T204000Z
 SUMMARY:Recap: Cellulitis
 DESCRIPTION:Specialties\nCovered by: Lymphoedema. Quick recap of how this c
  ondition fits into those decks.\nDecks:\n- 1. Specialties::Dermatology::Ce
@@ -1405,34 +1436,46 @@ DESCRIPTION:Specialties\nCovered by: Lymphoedema. Quick recap of how this c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d1e05ec2c05a57e39142@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270209T194000Z
-DTEND:20270209T204000Z
+UID:0b76074788f401ab2f45@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270217T204500Z
+DTEND:20270217T214500Z
 SUMMARY:Fungal skin infections (candida\, tinea\, pityriasis versicolor) (1
- /2) · 51 cards
-DESCRIPTION:Specialties\n51 new cards (part 1/2)\nDecks:\n- 1. Specialties:
+ /3) · 10 cards
+DESCRIPTION:Specialties\n10 new cards (part 1/3)\nDecks:\n- 1. Specialties:
  :Dermatology::Fungal Infections\n- 2. Medicine::Infectious Diseases::Candi
  diasis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:c1f30b413ab1ea795caa@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270210T173000Z
-DTEND:20270210T183000Z
+UID:a0475a5e4c247136c930@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270218T173000Z
+DTEND:20270218T183000Z
 SUMMARY:Fungal skin infections (candida\, tinea\, pityriasis versicolor) (2
- /2) · 49 cards
-DESCRIPTION:Specialties\n49 new cards (part 2/2)\nDecks:\n- 1. Specialties:
+ /3) · 45 cards
+DESCRIPTION:Specialties\n45 new cards (part 2/3)\nDecks:\n- 1. Specialties:
  :Dermatology::Fungal Infections\n- 2. Medicine::Infectious Diseases::Candi
  diasis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3e3acde3be8c1df0eccf@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270211T173000Z
-DTEND:20270211T183000Z
+UID:852eac57f9bb851e13ae@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270219T173000Z
+DTEND:20270219T183000Z
+SUMMARY:Fungal skin infections (candida\, tinea\, pityriasis versicolor) (3
+ /3) · 45 cards
+DESCRIPTION:Specialties\n45 new cards (part 3/3)\nDecks:\n- 1. Specialties:
+ :Dermatology::Fungal Infections\n- 2. Medicine::Infectious Diseases::Candi
+ diasis
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7ab9e5be773f41626fab@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270220T173000Z
+DTEND:20270220T183000Z
 SUMMARY:Viral skin infections (HSV\, zoster\, molluscum) · 37 cards
 DESCRIPTION:Specialties\n37 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Herpes Simplex Virus (HSV)\n- 1. Specialties::Paediatric::Infectio
@@ -1440,10 +1483,10 @@ DESCRIPTION:Specialties\n37 new cards\nDecks:\n- 2. Medicine::Infectious Di
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:09645c010f1b65ae88ce@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270211T183500Z
-DTEND:20270211T193500Z
+UID:9b74bd6d6e7aa017dec5@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270220T183500Z
+DTEND:20270220T193500Z
 SUMMARY:Recap: Herpes simplex virus
 DESCRIPTION:Specialties\nCovered by: Viral skin infections (HSV\, zoster\, 
  molluscum). Quick recap of how this condition fits into those decks.\nDeck
@@ -1451,40 +1494,40 @@ DESCRIPTION:Specialties\nCovered by: Viral skin infections (HSV\, zoster\,
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:042d23b7d01f8639f5c2@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270211T194000Z
-DTEND:20270211T204000Z
+UID:1afa74d4d35e4f364ddd@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270220T194000Z
+DTEND:20270220T204000Z
 SUMMARY:Warts / seborrhoeic keratoses · 21 cards
 DESCRIPTION:Specialties\n21 new cards\nDecks:\n- 1. Specialties::Dermatolog
  y::Cutaneous Warts
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ef5563fff49e54a47223@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270212T173000Z
-DTEND:20270212T183000Z
+UID:b368e44947df9d2209c0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270221T173000Z
+DTEND:20270221T183000Z
 SUMMARY:Scabies · 23 cards
 DESCRIPTION:Specialties\n23 new cards\nDecks:\n- 1. Specialties::Dermatolog
  y::Scabies
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e1f6003debdb9af1a1a1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270212T183500Z
-DTEND:20270212T193500Z
+UID:d683fb39c3c89c2dde3a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270221T183500Z
+DTEND:20270221T193500Z
 SUMMARY:Basal cell carcinoma · 20 cards
 DESCRIPTION:Specialties\n20 new cards\nDecks:\n- 1. Specialties::Dermatolog
  y::Skin Cancer::Basal Cell Carcinoma
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ff3ddf496d717454915a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270212T194000Z
-DTEND:20270212T204000Z
+UID:5a7ddb357a71ff0b1e93@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270221T194000Z
+DTEND:20270221T204000Z
 SUMMARY:Recap: Squamous cell carcinoma
 DESCRIPTION:Specialties\nCovered by: Carcinoma of the tongue base. Quick re
  cap of how this condition fits into those decks.\nDecks:\n- 1. Specialties
@@ -1492,20 +1535,20 @@ DESCRIPTION:Specialties\nCovered by: Carcinoma of the tongue base. Quick re
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3d2d36cf5ee78330a579@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270213T173000Z
-DTEND:20270213T183000Z
+UID:4e1a659186a96ea1cee2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270222T173000Z
+DTEND:20270222T183000Z
 SUMMARY:Malignant melanoma · 35 cards
 DESCRIPTION:Specialties\n35 new cards\nDecks:\n- 1. Specialties::Dermatolog
  y::Skin Cancer::Melanoma
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:aea7737226845de2035b@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270213T183500Z
-DTEND:20270213T193500Z
+UID:b97de22d84b409310c89@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270222T183500Z
+DTEND:20270222T193500Z
 SUMMARY:Recap: Bowen's disease
 DESCRIPTION:Specialties\nCovered by: Carcinoma of the tongue base. Quick re
  cap of how this condition fits into those decks.\nDecks:\n- 1. Specialties
@@ -1513,10 +1556,10 @@ DESCRIPTION:Specialties\nCovered by: Carcinoma of the tongue base. Quick re
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ee363b0001306698cac1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270213T194000Z
-DTEND:20270213T204000Z
+UID:9c84dddf7aa75fd73363@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270222T194000Z
+DTEND:20270222T204000Z
 SUMMARY:Recap: Osteoarthritis
 DESCRIPTION:Specialties\nCovered by: Baker's cyst. Quick recap of how this 
  condition fits into those decks.\nDecks:\n- 3. Surgery::MSK::Osteoarthriti
@@ -1524,49 +1567,49 @@ DESCRIPTION:Specialties\nCovered by: Baker's cyst. Quick recap of how this
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:491f5a1969b989fa74d9@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270214T173000Z
-DTEND:20270214T183000Z
+UID:1e2c2b1dcfbf3bfe8137@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270223T173000Z
+DTEND:20270223T183000Z
 SUMMARY:Gout / pseudogout · 43 cards
 DESCRIPTION:Specialties\n43 new cards\nDecks:\n- 3. Surgery::MSK::Crystal A
  rthropathy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3ba05a8893516324f9bf@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270214T183500Z
-DTEND:20270214T193500Z
+UID:b6b0644b85e40089f311@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270223T183500Z
+DTEND:20270223T193500Z
 SUMMARY:Psoriatic arthritis · 15 cards
 DESCRIPTION:Specialties\n15 new cards\nDecks:\n- 3. Surgery::MSK::Psoriatic
   Arthritis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4e666f295f68949acb9d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270215T173000Z
-DTEND:20270215T183000Z
+UID:b6f794ff90abd9acfb2a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270224T173000Z
+DTEND:20270224T183000Z
 SUMMARY:Septic arthritis · 10 cards
 DESCRIPTION:Specialties\n10 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Infection::Septic Arthritis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e92cf578fb276820cd2c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270215T183500Z
-DTEND:20270215T193500Z
+UID:5a37a6dbf0374c8d638f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270224T183500Z
+DTEND:20270224T193500Z
 SUMMARY:Bursitis · 26 cards
 DESCRIPTION:Specialties\n26 new cards\nDecks:\n- 3. Surgery::MSK::Bursitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2620c9dd0f76335c1fe5@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270215T194000Z
-DTEND:20270215T204000Z
+UID:ffc0b664c08aff504748@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270225T173000Z
+DTEND:20270225T183000Z
 SUMMARY:Tendinopathy · 25 cards
 DESCRIPTION:Specialties\n25 new cards\nDecks:\n- 3. Surgery::MSK::Soft Tiss
  ue Injury::Upper Limb::Rotator Cuff Disease::2) Tendinopathy\n- 3. Surgery
@@ -1576,10 +1619,10 @@ DESCRIPTION:Specialties\n25 new cards\nDecks:\n- 3. Surgery::MSK::Soft Tiss
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:071ff1d97d5ebfd8cd28@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270216T173000Z
-DTEND:20270216T183000Z
+UID:c35a8fb1c267ef718caf@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270225T183500Z
+DTEND:20270225T193500Z
 SUMMARY:Recap: Soft tissue injury
 DESCRIPTION:Specialties\nCovered by: ACJ dislocation\, Frozen shoulder\, Lo
  wer limb soft tissue injury\, Rotator cuff injury\, Tendinopathy. Quick re
@@ -1589,30 +1632,30 @@ DESCRIPTION:Specialties\nCovered by: ACJ dislocation\, Frozen shoulder\, Lo
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e7a8b24623d468d20a64@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270216T183500Z
-DTEND:20270216T193500Z
+UID:c72010d6c985ec290ac4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270225T194000Z
+DTEND:20270225T204000Z
 SUMMARY:Bone cancer (incl. metastatic) · 9 cards
 DESCRIPTION:Specialties\n9 new cards\nDecks:\n- 2. Medicine::Palliative car
  e::Metastatic Disease::Metastatic Bone Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ca0b01a0458966fb57ca@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270216T194000Z
-DTEND:20270216T204000Z
+UID:6947305e28d1776a45e8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270225T204500Z
+DTEND:20270225T214500Z
 SUMMARY:Cancer pain · 22 cards
 DESCRIPTION:Specialties\n22 new cards\nDecks:\n- 2. Medicine::Palliative ca
  re::Pain Management
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9786219fc8b7748af5ab@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270216T204500Z
-DTEND:20270216T214500Z
+UID:b062030f6a92dac9e440@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270226T173000Z
+DTEND:20270226T183000Z
 SUMMARY:Recap: Chronic back pain
 DESCRIPTION:Specialties\nCovered by: Spinal cord compression. Quick recap o
  f how this condition fits into those decks.\nDecks:\n- 2. Medicine::Neurol
@@ -1620,40 +1663,40 @@ DESCRIPTION:Specialties\nCovered by: Spinal cord compression. Quick recap o
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:6101623ef55b74fbaa61@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270216T215000Z
-DTEND:20270216T225000Z
+UID:56ab0e73875ab2a3d2aa@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270226T183500Z
+DTEND:20270226T193500Z
 SUMMARY:Delirium · 14 cards
 DESCRIPTION:Specialties\n14 new cards\nDecks:\n- 1. Specialties::Mental Hea
  lth::Delirium
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0bb0b871f0fceddbb732@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270217T173000Z
-DTEND:20270217T183000Z
-SUMMARY:Dementia (1/2) · 51 cards
-DESCRIPTION:Specialties\n51 new cards (part 1/2)\nDecks:\n- 2. Medicine::Ne
+UID:8e9aed7796bed7f638b6@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270226T194000Z
+DTEND:20270226T204000Z
+SUMMARY:Dementia (1/2) · 31 cards
+DESCRIPTION:Specialties\n31 new cards (part 1/2)\nDecks:\n- 2. Medicine::Ne
  urology::Dementia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:64e4032c9cf6e4cc6be8@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270218T173000Z
-DTEND:20270218T183000Z
-SUMMARY:Dementia (2/2) · 19 cards
-DESCRIPTION:Specialties\n19 new cards (part 2/2)\nDecks:\n- 2. Medicine::Ne
+UID:3fb9fe30bf55ab592cb2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270227T173000Z
+DTEND:20270227T183000Z
+SUMMARY:Dementia (2/2) · 39 cards
+DESCRIPTION:Specialties\n39 new cards (part 2/2)\nDecks:\n- 2. Medicine::Ne
  urology::Dementia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:de0a40025f4a4e40d041@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270218T183500Z
-DTEND:20270218T193500Z
+UID:2cb39667eb9815eb8947@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270227T183500Z
+DTEND:20270227T193500Z
 SUMMARY:Recap: Alzheimer's and vascular dementia
 DESCRIPTION:Specialties\nCovered by: Dementia. Quick recap of how this cond
  ition fits into those decks.\nDecks:\n- 2. Medicine::Neurology::Dementia::
@@ -1661,30 +1704,30 @@ DESCRIPTION:Specialties\nCovered by: Dementia. Quick recap of how this cond
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7be0d10dfdd53c1323f9@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270218T194000Z
-DTEND:20270218T204000Z
+UID:441921bde8156647e37a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270228T173000Z
+DTEND:20270228T183000Z
 SUMMARY:Parkinson's disease · 33 cards
 DESCRIPTION:Specialties\n33 new cards\nDecks:\n- 2. Medicine::Neurology::Pa
  rkinson's Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9a11ee3d89e3f70bab5a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270219T173000Z
-DTEND:20270219T183000Z
+UID:7f2dfd6c54374dbadf16@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270228T183500Z
+DTEND:20270228T193500Z
 SUMMARY:Visual field defects · 26 cards
 DESCRIPTION:Specialties\n26 new cards\nDecks:\n- 3. Surgery::Opthamology::V
  isual Field Defects
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e98a6982b3d4b16578f4@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270219T183500Z
-DTEND:20270219T193500Z
+UID:91de80d3345fb5035c35@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270301T173000Z
+DTEND:20270301T183000Z
 SUMMARY:Recap: Hypoxia
 DESCRIPTION:Specialties\nCovered by: Respiratory arrest. Quick recap of how
   this condition fits into those decks.\nDecks:\n- 3. Surgery::Anaesthetics
@@ -1692,90 +1735,90 @@ DESCRIPTION:Specialties\nCovered by: Respiratory arrest. Quick recap of how
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:29c43f71932450630999@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270219T194000Z
-DTEND:20270219T204000Z
+UID:53d60c5bb5736781ee6d@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270301T183500Z
+DTEND:20270301T193500Z
 SUMMARY:Depression · 17 cards
 DESCRIPTION:Specialties\n17 new cards\nDecks:\n- 1. Specialties::Mental Hea
  lth::Depression
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b48228f5da601f321e82@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270219T204500Z
-DTEND:20270219T214500Z
+UID:503d118387592fdfaa01@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270301T194000Z
+DTEND:20270301T204000Z
 SUMMARY:Anxiety disorders (GAD) · 8 cards
 DESCRIPTION:Specialties\n8 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Generalised Anxiety Disorder
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a272cc779aa12bf0e28e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270220T173000Z
-DTEND:20270220T183000Z
+UID:228a061e49776e8ac560@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270301T204500Z
+DTEND:20270301T214500Z
 SUMMARY:OCD · 8 cards
 DESCRIPTION:Specialties\n8 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::OCD
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:403cbc86152a9d4fafe1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270220T183500Z
-DTEND:20270220T193500Z
+UID:1e41b4c3428e437f81c9@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270301T215000Z
+DTEND:20270301T225000Z
 SUMMARY:Acute stress reaction · 4 cards
 DESCRIPTION:Specialties\n4 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Acute Stress Disorder
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f8aca4b14548baa05f4c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270220T194000Z
-DTEND:20270220T204000Z
+UID:039508695ee8b31d56d4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270301T225500Z
+DTEND:20270301T235500Z
 SUMMARY:Bipolar affective disorder · 5 cards
 DESCRIPTION:Specialties\n5 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Bipolar
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:06cc61e9d6ffed5a5d05@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270220T204500Z
-DTEND:20270220T214500Z
+UID:887488457cf56a47930a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270302T000000Z
+DTEND:20270302T010000Z
 SUMMARY:Schizophrenia · 6 cards
 DESCRIPTION:Specialties\n6 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Schizophrenia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e9fcf3e0f2caa4bd4b63@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270220T215000Z
-DTEND:20270220T225000Z
+UID:47fe69b564e71ab0b675@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270302T173000Z
+DTEND:20270302T183000Z
 SUMMARY:Somatisation · 5 cards
 DESCRIPTION:Specialties\n5 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Somatisation
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:9654fd7cbadd53335509@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270220T225500Z
-DTEND:20270220T235500Z
+UID:255b71458fd9312dfd51@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270302T183500Z
+DTEND:20270302T193500Z
 SUMMARY:Wernicke's encephalopathy · 11 cards
 DESCRIPTION:Specialties\n11 new cards\nDecks:\n- 2. Medicine::Neurology::We
  rnicke's Encephalopathy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:956a663c9173fb8e19ad@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T000000Z
-DTEND:20270221T010000Z
+UID:56c848081924cb574304@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270302T194000Z
+DTEND:20270302T204000Z
 SUMMARY:Recap: Drug overdose / alcohol misuse
 DESCRIPTION:Specialties\nCovered by: Poisoning / drug overdose\, Substance 
  use / adverse drug effects. Quick recap of how this condition fits into th
@@ -1785,10 +1828,10 @@ DESCRIPTION:Specialties\nCovered by: Poisoning / drug overdose\, Substance
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:59458d7113c2f30e5060@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T010500Z
-DTEND:20270221T020500Z
+UID:6b786b4d2ae1046a1e17@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270302T204500Z
+DTEND:20270302T214500Z
 SUMMARY:Recap: HIV / hepatitis
 DESCRIPTION:Specialties\nCovered by: Hepatitis. Quick recap of how this con
  dition fits into those decks.\nDecks:\n- 2. Medicine::Gastroenterology::He
@@ -1796,20 +1839,20 @@ DESCRIPTION:Specialties\nCovered by: Hepatitis. Quick recap of how this con
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f3dbd308f5d173bea292@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T021000Z
-DTEND:20270221T031000Z
+UID:61581c6bb26f814b6219@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270302T215000Z
+DTEND:20270302T225000Z
 SUMMARY:Cervical cancer · 29 cards
 DESCRIPTION:Specialties\n29 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Cervical Cancer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:f10c026aa0623473bb1d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T173000Z
-DTEND:20270221T183000Z
+UID:55c8493c3c75613cdfa1@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270303T173000Z
+DTEND:20270303T183000Z
 SUMMARY:Recap: Human papillomavirus (HPV)
 DESCRIPTION:Specialties\nCovered by: Carcinoma of the tongue base. Quick re
  cap of how this condition fits into those decks.\nDecks:\n- 2. Medicine::I
@@ -1817,130 +1860,130 @@ DESCRIPTION:Specialties\nCovered by: Carcinoma of the tongue base. Quick re
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:3d833392edfe3348d085@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T183500Z
-DTEND:20270221T193500Z
+UID:79114a5b0f0f8bdce9d1@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270303T183500Z
+DTEND:20270303T193500Z
 SUMMARY:Endometrial cancer · 27 cards
 DESCRIPTION:Specialties\n27 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Endometrial Cancer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:19f9d7e9e0dfe6980398@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T194000Z
-DTEND:20270221T204000Z
+UID:791db6cc2f9db19ebe91@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270303T194000Z
+DTEND:20270303T204000Z
 SUMMARY:Ovarian cancer · 13 cards
 DESCRIPTION:Specialties\n13 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Ovarian Cancer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5dda80ad27dc1cd08ef6@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270221T204500Z
-DTEND:20270221T214500Z
+UID:2e59370150d31d233d0a@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270303T204500Z
+DTEND:20270303T214500Z
 SUMMARY:Fibroids · 16 cards
 DESCRIPTION:Specialties\n16 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Fibroids
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:01db633ad66bf6714b82@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270222T173000Z
-DTEND:20270222T183000Z
+UID:e22c72cf7de3ddba9449@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270304T173000Z
+DTEND:20270304T183000Z
 SUMMARY:Endometriosis · 9 cards
 DESCRIPTION:Specialties\n9 new cards\nDecks:\n- 1. Specialties::Obstetrics 
  and Gynaecology::Endometriosis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:76b036142d0c06545787@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270222T183500Z
-DTEND:20270222T193500Z
+UID:5da64cd311c9d896f200@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270304T183500Z
+DTEND:20270304T193500Z
 SUMMARY:Menopause · 22 cards
 DESCRIPTION:Specialties\n22 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Menopause
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0853cc9851e23b3d8ba1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270222T194000Z
-DTEND:20270222T204000Z
+UID:ee769a4665e9955806ec@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270304T194000Z
+DTEND:20270304T204000Z
 SUMMARY:Unwanted pregnancy / termination · 6 cards
 DESCRIPTION:Specialties\n6 new cards\nDecks:\n- 1. Specialties::Obstetrics 
  and Gynaecology::Termination of Pregnancy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7370309ada6e8013fa40@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270222T204500Z
-DTEND:20270222T214500Z
+UID:271fb28c0ff9c45ae580@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270304T204500Z
+DTEND:20270304T214500Z
 SUMMARY:Chlamydia · 17 cards
 DESCRIPTION:Specialties\n17 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Sexual Health::Chlamydia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:fedc6d77dba1f405b476@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270223T173000Z
-DTEND:20270223T183000Z
+UID:a07b8c98e3703e825384@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270305T173000Z
+DTEND:20270305T183000Z
 SUMMARY:Gonorrhoea · 19 cards
 DESCRIPTION:Specialties\n19 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Sexual Health::Gonorrhoea
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:c295a00f320ce1daec37@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270223T183500Z
-DTEND:20270223T193500Z
-SUMMARY:Syphilis (1/2) · 32 cards
-DESCRIPTION:Specialties\n32 new cards (part 1/2)\nDecks:\n- 2. Medicine::In
+UID:916c113f70e481f028f0@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270305T183500Z
+DTEND:20270305T193500Z
+SUMMARY:Syphilis (1/2) · 26 cards
+DESCRIPTION:Specialties\n26 new cards (part 1/2)\nDecks:\n- 2. Medicine::In
  fectious Diseases::Sexual Health::Syphilis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7df9372939dd16736156@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270224T173000Z
-DTEND:20270224T183000Z
-SUMMARY:Syphilis (2/2) · 20 cards
-DESCRIPTION:Specialties\n20 new cards (part 2/2)\nDecks:\n- 2. Medicine::In
+UID:0b3341736f9ba0a5d5f9@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270306T173000Z
+DTEND:20270306T183000Z
+SUMMARY:Syphilis (2/2) · 26 cards
+DESCRIPTION:Specialties\n26 new cards (part 2/2)\nDecks:\n- 2. Medicine::In
  fectious Diseases::Sexual Health::Syphilis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4f170032083a4e3315a1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270224T183500Z
-DTEND:20270224T193500Z
+UID:08a1f09c3e9c6b19d192@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270306T183500Z
+DTEND:20270306T193500Z
 SUMMARY:Trichomonas vaginalis · 17 cards
 DESCRIPTION:Specialties\n17 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Sexual Health::Trichomonas Vaginalis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:cbc33ab6e90187f03aed@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270224T194000Z
-DTEND:20270224T204000Z
+UID:681aa83e02ebf7b98c98@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270306T194000Z
+DTEND:20270306T204000Z
 SUMMARY:Bacterial vaginosis · 16 cards
 DESCRIPTION:Specialties\n16 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Sexual Health::Bacterial Vaginosis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7bd943bd78b832e7a994@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270225T173000Z
-DTEND:20270225T183000Z
+UID:73500a2c505f80ed7872@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270307T173000Z
+DTEND:20270307T183000Z
 SUMMARY:Recap: Candidiasis
 DESCRIPTION:Specialties\nCovered by: Fungal skin infections (candida\, tine
  a\, pityriasis versicolor). Quick recap of how this condition fits into th
@@ -1948,10 +1991,10 @@ DESCRIPTION:Specialties\nCovered by: Fungal skin infections (candida\, tine
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:00c0b44ac2250bc4bd27@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270225T183500Z
-DTEND:20270225T193500Z
+UID:6101ebdb6498701ac589@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270307T183500Z
+DTEND:20270307T193500Z
 SUMMARY:Pre-eclampsia / gestational hypertension · 27 cards
 DESCRIPTION:Specialties\n27 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Pre-eclampsia\n- 1. Specialties::Obstetrics and Gynaecol
@@ -1959,20 +2002,20 @@ DESCRIPTION:Specialties\n27 new cards\nDecks:\n- 1. Specialties::Obstetrics
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1b58fa0485b7f213f435@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270225T194000Z
-DTEND:20270225T204000Z
+UID:8bba87e41cda20d7f070@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270307T194000Z
+DTEND:20270307T204000Z
 SUMMARY:Diabetes in pregnancy (gestational and pre-existing) · 13 cards
 DESCRIPTION:Specialties\n13 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Gestational Diabetes
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:8fc6916c440d37cf343a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270225T204500Z
-DTEND:20270225T214500Z
+UID:636800cf7ac1e931dff7@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270307T204500Z
+DTEND:20270307T214500Z
 SUMMARY:Recap: Obesity in pregnancy
 DESCRIPTION:Specialties\nCovered by: Obesity. Quick recap of how this condi
  tion fits into those decks.\nDecks:\n- 1. Specialties::Obstetrics and Gyna
@@ -1980,20 +2023,20 @@ DESCRIPTION:Specialties\nCovered by: Obesity. Quick recap of how this condi
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b6031ca78fee6f009b6d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270225T215000Z
-DTEND:20270225T225000Z
+UID:d2d8f845f859325e8e52@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270307T215000Z
+DTEND:20270307T225000Z
 SUMMARY:VTE in pregnancy and puerperium · 5 cards
 DESCRIPTION:Specialties\n5 new cards\nDecks:\n- 1. Specialties::Obstetrics 
  and Gynaecology::DVT / PE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:73386e147035c8f17564@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270225T225500Z
-DTEND:20270225T235500Z
+UID:67bbd9e0a397b4b50b4e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270308T173000Z
+DTEND:20270308T183000Z
 SUMMARY:Recap: Postpartum haemorrhage
 DESCRIPTION:Specialties\nCovered by: Massive haemorrhage. Quick recap of ho
  w this condition fits into those decks.\nDecks:\n- 1. Specialties::Obstetr
@@ -2001,30 +2044,30 @@ DESCRIPTION:Specialties\nCovered by: Massive haemorrhage. Quick recap of ho
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:439ae8df346a9d62ba07@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T000000Z
-DTEND:20270226T010000Z
+UID:ceff55b980bf9f88b691@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270308T183500Z
+DTEND:20270308T193500Z
 SUMMARY:Cord prolapse · 5 cards
 DESCRIPTION:Specialties\n5 new cards\nDecks:\n- 1. Specialties::Obstetrics 
  and Gynaecology::Cord Prolapse
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1eb40097dd49a8a2019b@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T010500Z
-DTEND:20270226T020500Z
+UID:6ced1897b9bccc4e566f@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270308T194000Z
+DTEND:20270308T204000Z
 SUMMARY:Bronchiolitis · 7 cards
 DESCRIPTION:Specialties\n7 new cards\nDecks:\n- 1. Specialties::Paediatric:
  :Respiratory::Bronchiolitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:540ebd6f54d5596d3745@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T173000Z
-DTEND:20270226T183000Z
+UID:c67c9fc957ff00b11e4c@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270308T204500Z
+DTEND:20270308T214500Z
 SUMMARY:Recap: Croup
 DESCRIPTION:Specialties\nCovered by: Laryngitis. Quick recap of how this co
  ndition fits into those decks.\nDecks:\n- 1. Specialties::Paediatric::Resp
@@ -2032,20 +2075,20 @@ DESCRIPTION:Specialties\nCovered by: Laryngitis. Quick recap of how this co
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:8883fbf908eb58a6523f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T183500Z
-DTEND:20270226T193500Z
+UID:1f6a20b26642e1984845@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270308T215000Z
+DTEND:20270308T225000Z
 SUMMARY:Whooping cough · 19 cards
 DESCRIPTION:Specialties\n19 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Whooping Cough
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:95c374e80dcd5ed2a26d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T194000Z
-DTEND:20270226T204000Z
+UID:875a6d1eaf2b07a83e14@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270308T225500Z
+DTEND:20270308T235500Z
 SUMMARY:Recap: Influenza
 DESCRIPTION:Specialties\nCovered by: Non-allergic rhinitis. Quick recap of 
  how this condition fits into those decks.\nDecks:\n- 2. Medicine::Infectio
@@ -2053,10 +2096,10 @@ DESCRIPTION:Specialties\nCovered by: Non-allergic rhinitis. Quick recap of
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:14abf9c6b37562b296c9@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T204500Z
-DTEND:20270226T214500Z
+UID:f4a24adb1880cf4db4f5@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270309T000000Z
+DTEND:20270309T010000Z
 SUMMARY:Recap: Cystic fibrosis
 DESCRIPTION:Specialties\nCovered by: Nasal polyps. Quick recap of how this 
  condition fits into those decks.\nDecks:\n- 1. Specialties::Paediatric::Ge
@@ -2064,10 +2107,10 @@ DESCRIPTION:Specialties\nCovered by: Nasal polyps. Quick recap of how this
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4133e8b6e6d73ac705cd@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T215000Z
-DTEND:20270226T225000Z
+UID:e01515aa66779047f44c@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270309T010500Z
+DTEND:20270309T020500Z
 SUMMARY:Recap: Obstructive sleep apnoea
 DESCRIPTION:Specialties\nCovered by: Obesity. Quick recap of how this condi
  tion fits into those decks.\nDecks:\n- 3. Surgery::ENT::Obstructive Sleep 
@@ -2075,20 +2118,20 @@ DESCRIPTION:Specialties\nCovered by: Obesity. Quick recap of how this condi
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:bd670534f048abdaa99e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270226T225500Z
-DTEND:20270226T235500Z
+UID:72b9e7bf5c09d38f5dd1@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270309T173000Z
+DTEND:20270309T183000Z
 SUMMARY:Measles · 35 cards
 DESCRIPTION:Specialties\n35 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Infection::Measles
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ec5eb6569f0e8749b81b@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270227T173000Z
-DTEND:20270227T183000Z
+UID:85a298655cd747aaf860@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270309T183500Z
+DTEND:20270309T193500Z
 SUMMARY:Recap: Rubella
 DESCRIPTION:Specialties\nCovered by: Congenital sensorineural hearing loss.
   Quick recap of how this condition fits into those decks.\nDecks:\n- 1. Sp
@@ -2096,172 +2139,172 @@ DESCRIPTION:Specialties\nCovered by: Congenital sensorineural hearing loss.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a86ab17ce6f79328e149@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270227T183500Z
-DTEND:20270227T193500Z
+UID:719ff57e2e9761e539db@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270309T194000Z
+DTEND:20270309T204000Z
 SUMMARY:Kawasaki disease · 10 cards
 DESCRIPTION:Specialties\n10 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Infection::Kawasaki Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:812aa49636a31c7e6c31@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270227T194000Z
-DTEND:20270227T204000Z
+UID:45e456949e5e492d1bc5@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270310T173000Z
+DTEND:20270310T183000Z
 SUMMARY:Meningitis · 11 cards
 DESCRIPTION:Specialties\n11 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Neurosciences::Meningitis\n- 2. Medicine::Neurology::Meningitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:65bda3f6e5e7640ab2ed@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270227T204500Z
-DTEND:20270227T214500Z
+UID:dad18750bb672f22f3c1@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270310T183500Z
+DTEND:20270310T193500Z
 SUMMARY:Febrile convulsion · 14 cards
 DESCRIPTION:Specialties\n14 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Neurosciences::Febrile Convulsions
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b4e0c5e651d96dccf071@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270227T215000Z
-DTEND:20270227T225000Z
+UID:4886e534eb31e6338bdd@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270310T194000Z
+DTEND:20270310T204000Z
 SUMMARY:Henoch-Schönlein purpura · 11 cards
 DESCRIPTION:Specialties\n11 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Other::Henoch-Schönlein Purpura
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:94c69057456b9e1d01bf@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270227T225500Z
-DTEND:20270227T235500Z
+UID:41f32d7c7c16c50cb22b@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270310T204500Z
+DTEND:20270310T214500Z
 SUMMARY:Peritonitis · 17 cards
 DESCRIPTION:Specialties\n17 new cards\nDecks:\n- 2. Medicine::Infectious Di
  seases::Peritonitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:71ad3aac944720718fe5@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270228T173000Z
-DTEND:20270228T183000Z
+UID:549dfe31a6c9a7764b12@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270311T173000Z
+DTEND:20270311T183000Z
 SUMMARY:Pyloric stenosis · 14 cards
 DESCRIPTION:Specialties\n14 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Gastroenterology::Pyloric Stenosis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:98909b93853e76881441@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270228T183500Z
-DTEND:20270228T193500Z
+UID:7f41b357baac268c2a25@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270311T183500Z
+DTEND:20270311T193500Z
 SUMMARY:Intussusception · 15 cards
 DESCRIPTION:Specialties\n15 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Gastroenterology::Intussusception
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:992de5965baa7296f514@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270228T194000Z
-DTEND:20270228T204000Z
+UID:b6bbc58246d40633e730@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270311T194000Z
+DTEND:20270311T204000Z
 SUMMARY:Biliary atresia · 11 cards
 DESCRIPTION:Specialties\n11 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Gastroenterology::Biliary Atresia
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:7cd6304908199446ac0a@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270228T204500Z
-DTEND:20270228T214500Z
+UID:4eb8f15de4cbc91e5b51@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270311T204500Z
+DTEND:20270311T214500Z
 SUMMARY:Testicular / ovarian torsion · 7 cards
 DESCRIPTION:Specialties\n7 new cards\nDecks:\n- 1. Specialties::Paediatric:
  :Gastroenterology::Testicular Torsion
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:500365ff87654cb0c44e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270228T215000Z
-DTEND:20270228T225000Z
+UID:95cfe12cd7e6274585e8@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270312T173000Z
+DTEND:20270312T183000Z
 SUMMARY:Cerebral palsy / HIE · 6 cards
 DESCRIPTION:Specialties\n6 new cards\nDecks:\n- 1. Specialties::Paediatric:
  :Neurosciences::Cerebral Palsy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d89348d541bd761beccd@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270301T173000Z
-DTEND:20270301T183000Z
+UID:07d3bf7bb35c9d0657a7@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270312T183500Z
+DTEND:20270312T193500Z
 SUMMARY:Muscular dystrophies · 10 cards
 DESCRIPTION:Specialties\n10 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Developmental::Duchenne Muscular Dystrophy
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:789a04bbae2f4ad9c3ad@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270301T183500Z
-DTEND:20270301T193500Z
+UID:ff7d04119de3754680e2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270312T194000Z
+DTEND:20270312T204000Z
 SUMMARY:ADHD · 15 cards
 DESCRIPTION:Specialties\n15 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Developmental::ADHD
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e3dd7d893712829db870@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270301T194000Z
-DTEND:20270301T204000Z
+UID:f2a60f81adcb66831fae@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270312T204500Z
+DTEND:20270312T214500Z
 SUMMARY:Autism spectrum disorder · 12 cards
 DESCRIPTION:Specialties\n12 new cards\nDecks:\n- 1. Specialties::Paediatric
  ::Developmental::Autism Spectrum Disorder
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e571260348ebad2cc93d@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270301T204500Z
-DTEND:20270301T214500Z
+UID:8f2946eb2f3bb0e7d795@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270312T215000Z
+DTEND:20270312T225000Z
 SUMMARY:Shaken baby syndrome / non-accidental injury · 8 cards
 DESCRIPTION:Specialties\n8 new cards\nDecks:\n- 1. Specialties::Paediatric:
  :Other::Non-accidental injury
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:12490dd59d73b35bb3c1@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270302T173000Z
-DTEND:20270302T183000Z
-SUMMARY:Haemolytic anaemia (1/2) · 51 cards
-DESCRIPTION:Specialties\n51 new cards (part 1/2)\nDecks:\n- 1. Specialties:
+UID:5626605d71ccb53badac@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270313T173000Z
+DTEND:20270313T183000Z
+SUMMARY:Haemolytic anaemia (1/2) · 45 cards
+DESCRIPTION:Specialties\n45 new cards (part 1/2)\nDecks:\n- 1. Specialties:
  :Haematology::Transfusion Reactions\n- 1. Specialties::Haematology::Haemog
  lobinopathies
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:e8af1de1438be260d4e5@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270303T173000Z
-DTEND:20270303T183000Z
-SUMMARY:Haemolytic anaemia (2/2) · 40 cards
-DESCRIPTION:Specialties\n40 new cards (part 2/2)\nDecks:\n- 1. Specialties:
+UID:1ea2f567db706c5b42c2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270314T173000Z
+DTEND:20270314T183000Z
+SUMMARY:Haemolytic anaemia (2/2) · 46 cards
+DESCRIPTION:Specialties\n46 new cards (part 2/2)\nDecks:\n- 1. Specialties:
  :Haematology::Transfusion Reactions\n- 1. Specialties::Haematology::Haemog
  lobinopathies
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ebd25126af20529db063@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270303T183500Z
-DTEND:20270303T193500Z
+UID:63b236691847a70d9c50@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270315T173000Z
+DTEND:20270315T183000Z
 SUMMARY:Recap: Adverse drug reactions (skin)
 DESCRIPTION:Specialties\nCovered by: Dermatitis (atopic\, contact\, irritan
  t). Quick recap of how this condition fits into those decks.\nDecks:\n- 1.
@@ -2270,10 +2313,10 @@ DESCRIPTION:Specialties\nCovered by: Dermatitis (atopic\, contact\, irritan
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:fc7c79ad746367a2948c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270303T194000Z
-DTEND:20270303T204000Z
+UID:654eb9dc3e51d5d0fd01@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270315T183500Z
+DTEND:20270315T193500Z
 SUMMARY:Recap: Autoimmune skin disease
 DESCRIPTION:Specialties\nCovered by: Psoriasis\, Systemic lupus erythematos
  us. Quick recap of how this condition fits into those decks.\nDecks:\n- 3.
@@ -2282,10 +2325,10 @@ DESCRIPTION:Specialties\nCovered by: Psoriasis\, Systemic lupus erythematos
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:375c4eca49c1cc5a6f5f@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270303T204500Z
-DTEND:20270303T214500Z
+UID:a0e78a8724ce74dd2358@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270315T194000Z
+DTEND:20270315T204000Z
 SUMMARY:Recap: Ganglion cyst
 DESCRIPTION:Specialties\nCovered by: Baker's cyst\, Bursitis. Quick recap o
  f how this condition fits into those decks.\nDecks:\n- 3. Surgery::MSK::Bu
@@ -2293,10 +2336,10 @@ DESCRIPTION:Specialties\nCovered by: Baker's cyst\, Bursitis. Quick recap o
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:89b6cef2ed309bfdb6fd@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270303T215000Z
-DTEND:20270303T225000Z
+UID:9ff19817efa30a6ac9c2@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270315T204500Z
+DTEND:20270315T214500Z
 SUMMARY:Recap: Lipoma
 DESCRIPTION:Specialties\nCovered by: Fibroadenoma\, Fibrocystic change / br
  east cysts. Quick recap of how this condition fits into those decks.\nDeck
@@ -2304,10 +2347,10 @@ DESCRIPTION:Specialties\nCovered by: Fibroadenoma\, Fibrocystic change / br
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:1791bfb4cbe624103670@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270303T225500Z
-DTEND:20270303T235500Z
+UID:a5a1774b398d21d04af4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270315T215000Z
+DTEND:20270315T225000Z
 SUMMARY:Recap: Systemic sclerosis
 DESCRIPTION:Specialties\nCovered by: Systemic lupus erythematosus. Quick re
  cap of how this condition fits into those decks.\nDecks:\n- 3. Surgery::MS
@@ -2315,10 +2358,10 @@ DESCRIPTION:Specialties\nCovered by: Systemic lupus erythematosus. Quick re
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:029da7796e792d0a4058@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270304T173000Z
-DTEND:20270304T183000Z
+UID:baf681706a872615a38c@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270315T225500Z
+DTEND:20270315T235500Z
 SUMMARY:Mobility / balance problems · 30 cards
 DESCRIPTION:Specialties\n30 new cards\nDecks:\n- 2. Medicine::Neurology::Pa
  rkinson's Disease\n- 3. Surgery::MSK::Osteoporosis\n- 3. Surgery::Orthopae
@@ -2326,10 +2369,10 @@ DESCRIPTION:Specialties\n30 new cards\nDecks:\n- 2. Medicine::Neurology::Pa
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:b9a1b9b1302d86e24181@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270304T183500Z
-DTEND:20270304T193500Z
+UID:184e472601415fa543b4@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T000000Z
+DTEND:20270316T010000Z
 SUMMARY:Recap: Adverse drug effects / polypharmacy
 DESCRIPTION:Specialties\nCovered by: Patient on anticoagulant therapy\, Pat
  ient on antiplatelet therapy. Quick recap of how this condition fits into 
@@ -2339,20 +2382,20 @@ DESCRIPTION:Specialties\nCovered by: Patient on anticoagulant therapy\, Pat
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:a5c204dd6d4c3cf9f93c@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270304T194000Z
-DTEND:20270304T204000Z
+UID:36a4aa42c1f15fb37707@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T010500Z
+DTEND:20270316T020500Z
 SUMMARY:Malnutrition · 9 cards
 DESCRIPTION:Specialties\n9 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Anorexia Nervosa\n- 2. Medicine::Gastroenterology::Coeliac Disease
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:6f35352b0e1691e3b140@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270304T204500Z
-DTEND:20270304T214500Z
+UID:beef4bc1d2958672fdf9@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T021000Z
+DTEND:20270316T031000Z
 SUMMARY:Phobic disorders · 3 cards
 DESCRIPTION:Specialties\n3 new cards\nDecks:\n- 1. Specialties::Mental Heal
  th::Generalised Anxiety Disorder\n- 1. Specialties::Mental Health::Persona
@@ -2360,10 +2403,10 @@ DESCRIPTION:Specialties\n3 new cards\nDecks:\n- 1. Specialties::Mental Heal
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:6b37b1c326e42116e09e@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270304T215000Z
-DTEND:20270304T225000Z
+UID:2ee79933568897f25ac5@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T031500Z
+DTEND:20270316T041500Z
 SUMMARY:Recap: Schizoaffective disorder
 DESCRIPTION:Specialties\nCovered by: Bipolar affective disorder\, Schizophr
  enia. Quick recap of how this condition fits into those decks.\nDecks:\n- 
@@ -2372,10 +2415,10 @@ DESCRIPTION:Specialties\nCovered by: Bipolar affective disorder\, Schizophr
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0878c9544b63a73b2951@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270304T225500Z
-DTEND:20270304T235500Z
+UID:61f9253aecde446a7e35@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T042000Z
+DTEND:20270316T052000Z
 SUMMARY:Recap: Contraception
 DESCRIPTION:Specialties\nCovered by: Fibroids\, Menopause. Quick recap of h
  ow this condition fits into those decks.\nDecks:\n- 1. Specialties::Obstet
@@ -2384,10 +2427,10 @@ DESCRIPTION:Specialties\nCovered by: Fibroids\, Menopause. Quick recap of h
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:cffc012005d32cc95135@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T000000Z
-DTEND:20270305T010000Z
+UID:92330b0d97c3dc542023@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T052500Z
+DTEND:20270316T062500Z
 SUMMARY:Reversal of sterilisation / fertility · 10 cards
 DESCRIPTION:Specialties\n10 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Endometriosis\n- 1. Specialties::Obstetrics and Gynaecol
@@ -2395,10 +2438,10 @@ DESCRIPTION:Specialties\n10 new cards\nDecks:\n- 1. Specialties::Obstetrics
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:65c247fec6a5bf273165@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T173000Z
-DTEND:20270305T183000Z
+UID:c59e4dd9baee426a3b2e@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T173000Z
+DTEND:20270316T183000Z
 SUMMARY:Preterm labour · 38 cards
 DESCRIPTION:Specialties\n38 new cards\nDecks:\n- 1. Specialties::Obstetrics
   and Gynaecology::Placenta Praevia\n- 1. Specialties::Obstetrics and Gynae
@@ -2406,10 +2449,10 @@ DESCRIPTION:Specialties\n38 new cards\nDecks:\n- 1. Specialties::Obstetrics
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:35c9300d9fbc6bb48051@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T183500Z
-DTEND:20270305T193500Z
+UID:0642352e791c3c122ea1@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T183500Z
+DTEND:20270316T193500Z
 SUMMARY:Recap: Premature rupture of membranes
 DESCRIPTION:Specialties\nCovered by: Cord prolapse. Quick recap of how this
   condition fits into those decks.\nDecks:\n- 1. Specialties::Obstetrics an
@@ -2417,10 +2460,10 @@ DESCRIPTION:Specialties\nCovered by: Cord prolapse. Quick recap of how this
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:4b823560b63896147b49@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T194000Z
-DTEND:20270305T204000Z
+UID:e7962b2dbd0c96aeca5c@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T194000Z
+DTEND:20270316T204000Z
 SUMMARY:Recap: Pain relief in labour
 DESCRIPTION:Specialties\nCovered by: Cancer pain. Quick recap of how this c
  ondition fits into those decks.\nDecks:\n- 2. Medicine::Palliative care::P
@@ -2428,10 +2471,10 @@ DESCRIPTION:Specialties\nCovered by: Cancer pain. Quick recap of how this c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:689613c27f55f983d9b6@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T204500Z
-DTEND:20270305T214500Z
+UID:567064f13edb51cb5bce@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T204500Z
+DTEND:20270316T214500Z
 SUMMARY:Recap: Small / large for gestational age
 DESCRIPTION:Specialties\nCovered by: Diabetes in pregnancy (gestational and
   pre-existing)\, Pre-eclampsia / gestational hypertension. Quick recap of 
@@ -2441,10 +2484,10 @@ DESCRIPTION:Specialties\nCovered by: Diabetes in pregnancy (gestational and
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:2ec54ee2dddd1ca92e94@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T215000Z
-DTEND:20270305T225000Z
+UID:3d0e3e5e8cccfbc6b892@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T215000Z
+DTEND:20270316T225000Z
 SUMMARY:Recap: Nipple pain / cracked nipples
 DESCRIPTION:Specialties\nCovered by: Breast abscess / mastitis. Quick recap
   of how this condition fits into those decks.\nDecks:\n- 3. Surgery::Breas
@@ -2452,10 +2495,10 @@ DESCRIPTION:Specialties\nCovered by: Breast abscess / mastitis. Quick recap
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:52503907666870fc4347@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270305T225500Z
-DTEND:20270305T235500Z
+UID:9fad0d383d6ae1c53514@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270316T225500Z
+DTEND:20270316T235500Z
 SUMMARY:Recap: Upper respiratory tract infection
 DESCRIPTION:Specialties\nCovered by: Laryngitis\, Peritonsillar cellulitis 
  / abscess (quinsy). Quick recap of how this condition fits into those deck
@@ -2464,10 +2507,10 @@ DESCRIPTION:Specialties\nCovered by: Laryngitis\, Peritonsillar cellulitis
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:5331dd182a553cda9c68@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270306T000000Z
-DTEND:20270306T010000Z
+UID:33b0a1f0f7d2b864476b@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270317T000000Z
+DTEND:20270317T010000Z
 SUMMARY:Recap: Tetralogy of Fallot
 DESCRIPTION:Specialties\nCovered by: Mastoiditis. Quick recap of how this c
  ondition fits into those decks.\nDecks:\n- 2. Medicine::Neurology::Brain A
@@ -2475,10 +2518,10 @@ DESCRIPTION:Specialties\nCovered by: Mastoiditis. Quick recap of how this c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:caefa70f0a2e71e79237@phase2-study
-DTSTAMP:20261222T221536Z
-DTSTART:20270306T010500Z
-DTEND:20270306T020500Z
+UID:6565e10522c7a729ab40@phase2-study
+DTSTAMP:20261223T122118Z
+DTSTART:20270317T010500Z
+DTEND:20270317T020500Z
 SUMMARY:Recap: Transposition of the great arteries
 DESCRIPTION:Specialties\nCovered by: Mastoiditis\, Respiratory arrest. Quic
  k recap of how this condition fits into those decks.\nDecks:\n- 2. Medicin
