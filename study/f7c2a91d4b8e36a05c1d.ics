@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2b9b9d3fb8ac2be691ea@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261220T204500Z
 DTEND:20261220T214500Z
 SUMMARY:✓ Multiple sclerosis (1/2)
@@ -20,7 +20,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5262e97d0e09a39515d2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261221T212500Z
 DTEND:20261221T222500Z
 SUMMARY:✓ Giant cell arteritis
@@ -31,7 +31,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:66df3b3d3d603e84d2c8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261222T173000Z
 DTEND:20261222T183000Z
 SUMMARY:✓ Multiple myeloma
@@ -41,8 +41,19 @@ DESCRIPTION:Medicine\n34 new cards. Timed at your average of 23 s per new c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:0d3e8358953ef3348b80@phase2-study
+DTSTAMP:20261223T142611Z
+DTSTART:20261223T183500Z
+DTEND:20261223T200000Z
+SUMMARY:✓ Anki reviews done
+DESCRIPTION:285 reviews due in your Medicine deck (85 min: your average of 
+ 14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
+ freshed every sync\, and new cards you learn add to later days.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:36eb3fd898665a7bee6a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261223T173000Z
 DTEND:20261223T183000Z
 SUMMARY:✓ Rheumatoid arthritis
@@ -52,19 +63,8 @@ DESCRIPTION:Medicine\n45 new cards. Timed at your average of 23 s per new c
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:0d3e8358953ef3348b80@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20261223T183500Z
-DTEND:20261223T200000Z
-SUMMARY:Anki reviews · 285 due
-DESCRIPTION:285 reviews due in your Medicine deck (85 min: your average of 
- 14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
- freshed every sync\, and new cards you learn add to later days.
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:1bd331141b08fd3d39f2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261224T173000Z
 DTEND:20261224T190000Z
 SUMMARY:Anki reviews · 307 due
@@ -75,7 +75,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:59f68ab20629ab744b44@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261224T190500Z
 DTEND:20261224T192500Z
 SUMMARY:Systemic lupus erythematosus · 41 cards
@@ -88,7 +88,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3962aa9588af3c6473c8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261225T173000Z
 DTEND:20261225T185500Z
 SUMMARY:Anki reviews · 288 due
@@ -99,7 +99,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a8f29052e745a3ac172e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261225T190000Z
 DTEND:20261225T192500Z
 SUMMARY:Hepatitis (1/2) · 48 cards
@@ -110,7 +110,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:29e6bb949f3b1f092159@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261226T173000Z
 DTEND:20261226T185500Z
 SUMMARY:Anki reviews · 292 due
@@ -121,7 +121,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:917f0179ec593a528dfe@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261226T190000Z
 DTEND:20261226T193000Z
 SUMMARY:Hepatitis (2/2) · 55 cards
@@ -132,18 +132,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:54d2e2a8486282d591e6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261227T173000Z
 DTEND:20261227T190000Z
-SUMMARY:Anki reviews · 296 due
-DESCRIPTION:296 reviews due in your Medicine deck (90 min: your average of 
+SUMMARY:Anki reviews · 302 due
+DESCRIPTION:302 reviews due in your Medicine deck (90 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:858cb85e3cf726441068@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261227T190500Z
 DTEND:20261227T192000Z
 SUMMARY:Viral gastroenteritis · 24 cards
@@ -154,7 +154,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a26306cedde07407b63a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261227T192500Z
 DTEND:20261227T194000Z
 SUMMARY:Glandular fever · 24 cards
@@ -165,18 +165,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:418095271849fda3255b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261228T173000Z
 DTEND:20261228T190000Z
-SUMMARY:Anki reviews · 301 due
-DESCRIPTION:301 reviews due in your Medicine deck (90 min: your average of 
+SUMMARY:Anki reviews · 304 due
+DESCRIPTION:304 reviews due in your Medicine deck (90 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:13209aca931183d9b2f5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261228T190500Z
 DTEND:20261228T193000Z
 SUMMARY:Poisoning / drug overdose (1/3) · 48 cards
@@ -187,18 +187,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ae4cfe5eb8470e0e95dd@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261229T173000Z
 DTEND:20261229T185500Z
-SUMMARY:Anki reviews · 281 due
-DESCRIPTION:281 reviews due in your Medicine deck (85 min: your average of 
+SUMMARY:Anki reviews · 286 due
+DESCRIPTION:286 reviews due in your Medicine deck (85 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7317f029abd356444b02@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261229T190000Z
 DTEND:20261229T192500Z
 SUMMARY:Poisoning / drug overdose (2/3) · 48 cards
@@ -209,18 +209,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3d6299d62c9a69235390@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261230T173000Z
 DTEND:20261230T185000Z
-SUMMARY:Anki reviews · 265 due
-DESCRIPTION:265 reviews due in your Medicine deck (80 min: your average of 
+SUMMARY:Anki reviews · 273 due
+DESCRIPTION:273 reviews due in your Medicine deck (80 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0aa219aa37d80c908469@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261230T185500Z
 DTEND:20261230T192500Z
 SUMMARY:Poisoning / drug overdose (3/3) · 60 cards
@@ -231,18 +231,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6af542da38fe087b190b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261231T173000Z
 DTEND:20261231T184500Z
-SUMMARY:Anki reviews · 247 due
-DESCRIPTION:247 reviews due in your Medicine deck (75 min: your average of 
+SUMMARY:Anki reviews · 257 due
+DESCRIPTION:257 reviews due in your Medicine deck (75 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f532b98c93d093584695@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20261231T185000Z
 DTEND:20261231T190500Z
 SUMMARY:Drug / alcohol withdrawal · 26 cards
@@ -255,18 +255,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d7758463ab455b5d81c2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270101T173000Z
 DTEND:20270101T184000Z
-SUMMARY:Anki reviews · 231 due
-DESCRIPTION:231 reviews due in your Medicine deck (70 min: your average of 
+SUMMARY:Anki reviews · 244 due
+DESCRIPTION:244 reviews due in your Medicine deck (70 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:40693c56215f9d2d310a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270101T184500Z
 DTEND:20270101T190500Z
 SUMMARY:Allergic disorders · 41 cards
@@ -278,20 +278,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:21073dd44784784b719f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270102T173000Z
-DTEND:20270102T183500Z
-SUMMARY:Anki reviews · 223 due
-DESCRIPTION:223 reviews due in your Medicine deck (65 min: your average of 
+DTEND:20270102T184000Z
+SUMMARY:Anki reviews · 243 due
+DESCRIPTION:243 reviews due in your Medicine deck (70 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:078afe1622a47081ae22@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270102T184000Z
-DTEND:20270102T190500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270102T184500Z
+DTEND:20270102T191000Z
 SUMMARY:Electrolyte abnormalities (1/2) · 48 cards
 DESCRIPTION:Medicine\n48 new cards (part 1/2). Timed at your average of 23 
  s per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 2. M
@@ -301,18 +301,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:69d60629315a1180d427@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270103T173000Z
 DTEND:20270103T183500Z
-SUMMARY:Anki reviews · 218 due
-DESCRIPTION:218 reviews due in your Medicine deck (65 min: your average of 
+SUMMARY:Anki reviews · 222 due
+DESCRIPTION:222 reviews due in your Medicine deck (65 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:33bcc9fc4e018a4d67e0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270103T184000Z
 DTEND:20270103T185000Z
 SUMMARY:Electrolyte abnormalities (2/2) · 18 cards
@@ -324,7 +324,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9db0a2a56f746165f75f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270103T185500Z
 DTEND:20270103T191500Z
 SUMMARY:Guillain-Barré syndrome · 33 cards
@@ -335,18 +335,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:915c2167ba0884fc6762@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270104T173000Z
 DTEND:20270104T183000Z
-SUMMARY:Anki reviews · 192 due
-DESCRIPTION:192 reviews due in your Medicine deck (60 min: your average of 
+SUMMARY:Anki reviews · 206 due
+DESCRIPTION:206 reviews due in your Medicine deck (60 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:11b4b89b000c69d6a0b8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270104T183500Z
 DTEND:20270104T185000Z
 SUMMARY:Sepsis · 30 cards
@@ -358,7 +358,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9174a466a2bd3ab5c057@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270104T185500Z
 DTEND:20270104T190500Z
 SUMMARY:Fever of unknown origin (1/3) · 18 cards
@@ -370,18 +370,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b4b3bd3d24b622c926d9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270105T173000Z
 DTEND:20270105T181000Z
-SUMMARY:Anki reviews · 131 due
-DESCRIPTION:131 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 134 due
+DESCRIPTION:134 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1d2b77572284d4617c8a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270105T181500Z
 DTEND:20270105T184000Z
 SUMMARY:Fever of unknown origin (2/3) · 48 cards
@@ -393,20 +393,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:21764a96cda607f9dce5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270106T173000Z
-DTEND:20270106T182000Z
-SUMMARY:Anki reviews · 167 due
-DESCRIPTION:167 reviews due in your Medicine deck (50 min: your average of 
+DTEND:20270106T182500Z
+SUMMARY:Anki reviews · 188 due
+DESCRIPTION:188 reviews due in your Medicine deck (55 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:baa10f19e4dcce5ce08b@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270106T182500Z
-DTEND:20270106T184000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270106T183000Z
+DTEND:20270106T184500Z
 SUMMARY:Fever of unknown origin (3/3) · 27 cards
 DESCRIPTION:Medicine\n27 new cards (part 3/3). Timed at your average of 23 
  s per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 2. M
@@ -416,9 +416,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ca418ad0ed856b64ba2e@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270106T184500Z
-DTEND:20270106T190000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270106T185000Z
+DTEND:20270106T190500Z
 SUMMARY:Peritonsillar cellulitis / abscess (quinsy) · 25 cards
 DESCRIPTION:Medicine\n25 new cards. Timed at your average of 23 s per new c
  ard\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::ENT
@@ -427,18 +427,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bae82a93298e3713b9b2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270107T173000Z
 DTEND:20270107T182500Z
-SUMMARY:Anki reviews · 180 due
-DESCRIPTION:180 reviews due in your Medicine deck (55 min: your average of 
+SUMMARY:Anki reviews · 189 due
+DESCRIPTION:189 reviews due in your Medicine deck (55 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:418ee769a7738abc1b13@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270107T183000Z
 DTEND:20270107T184500Z
 SUMMARY:Rhinosinusitis · 25 cards
@@ -449,7 +449,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2af5a31a2ad14f7e326f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270107T185000Z
 DTEND:20270107T190000Z
 SUMMARY:Recap: Adverse drug effects
@@ -461,7 +461,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:222ff67c85880fc72483@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270107T190500Z
 DTEND:20270107T192000Z
 SUMMARY:Respiratory arrest · 27 cards
@@ -473,18 +473,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1e5d5e1be9ae51aa8934@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270108T173000Z
 DTEND:20270108T182000Z
-SUMMARY:Anki reviews · 162 due
-DESCRIPTION:162 reviews due in your Medicine deck (50 min: your average of 
+SUMMARY:Anki reviews · 174 due
+DESCRIPTION:174 reviews due in your Medicine deck (50 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9e88567946e5c962135d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270108T182500Z
 DTEND:20270108T184000Z
 SUMMARY:Trauma · 30 cards
@@ -496,7 +496,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9fc5223faa5ddb076353@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270108T184500Z
 DTEND:20270108T185500Z
 SUMMARY:Recap: ARDS
@@ -507,7 +507,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1aa1bc777c7f75a9978d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270108T190000Z
 DTEND:20270108T192000Z
 SUMMARY:Baker's cyst · 33 cards
@@ -518,18 +518,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:87e6d8ea7b4f9dbb2e5b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270109T173000Z
 DTEND:20270109T182000Z
-SUMMARY:Anki reviews · 165 due
-DESCRIPTION:165 reviews due in your Medicine deck (50 min: your average of 
+SUMMARY:Anki reviews · 171 due
+DESCRIPTION:171 reviews due in your Medicine deck (50 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eacc69bc01d3b0bb9d4c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270109T182500Z
 DTEND:20270109T184000Z
 SUMMARY:Lymphoedema · 30 cards
@@ -540,7 +540,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:91b474231e203df51ff5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270109T184500Z
 DTEND:20270109T190000Z
 SUMMARY:Obesity · 27 cards
@@ -552,20 +552,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ca6a9ecc1b397f5f33e5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270110T173000Z
-DTEND:20270110T182000Z
-SUMMARY:Anki reviews · 166 due
-DESCRIPTION:166 reviews due in your Medicine deck (50 min: your average of 
+DTEND:20270110T182500Z
+SUMMARY:Anki reviews · 176 due
+DESCRIPTION:176 reviews due in your Medicine deck (55 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa3e0849c81797ba113@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270110T182500Z
-DTEND:20270110T184000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270110T183000Z
+DTEND:20270110T184500Z
 SUMMARY:Anal fissure · 23 cards
 DESCRIPTION:Surgery\n23 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::Gene
@@ -574,9 +574,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9df7de85fd9389c1631e@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270110T184500Z
-DTEND:20270110T190000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270110T185000Z
+DTEND:20270110T190500Z
 SUMMARY:Constipation · 25 cards
 DESCRIPTION:Surgery\n25 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 2. Medicine::Pal
@@ -586,18 +586,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:92067f9c1cde2dc208e0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270111T173000Z
 DTEND:20270111T184000Z
-SUMMARY:Anki reviews · 228 due
-DESCRIPTION:228 reviews due in your Medicine deck (70 min: your average of 
+SUMMARY:Anki reviews · 232 due
+DESCRIPTION:232 reviews due in your Medicine deck (70 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1da9ed2c79c1670da8a3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270111T184500Z
 DTEND:20270111T190500Z
 SUMMARY:Ectopic pregnancy · 35 cards
@@ -608,18 +608,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:205bbcd0d323f4c78873@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270112T173000Z
 DTEND:20270112T184000Z
-SUMMARY:Anki reviews · 230 due
-DESCRIPTION:230 reviews due in your Medicine deck (70 min: your average of 
+SUMMARY:Anki reviews · 236 due
+DESCRIPTION:236 reviews due in your Medicine deck (70 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fc6e63c073160adba835@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270112T184500Z
 DTEND:20270112T190000Z
 SUMMARY:Breast cancer · 32 cards
@@ -630,7 +630,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4cfc7b9faaed6e9197d9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270112T190500Z
 DTEND:20270112T191500Z
 SUMMARY:Fibroadenoma · 15 cards
@@ -641,7 +641,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2a7526b761733bae361d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270112T192000Z
 DTEND:20270112T193000Z
 SUMMARY:Fibrocystic change / breast cysts · 16 cards
@@ -652,20 +652,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:977017641efec0e5e120@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270113T173000Z
-DTEND:20270113T184000Z
-SUMMARY:Anki reviews · 239 due
-DESCRIPTION:239 reviews due in your Medicine deck (70 min: your average of 
+DTEND:20270113T184500Z
+SUMMARY:Anki reviews · 252 due
+DESCRIPTION:252 reviews due in your Medicine deck (75 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6e0cbcd2e375aa3bb211@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270113T184500Z
-DTEND:20270113T185500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270113T185000Z
+DTEND:20270113T190000Z
 SUMMARY:Breast abscess / mastitis · 13 cards
 DESCRIPTION:Surgery\n13 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::Brea
@@ -674,9 +674,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1e9dad0f3fee4b1c833e@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270113T190000Z
-DTEND:20270113T192000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270113T190500Z
+DTEND:20270113T192500Z
 SUMMARY:Urinary tract calculi (1/2) · 35 cards
 DESCRIPTION:Surgery\n35 new cards (part 1/2). Timed at your average of 23 s
   per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Su
@@ -685,18 +685,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4d003c9ccf24e4c9fa89@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270114T173000Z
 DTEND:20270114T184000Z
-SUMMARY:Anki reviews · 231 due
-DESCRIPTION:231 reviews due in your Medicine deck (70 min: your average of 
+SUMMARY:Anki reviews · 233 due
+DESCRIPTION:233 reviews due in your Medicine deck (70 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:53ebd685e6410a40a464@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270114T184500Z
 DTEND:20270114T190000Z
 SUMMARY:Urinary tract calculi (2/2) · 32 cards
@@ -707,20 +707,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1705665799c5b735243a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270115T173000Z
-DTEND:20270115T183500Z
-SUMMARY:Anki reviews · 225 due
-DESCRIPTION:225 reviews due in your Medicine deck (65 min: your average of 
+DTEND:20270115T184000Z
+SUMMARY:Anki reviews · 236 due
+DESCRIPTION:236 reviews due in your Medicine deck (70 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:44b3df8c24774969f0c0@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270115T184000Z
-DTEND:20270115T190000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270115T184500Z
+DTEND:20270115T190500Z
 SUMMARY:Bladder cancer · 33 cards
 DESCRIPTION:Surgery\n33 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::Urol
@@ -729,9 +729,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7f980b4db3d6cbb77141@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270115T190500Z
-DTEND:20270115T191500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270115T191000Z
+DTEND:20270115T192000Z
 SUMMARY:Testicular cancer · 11 cards
 DESCRIPTION:Surgery\n11 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::Urol
@@ -740,18 +740,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f427a3fb2933c6159b92@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270116T173000Z
 DTEND:20270116T183500Z
-SUMMARY:Anki reviews · 211 due
-DESCRIPTION:211 reviews due in your Medicine deck (65 min: your average of 
+SUMMARY:Anki reviews · 216 due
+DESCRIPTION:216 reviews due in your Medicine deck (65 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f33330c98a9ef3059383@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270116T184000Z
 DTEND:20270116T185000Z
 SUMMARY:Epididymo-orchitis · 21 cards
@@ -762,7 +762,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:917785c4f533e475acb5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270116T185500Z
 DTEND:20270116T191000Z
 SUMMARY:Hernias (1/2) · 27 cards
@@ -773,20 +773,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0c00c6fab3dd49ea6ff2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270117T173000Z
-DTEND:20270117T183000Z
-SUMMARY:Anki reviews · 208 due
-DESCRIPTION:208 reviews due in your Medicine deck (60 min: your average of 
+DTEND:20270117T183500Z
+SUMMARY:Anki reviews · 215 due
+DESCRIPTION:215 reviews due in your Medicine deck (65 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b72411b7abccc3f775a9@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270117T183500Z
-DTEND:20270117T185500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270117T184000Z
+DTEND:20270117T190000Z
 SUMMARY:Hernias (2/2) · 34 cards
 DESCRIPTION:Surgery\n34 new cards (part 2/2). Timed at your average of 23 s
   per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Su
@@ -795,9 +795,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3e676e92fec53548a82d@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270117T190000Z
-DTEND:20270117T191000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270117T190500Z
+DTEND:20270117T191500Z
 SUMMARY:Recap: Collagen vascular disorders (SLE\, RA)
 DESCRIPTION:Surgery\nCovered by: Systemic lupus erythematosus. Quick recap 
  of how this condition fits into those decks.\nDecks:\n- 3. Surgery::MSK::S
@@ -806,9 +806,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:80a95d2b82934832d183@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270117T191500Z
-DTEND:20270117T192500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270117T192000Z
+DTEND:20270117T193000Z
 SUMMARY:Lower limb soft tissue injury (1/3) · 14 cards
 DESCRIPTION:Surgery\n14 new cards (part 1/3). Timed at your average of 23 s
   per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Su
@@ -817,20 +817,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ec5ac0166fe8b1da21fb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270118T173000Z
-DTEND:20270118T183000Z
-SUMMARY:Anki reviews · 206 due
-DESCRIPTION:206 reviews due in your Medicine deck (60 min: your average of 
+DTEND:20270118T183500Z
+SUMMARY:Anki reviews · 217 due
+DESCRIPTION:217 reviews due in your Medicine deck (65 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:41b1c9a20c42727e6279@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270118T183500Z
-DTEND:20270118T190000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270118T184000Z
+DTEND:20270118T190500Z
 SUMMARY:Lower limb soft tissue injury (2/3) · 48 cards
 DESCRIPTION:Surgery\n48 new cards (part 2/3). Timed at your average of 23 s
   per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Su
@@ -839,18 +839,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:008cf7ae5331b20aafcb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270119T173000Z
 DTEND:20270119T183000Z
-SUMMARY:Anki reviews · 194 due
-DESCRIPTION:194 reviews due in your Medicine deck (60 min: your average of 
+SUMMARY:Anki reviews · 199 due
+DESCRIPTION:199 reviews due in your Medicine deck (60 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:edbca89410b875c12c77@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270119T183500Z
 DTEND:20270119T185000Z
 SUMMARY:Lower limb soft tissue injury (3/3) · 26 cards
@@ -861,7 +861,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:693f71e9c39bf1ea2249@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270119T185500Z
 DTEND:20270119T190500Z
 SUMMARY:Recap: ACL rupture
@@ -872,7 +872,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:305458db099577b62876@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270119T191000Z
 DTEND:20270119T192000Z
 SUMMARY:Recap: Ankle sprain
@@ -883,20 +883,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:577f109d523892fa2381@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270120T173000Z
-DTEND:20270120T182500Z
-SUMMARY:Anki reviews · 188 due
-DESCRIPTION:188 reviews due in your Medicine deck (55 min: your average of 
+DTEND:20270120T183000Z
+SUMMARY:Anki reviews · 193 due
+DESCRIPTION:193 reviews due in your Medicine deck (60 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:37724cbcd48d06de2a43@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270120T183000Z
-DTEND:20270120T185000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270120T183500Z
+DTEND:20270120T185500Z
 SUMMARY:Rotator cuff injury · 40 cards
 DESCRIPTION:Surgery\n40 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::MSK:
@@ -905,9 +905,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f8e9010ef01bf905b8da@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270120T185500Z
-DTEND:20270120T190500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270120T190000Z
+DTEND:20270120T191000Z
 SUMMARY:Frozen shoulder · 15 cards
 DESCRIPTION:Surgery\n15 new cards. Timed at your average of 23 s per new ca
  rd\, learning steps included\, plus 20% extra.\nDecks:\n- 3. Surgery::MSK:
@@ -916,18 +916,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:65b84554d504b491a4bd@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270121T173000Z
 DTEND:20270121T182500Z
-SUMMARY:Anki reviews · 180 due
-DESCRIPTION:180 reviews due in your Medicine deck (55 min: your average of 
+SUMMARY:Anki reviews · 184 due
+DESCRIPTION:184 reviews due in your Medicine deck (55 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7b7c7336ab8bfb0fe8f4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270121T183000Z
 DTEND:20270121T185000Z
 SUMMARY:Lower limb fracture · 42 cards
@@ -939,7 +939,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7752de2f671edfcc4275@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270121T185500Z
 DTEND:20270121T190500Z
 SUMMARY:Recap: Neck of femur fracture
@@ -950,7 +950,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7f1b91ba1627eaaa461a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270121T191000Z
 DTEND:20270121T192000Z
 SUMMARY:Recap: Fibular fracture
@@ -961,7 +961,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c048c1014a8421f9a756@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270121T192500Z
 DTEND:20270121T193500Z
 SUMMARY:Supracondylar elbow fracture · 20 cards
@@ -972,18 +972,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5748c1f8213ba5eb3a7e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270122T173000Z
 DTEND:20270122T182500Z
-SUMMARY:Anki reviews · 174 due
-DESCRIPTION:174 reviews due in your Medicine deck (55 min: your average of 
+SUMMARY:Anki reviews · 177 due
+DESCRIPTION:177 reviews due in your Medicine deck (55 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:42fca6b381d0f1bb3a46@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270122T183000Z
 DTEND:20270122T184000Z
 SUMMARY:Compartment syndrome · 20 cards
@@ -994,7 +994,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:46f2a0573c6cda28bdf9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270122T184500Z
 DTEND:20270122T190000Z
 SUMMARY:Spinal cord compression (1/2) · 28 cards
@@ -1007,18 +1007,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:df4212b5d0da917739d4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270123T173000Z
 DTEND:20270123T182500Z
-SUMMARY:Anki reviews · 175 due
-DESCRIPTION:175 reviews due in your Medicine deck (55 min: your average of 
+SUMMARY:Anki reviews · 178 due
+DESCRIPTION:178 reviews due in your Medicine deck (55 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b7be2376b9aad216253b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270123T183000Z
 DTEND:20270123T184500Z
 SUMMARY:Spinal cord compression (2/2) · 29 cards
@@ -1031,7 +1031,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1fef9cbdf0ea0ed278f8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270123T185000Z
 DTEND:20270123T190000Z
 SUMMARY:Recap: Disc herniation / sciatica
@@ -1042,7 +1042,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:27b70ac51664f533c8f9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270123T190500Z
 DTEND:20270123T192500Z
 SUMMARY:Radiculopathies · 35 cards
@@ -1053,18 +1053,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2384aea29a9e2174b4ea@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270124T173000Z
 DTEND:20270124T182000Z
-SUMMARY:Anki reviews · 162 due
-DESCRIPTION:162 reviews due in your Medicine deck (50 min: your average of 
+SUMMARY:Anki reviews · 166 due
+DESCRIPTION:166 reviews due in your Medicine deck (50 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5402c6d44ada1e8f3062@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270124T182500Z
 DTEND:20270124T183500Z
 SUMMARY:Recap: Cervical radiculopathy
@@ -1075,7 +1075,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e587e887f886217d2a5b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270124T184000Z
 DTEND:20270124T185000Z
 SUMMARY:Recap: Spinal fracture
@@ -1086,7 +1086,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5021024c874430c09eb4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270124T185500Z
 DTEND:20270124T192000Z
 SUMMARY:Spinal cord injury (1/2) · 48 cards
@@ -1097,18 +1097,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4156cd54f1aee2ab5462@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270125T173000Z
 DTEND:20270125T182000Z
-SUMMARY:Anki reviews · 161 due
-DESCRIPTION:161 reviews due in your Medicine deck (50 min: your average of 
+SUMMARY:Anki reviews · 165 due
+DESCRIPTION:165 reviews due in your Medicine deck (50 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:87263bca893ca1fb23f8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270125T182500Z
 DTEND:20270125T183500Z
 SUMMARY:Spinal cord injury (2/2) · 19 cards
@@ -1119,7 +1119,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b4151ea078e527f74764@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270125T184000Z
 DTEND:20270125T190000Z
 SUMMARY:Myasthenia gravis · 33 cards
@@ -1130,18 +1130,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:938419ec12d1172a8b22@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270126T173000Z
 DTEND:20270126T181500Z
-SUMMARY:Anki reviews · 154 due
-DESCRIPTION:154 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 156 due
+DESCRIPTION:156 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:685d2436b94f373b4aef@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270126T182000Z
 DTEND:20270126T183500Z
 SUMMARY:Retinal detachment · 22 cards
@@ -1152,18 +1152,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:25d08f5488cbdd418831@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270127T173000Z
 DTEND:20270127T181500Z
-SUMMARY:Anki reviews · 141 due
-DESCRIPTION:141 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 142 due
+DESCRIPTION:142 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f26fca6cc921bdc12a06@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270127T182000Z
 DTEND:20270127T184500Z
 SUMMARY:Glaucoma (open and closed angle) · 43 cards
@@ -1174,7 +1174,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9272586f0bda6d4d1478@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270127T185000Z
 DTEND:20270127T190000Z
 SUMMARY:Recap: Ocular hypertension
@@ -1185,7 +1185,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:82a3467efd186476996f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270127T190500Z
 DTEND:20270127T191500Z
 SUMMARY:Acute iritis (anterior uveitis) · 20 cards
@@ -1196,18 +1196,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:de1b9b4d4fc2ba797724@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270128T173000Z
 DTEND:20270128T180500Z
-SUMMARY:Anki reviews · 120 due
-DESCRIPTION:120 reviews due in your Medicine deck (35 min: your average of 
+SUMMARY:Anki reviews · 122 due
+DESCRIPTION:122 reviews due in your Medicine deck (35 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:72cd3d6007add9aae58d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270128T181000Z
 DTEND:20270128T182500Z
 SUMMARY:Conjunctivitis · 22 cards
@@ -1218,7 +1218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:22b033456ecf4bf69e93@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270128T183000Z
 DTEND:20270128T184000Z
 SUMMARY:Recap: Allergic conjunctivitis
@@ -1229,7 +1229,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:056999f135914ada4dfa@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270128T184500Z
 DTEND:20270128T185500Z
 SUMMARY:Herpetic eye disease · 9 cards
@@ -1240,7 +1240,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5a5496bbf96cfab896a3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270128T190000Z
 DTEND:20270128T191000Z
 SUMMARY:Optic neuritis · 14 cards
@@ -1251,18 +1251,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:165687f2d868a0e2d1fa@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270129T173000Z
 DTEND:20270129T181500Z
-SUMMARY:Anki reviews · 147 due
-DESCRIPTION:147 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 149 due
+DESCRIPTION:149 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:db7877a8b2c14ad09216@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270129T182000Z
 DTEND:20270129T184000Z
 SUMMARY:Otitis media · 35 cards
@@ -1273,18 +1273,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f01d63dce79d639d9589@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270130T173000Z
 DTEND:20270130T181500Z
-SUMMARY:Anki reviews · 144 due
-DESCRIPTION:144 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 146 due
+DESCRIPTION:146 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9a8e05fd1643ba69ef4b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270130T182000Z
 DTEND:20270130T183500Z
 SUMMARY:Otitis externa · 30 cards
@@ -1295,7 +1295,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f1e470f5558f463b67c9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270130T184000Z
 DTEND:20270130T185000Z
 SUMMARY:Recap: Tonsillitis
@@ -1306,7 +1306,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2fffe6dca2acefddf0d5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270130T185500Z
 DTEND:20270130T190500Z
 SUMMARY:Acoustic neuroma / CPA tumour · 19 cards
@@ -1317,18 +1317,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a25bd8e2790c6de97f52@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270131T173000Z
 DTEND:20270131T181500Z
-SUMMARY:Anki reviews · 143 due
-DESCRIPTION:143 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 147 due
+DESCRIPTION:147 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:37e627bce6c10b698642@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270131T182000Z
 DTEND:20270131T184500Z
 SUMMARY:Leukaemia (1/3) · 48 cards
@@ -1340,20 +1340,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c7f535c4483427696f6a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270201T173000Z
-DTEND:20270201T181500Z
+DTEND:20270201T181000Z
 SUMMARY:Anki reviews · 139 due
-DESCRIPTION:139 reviews due in your Medicine deck (45 min: your average of 
+DESCRIPTION:139 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f7ddba11e1117ac48eff@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270201T182000Z
-DTEND:20270201T184500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270201T181500Z
+DTEND:20270201T184000Z
 SUMMARY:Leukaemia (2/3) · 48 cards
 DESCRIPTION:Surgery\n48 new cards (part 2/3). Timed at your average of 23 s
   per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 1. Sp
@@ -1363,18 +1363,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0e38ba62842e22589449@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270202T173000Z
 DTEND:20270202T181000Z
-SUMMARY:Anki reviews · 134 due
-DESCRIPTION:134 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 137 due
+DESCRIPTION:137 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b72106204862fb631771@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270202T181500Z
 DTEND:20270202T183000Z
 SUMMARY:Leukaemia (3/3) · 23 cards
@@ -1386,7 +1386,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:582722379f3626fbbb89@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270202T183500Z
 DTEND:20270202T184500Z
 SUMMARY:Recap: Cervical lymphadenopathy
@@ -1397,7 +1397,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:99ef070fed70d066be6e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270202T185000Z
 DTEND:20270202T191000Z
 SUMMARY:Salivary gland disease · 33 cards
@@ -1408,18 +1408,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:80679d20adcf2810783d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270203T173000Z
 DTEND:20270203T181000Z
-SUMMARY:Anki reviews · 135 due
-DESCRIPTION:135 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 136 due
+DESCRIPTION:136 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:64ba78fe3459015a5685@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270203T181500Z
 DTEND:20270203T182500Z
 SUMMARY:Recap: Anaphylaxis
@@ -1430,7 +1430,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:10cdb2d597784f09aaa3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270203T183000Z
 DTEND:20270203T184000Z
 SUMMARY:Recap: Respiratory failure
@@ -1441,7 +1441,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:136c631a12f41b93b502@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270203T184500Z
 DTEND:20270203T191500Z
 SUMMARY:Substance use / adverse drug effects · 57 cards
@@ -1452,18 +1452,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b577d52615e7416cfa67@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270204T173000Z
 DTEND:20270204T181000Z
-SUMMARY:Anki reviews · 131 due
-DESCRIPTION:131 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 132 due
+DESCRIPTION:132 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c8bc2efa516c3fead5b0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270204T181500Z
 DTEND:20270204T182500Z
 SUMMARY:Recap: Fat necrosis
@@ -1473,7 +1473,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ecadedd4fbf873c52915@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270204T183000Z
 DTEND:20270204T184000Z
 SUMMARY:Lipoma / epidermoid cyst · 14 cards
@@ -1485,7 +1485,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4fdb31b01b6d8e3de8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270204T184500Z
 DTEND:20270204T185500Z
 SUMMARY:Recap: Hydrocoele
@@ -1496,7 +1496,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6bff829312540331aeae@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270204T190000Z
 DTEND:20270204T191000Z
 SUMMARY:Recap: Varicocoele
@@ -1508,7 +1508,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:26d81c6b713413ce12dd@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270204T191500Z
 DTEND:20270204T193500Z
 SUMMARY:ACJ dislocation · 36 cards
@@ -1520,7 +1520,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cc312a8a15fa16e5efd7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T173000Z
 DTEND:20270205T180500Z
 SUMMARY:Anki reviews · 107 due
@@ -1531,7 +1531,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0dc536d8037f190b4e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T181000Z
 DTEND:20270205T182000Z
 SUMMARY:Recap: Hip dislocation
@@ -1543,7 +1543,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:32798622c1adcfe5ee3b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T182500Z
 DTEND:20270205T183500Z
 SUMMARY:Recap: Carpal tunnel syndrome
@@ -1554,7 +1554,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c35d272c85117807380c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T184000Z
 DTEND:20270205T185000Z
 SUMMARY:Recap: Common peroneal nerve injury
@@ -1565,7 +1565,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:712f1f05cf46b007af35@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T185500Z
 DTEND:20270205T190500Z
 SUMMARY:Recap: Corneal abrasion
@@ -1576,7 +1576,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dd8e73eb25837e3fcef4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T191000Z
 DTEND:20270205T192500Z
 SUMMARY:Retinal haemorrhage · 31 cards
@@ -1587,7 +1587,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:89ef7c91d6c3e8856484@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270205T193000Z
 DTEND:20270205T194000Z
 SUMMARY:Mastoiditis · 21 cards
@@ -1598,7 +1598,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:97604775745a62e9903a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T173000Z
 DTEND:20270206T181000Z
 SUMMARY:Anki reviews · 131 due
@@ -1609,7 +1609,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3c8e94b336172b8616@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T181500Z
 DTEND:20270206T182500Z
 SUMMARY:Recap: Cholesteatoma
@@ -1619,7 +1619,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7644026a99fb43c777fa@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T183000Z
 DTEND:20270206T184000Z
 SUMMARY:Recap: Otosclerosis
@@ -1630,7 +1630,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:522c6e9f0591cfd8d941@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T184500Z
 DTEND:20270206T190000Z
 SUMMARY:Congenital sensorineural hearing loss · 30 cards
@@ -1642,7 +1642,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:78a0a39d3435ec3ff540@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T190500Z
 DTEND:20270206T191500Z
 SUMMARY:Recap: Earwax impaction
@@ -1652,7 +1652,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:017348c96af11218e91e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T192000Z
 DTEND:20270206T193000Z
 SUMMARY:Recap: Foreign body (ear / nose)
@@ -1662,7 +1662,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a81cf43c834cf70651d3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T193500Z
 DTEND:20270206T194500Z
 SUMMARY:Recap: Ototoxic drugs
@@ -1674,7 +1674,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:596bb1ae2ea4b1319f28@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T195000Z
 DTEND:20270206T200000Z
 SUMMARY:Recap: Labyrinthitis
@@ -1685,7 +1685,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3334099190c4954763b3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T200500Z
 DTEND:20270206T201500Z
 SUMMARY:Recap: Vestibular neuritis
@@ -1696,7 +1696,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d7f01e62736d8b235316@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270206T202000Z
 DTEND:20270206T203000Z
 SUMMARY:Ramsay Hunt syndrome · 19 cards
@@ -1707,18 +1707,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1d0bcc8f09cb65ebbb27@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270207T173000Z
 DTEND:20270207T181000Z
-SUMMARY:Anki reviews · 126 due
-DESCRIPTION:126 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 127 due
+DESCRIPTION:127 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9ef06fe493ad6e3071e9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270207T181500Z
 DTEND:20270207T182500Z
 SUMMARY:Recap: Referred ear pain (e.g. dental)
@@ -1728,7 +1728,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0f76f699b760a8393f06@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270207T183000Z
 DTEND:20270207T184500Z
 SUMMARY:Epistaxis · 23 cards
@@ -1740,7 +1740,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ac193b7273abba57af4b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270207T185000Z
 DTEND:20270207T190500Z
 SUMMARY:Allergic rhinitis (1/2) · 25 cards
@@ -1752,18 +1752,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:666b810c7bd2d61c75dc@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270208T173000Z
 DTEND:20270208T180500Z
-SUMMARY:Anki reviews · 112 due
-DESCRIPTION:112 reviews due in your Medicine deck (35 min: your average of 
+SUMMARY:Anki reviews · 113 due
+DESCRIPTION:113 reviews due in your Medicine deck (35 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4df6f712ada0878fa1c0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270208T181000Z
 DTEND:20270208T182500Z
 SUMMARY:Allergic rhinitis (2/2) · 24 cards
@@ -1775,7 +1775,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe4478bd2198a90677a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270208T183000Z
 DTEND:20270208T184500Z
 SUMMARY:Non-allergic rhinitis · 24 cards
@@ -1786,18 +1786,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c1e1d9bc5019786d40b0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T173000Z
 DTEND:20270209T181000Z
-SUMMARY:Anki reviews · 126 due
-DESCRIPTION:126 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 127 due
+DESCRIPTION:127 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:639186cd2205a4cd2cac@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T181500Z
 DTEND:20270209T182500Z
 SUMMARY:Nasal polyps · 13 cards
@@ -1809,7 +1809,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ff849e9619945e6c4376@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T183000Z
 DTEND:20270209T184000Z
 SUMMARY:Recap: Deviated nasal septum
@@ -1820,7 +1820,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e0049f1e4ecde301a2f9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T184500Z
 DTEND:20270209T185500Z
 SUMMARY:Laryngitis · 10 cards
@@ -1831,7 +1831,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f94552a3970431afe42f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T190000Z
 DTEND:20270209T191000Z
 SUMMARY:Recap: Vocal cord cyst / polyp
@@ -1842,7 +1842,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0e8157ac09e741e367b6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T191500Z
 DTEND:20270209T192500Z
 SUMMARY:Recap: Laryngeal cancer
@@ -1854,7 +1854,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5a0280fef3d6e59f5a8a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T193000Z
 DTEND:20270209T194000Z
 SUMMARY:Carcinoma of the tongue base · 21 cards
@@ -1866,7 +1866,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:74cc0b7cf10fb82a5384@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T194500Z
 DTEND:20270209T195500Z
 SUMMARY:Recap: Branchial cyst
@@ -1877,7 +1877,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:106f2fff8b2df74aaa06@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270209T200000Z
 DTEND:20270209T201000Z
 SUMMARY:Recap: Cystic hygroma
@@ -1888,7 +1888,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9e2f9558051c8b67b142@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270210T173000Z
 DTEND:20270210T181000Z
 SUMMARY:Anki reviews · 125 due
@@ -1899,7 +1899,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5a10e4d00fec749f4484@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270210T181500Z
 DTEND:20270210T183500Z
 SUMMARY:HIV / viral infections · 33 cards
@@ -1911,7 +1911,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6c7b8bcde4aae4487196@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270210T184000Z
 DTEND:20270210T185000Z
 SUMMARY:Massive haemorrhage · 11 cards
@@ -1923,7 +1923,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:86b808bf73e2439c1359@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270211T173000Z
 DTEND:20270211T181000Z
 SUMMARY:Anki reviews · 131 due
@@ -1934,7 +1934,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:282956ac10e231f4386e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270211T181500Z
 DTEND:20270211T184000Z
 SUMMARY:Sickle cell disease (1/2) · 48 cards
@@ -1945,7 +1945,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1c1396a4b107de139510@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270212T173000Z
 DTEND:20270212T181000Z
 SUMMARY:Anki reviews · 129 due
@@ -1956,7 +1956,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1915dd5bd7c46fb17a93@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270212T181500Z
 DTEND:20270212T183000Z
 SUMMARY:Sickle cell disease (2/2) · 24 cards
@@ -1967,7 +1967,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:03d5927c276859fec58c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270212T183500Z
 DTEND:20270212T184500Z
 SUMMARY:Recap: Haemophilia A
@@ -1978,7 +1978,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5928e6889477bc2c7fba@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270212T185000Z
 DTEND:20270212T190000Z
 SUMMARY:Recap: Haemophilia B
@@ -1989,7 +1989,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cd530365fbc099e786c0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270212T190500Z
 DTEND:20270212T192000Z
 SUMMARY:Disseminated intravascular coagulation · 24 cards
@@ -2000,7 +2000,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:68eb9c438ca0bc59094a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270213T173000Z
 DTEND:20270213T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2011,7 +2011,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:79410618718b3608b715@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270213T181500Z
 DTEND:20270213T182500Z
 SUMMARY:Recap: Lymphoma
@@ -2022,7 +2022,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4dd1291e098841d4afad@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270213T183000Z
 DTEND:20270213T184500Z
 SUMMARY:Patient on anticoagulant therapy · 27 cards
@@ -2033,7 +2033,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:022cced8c601eaa05981@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270213T185000Z
 DTEND:20270213T190000Z
 SUMMARY:Patient on antiplatelet therapy · 10 cards
@@ -2044,7 +2044,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:817c5d45a859bdd75aee@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270213T190500Z
 DTEND:20270213T191500Z
 SUMMARY:Recap: Von Willebrand disease
@@ -2055,7 +2055,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d4625ae9a292297e09c0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270214T173000Z
 DTEND:20270214T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2066,7 +2066,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ecd11eac16e7c44a5f27@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270214T181500Z
 DTEND:20270214T183000Z
 SUMMARY:Dermatitis (atopic\, contact\, irritant) · 30 cards
@@ -2078,7 +2078,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:30e8a6c88dfe9c8c1545@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270214T183500Z
 DTEND:20270214T184500Z
 SUMMARY:Recap: Atopic dermatitis / eczema
@@ -2089,7 +2089,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:649ba52cc998cdea16ed@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270214T185000Z
 DTEND:20270214T190500Z
 SUMMARY:Psoriasis · 27 cards
@@ -2100,7 +2100,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0d97856919ab2bb8f15a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270215T173000Z
 DTEND:20270215T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2111,7 +2111,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:93b6f64388315838d9cc@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270215T181500Z
 DTEND:20270215T183500Z
 SUMMARY:Bacterial skin infections (impetigo\, folliculitis\, cellulitis) ·
@@ -2124,7 +2124,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d94be70c2a88cc9c8d5a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270215T184000Z
 DTEND:20270215T185000Z
 SUMMARY:Recap: Impetigo
@@ -2135,7 +2135,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0b0d143f1facca8154b9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270215T185500Z
 DTEND:20270215T190500Z
 SUMMARY:Recap: Cellulitis
@@ -2146,7 +2146,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cbb724004c9a12210541@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270215T191000Z
 DTEND:20270215T192000Z
 SUMMARY:Fungal skin infections (candida\, tinea\, pityriasis versicolor) (1
@@ -2159,7 +2159,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f580c779f569aa71f61e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270216T173000Z
 DTEND:20270216T181000Z
 SUMMARY:Anki reviews · 127 due
@@ -2170,7 +2170,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d3e5fef576b33265edd0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270216T181500Z
 DTEND:20270216T184000Z
 SUMMARY:Fungal skin infections (candida\, tinea\, pityriasis versicolor) (2
@@ -2183,7 +2183,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3b04245b1a5b55756302@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270217T173000Z
 DTEND:20270217T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2194,7 +2194,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2b0cb943bda47a536852@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270217T181500Z
 DTEND:20270217T183500Z
 SUMMARY:Fungal skin infections (candida\, tinea\, pityriasis versicolor) (3
@@ -2207,7 +2207,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a544574e1f93e45d686a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270218T173000Z
 DTEND:20270218T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2218,7 +2218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb295bd707942583f96c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270218T181500Z
 DTEND:20270218T183500Z
 SUMMARY:Viral skin infections (HSV\, zoster\, molluscum) · 37 cards
@@ -2230,7 +2230,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9121e7c63d464b51485d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270218T184000Z
 DTEND:20270218T185000Z
 SUMMARY:Recap: Herpes simplex virus
@@ -2241,7 +2241,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3274057bd75b8df28e40@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270218T185500Z
 DTEND:20270218T190500Z
 SUMMARY:Warts / seborrhoeic keratoses · 21 cards
@@ -2252,7 +2252,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2eddf6eb64e373e043df@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270219T173000Z
 DTEND:20270219T181000Z
 SUMMARY:Anki reviews · 125 due
@@ -2263,7 +2263,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f6679ded57b1713f29c3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270219T181500Z
 DTEND:20270219T183000Z
 SUMMARY:Scabies · 23 cards
@@ -2274,7 +2274,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2655af6b05c37d7443bf@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270219T183500Z
 DTEND:20270219T184500Z
 SUMMARY:Basal cell carcinoma · 20 cards
@@ -2285,7 +2285,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab88b00b2ac67addcb18@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270219T185000Z
 DTEND:20270219T190000Z
 SUMMARY:Recap: Squamous cell carcinoma
@@ -2296,7 +2296,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a2d3cad042d1572b00bb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270220T173000Z
 DTEND:20270220T181000Z
 SUMMARY:Anki reviews · 127 due
@@ -2307,7 +2307,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:56854eb1c0e1afbe3995@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270220T181500Z
 DTEND:20270220T183500Z
 SUMMARY:Malignant melanoma · 35 cards
@@ -2318,7 +2318,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7c90d4772d8d2092d80e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270220T184000Z
 DTEND:20270220T185000Z
 SUMMARY:Recap: Bowen's disease
@@ -2329,7 +2329,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7a81f3be45cd0119cf@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270220T185500Z
 DTEND:20270220T190500Z
 SUMMARY:Recap: Osteoarthritis
@@ -2340,7 +2340,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c5c045ae0531cebb23fe@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270221T173000Z
 DTEND:20270221T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2351,7 +2351,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c48b5e59428489f46fb7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270221T181500Z
 DTEND:20270221T184000Z
 SUMMARY:Gout / pseudogout · 43 cards
@@ -2362,7 +2362,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8896a5324122bae404e7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270221T184500Z
 DTEND:20270221T185500Z
 SUMMARY:Psoriatic arthritis · 15 cards
@@ -2373,7 +2373,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c6130b152fc08a98d66e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270222T173000Z
 DTEND:20270222T181000Z
 SUMMARY:Anki reviews · 126 due
@@ -2384,7 +2384,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b95808afac673c0bfc95@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270222T181500Z
 DTEND:20270222T182500Z
 SUMMARY:Septic arthritis · 10 cards
@@ -2395,7 +2395,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7da3a0f8f49fc17233a7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270222T183000Z
 DTEND:20270222T184500Z
 SUMMARY:Bursitis · 26 cards
@@ -2406,7 +2406,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:321c137987607db5e30a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270222T185000Z
 DTEND:20270222T190500Z
 SUMMARY:Tendinopathy · 25 cards
@@ -2420,7 +2420,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f7770cac87430e71350c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270223T173000Z
 DTEND:20270223T181000Z
 SUMMARY:Anki reviews · 125 due
@@ -2431,7 +2431,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:88576c5c6d05fa174de3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270223T181500Z
 DTEND:20270223T182500Z
 SUMMARY:Recap: Soft tissue injury
@@ -2444,7 +2444,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3feff9ced687937aa428@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270223T183000Z
 DTEND:20270223T184000Z
 SUMMARY:Bone cancer (incl. metastatic) · 9 cards
@@ -2455,7 +2455,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:97d63bdc084909354d2d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270223T184500Z
 DTEND:20270223T190000Z
 SUMMARY:Cancer pain · 22 cards
@@ -2466,7 +2466,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e3166dc332290ddc0810@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270223T190500Z
 DTEND:20270223T191500Z
 SUMMARY:Recap: Chronic back pain
@@ -2477,7 +2477,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4d75d0a44f3d7d418690@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270223T192000Z
 DTEND:20270223T193000Z
 SUMMARY:Delirium · 14 cards
@@ -2488,7 +2488,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a797d43f8bd5e63e07af@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270224T173000Z
 DTEND:20270224T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2499,7 +2499,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:afe587d7313c33fc0a3a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270224T181500Z
 DTEND:20270224T184000Z
 SUMMARY:Dementia (1/2) · 48 cards
@@ -2510,7 +2510,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6a92d379b3792786493b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270225T173000Z
 DTEND:20270225T181000Z
 SUMMARY:Anki reviews · 126 due
@@ -2521,7 +2521,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3347825f8e79f1e29b8e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270225T181500Z
 DTEND:20270225T183000Z
 SUMMARY:Dementia (2/2) · 22 cards
@@ -2532,7 +2532,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e2883848096d717f037c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270225T183500Z
 DTEND:20270225T184500Z
 SUMMARY:Recap: Alzheimer's and vascular dementia
@@ -2543,7 +2543,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b489811afafdc7cf5d15@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270225T185000Z
 DTEND:20270225T191000Z
 SUMMARY:Parkinson's disease · 33 cards
@@ -2554,7 +2554,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f0c2b27748a3942cc1ff@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270226T173000Z
 DTEND:20270226T181000Z
 SUMMARY:Anki reviews · 127 due
@@ -2565,7 +2565,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f525ddb5e8aad04371a9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270226T181500Z
 DTEND:20270226T183000Z
 SUMMARY:Visual field defects · 26 cards
@@ -2576,7 +2576,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe22fabec520f8e6fd4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270226T183500Z
 DTEND:20270226T184500Z
 SUMMARY:Recap: Hypoxia
@@ -2587,7 +2587,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b70d667a3a2abdb01caf@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270226T185000Z
 DTEND:20270226T190000Z
 SUMMARY:Depression · 17 cards
@@ -2598,7 +2598,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb567c2022d2d30fbf6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270226T190500Z
 DTEND:20270226T191500Z
 SUMMARY:Anxiety disorders (GAD) · 8 cards
@@ -2609,7 +2609,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:861a1df37e4fd0634795@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T173000Z
 DTEND:20270227T181000Z
 SUMMARY:Anki reviews · 124 due
@@ -2620,7 +2620,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:90abdb546ab0e25d4764@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T181500Z
 DTEND:20270227T182500Z
 SUMMARY:OCD · 8 cards
@@ -2631,7 +2631,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e66c0797df43357ba5ad@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T183000Z
 DTEND:20270227T184000Z
 SUMMARY:Acute stress reaction · 4 cards
@@ -2642,7 +2642,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a0f2d4698a6f9443bbb7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T184500Z
 DTEND:20270227T185500Z
 SUMMARY:Bipolar affective disorder · 5 cards
@@ -2653,7 +2653,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e95f0f744bb73c0ca3e4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T190000Z
 DTEND:20270227T191000Z
 SUMMARY:Schizophrenia · 6 cards
@@ -2664,7 +2664,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8d9660c259be98b462@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T191500Z
 DTEND:20270227T192500Z
 SUMMARY:Somatisation · 5 cards
@@ -2675,7 +2675,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d608c46184e6af0634e4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T193000Z
 DTEND:20270227T194000Z
 SUMMARY:Wernicke's encephalopathy · 11 cards
@@ -2686,7 +2686,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7ee039571e15e61a215b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T194500Z
 DTEND:20270227T195500Z
 SUMMARY:Recap: Drug overdose / alcohol misuse
@@ -2699,7 +2699,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a6629377a64ee9db1c9c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270227T200000Z
 DTEND:20270227T201000Z
 SUMMARY:Recap: HIV / hepatitis
@@ -2710,7 +2710,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:05a4c844202b3291cad1@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270228T173000Z
 DTEND:20270228T181000Z
 SUMMARY:Anki reviews · 128 due
@@ -2721,7 +2721,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:42281ba8709373a0d291@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270228T181500Z
 DTEND:20270228T183000Z
 SUMMARY:Cervical cancer · 29 cards
@@ -2732,7 +2732,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9fa6b6cc40d0da4d99dc@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270228T183500Z
 DTEND:20270228T184500Z
 SUMMARY:Recap: Human papillomavirus (HPV)
@@ -2743,7 +2743,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eb21c55a6909a0e7ba12@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270228T185000Z
 DTEND:20270228T190500Z
 SUMMARY:Endometrial cancer · 27 cards
@@ -2754,7 +2754,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fe948593391e4ebf52be@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270301T173000Z
 DTEND:20270301T181000Z
 SUMMARY:Anki reviews · 130 due
@@ -2765,7 +2765,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:72e8bf40964f58e29446@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270301T181500Z
 DTEND:20270301T182500Z
 SUMMARY:Ovarian cancer · 13 cards
@@ -2776,7 +2776,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:488c6c520808f91ccb9b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270301T183000Z
 DTEND:20270301T184000Z
 SUMMARY:Fibroids · 16 cards
@@ -2787,7 +2787,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6a19a79d107069485afb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270301T184500Z
 DTEND:20270301T185500Z
 SUMMARY:Endometriosis · 9 cards
@@ -2798,7 +2798,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ec3bb3c12e6872863cc1@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270301T190000Z
 DTEND:20270301T191500Z
 SUMMARY:Menopause · 22 cards
@@ -2809,7 +2809,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f6c47b9cc3d14563a103@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270302T173000Z
 DTEND:20270302T181000Z
 SUMMARY:Anki reviews · 128 due
@@ -2820,7 +2820,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:19a76ee52c6488e88498@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270302T181500Z
 DTEND:20270302T182500Z
 SUMMARY:Unwanted pregnancy / termination · 6 cards
@@ -2831,7 +2831,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1e342c885594ca0a7549@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270302T183000Z
 DTEND:20270302T184000Z
 SUMMARY:Chlamydia · 17 cards
@@ -2842,7 +2842,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ebf41462a3d42bac0e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270302T184500Z
 DTEND:20270302T185500Z
 SUMMARY:Gonorrhoea · 19 cards
@@ -2853,7 +2853,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ae06e4ee8c1df55266@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270303T173000Z
 DTEND:20270303T181000Z
 SUMMARY:Anki reviews · 128 due
@@ -2864,7 +2864,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb52493ab014e3af4e5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270303T181500Z
 DTEND:20270303T184000Z
 SUMMARY:Syphilis · 52 cards
@@ -2875,7 +2875,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7963df3b7e19de7f5cc6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270304T173000Z
 DTEND:20270304T181000Z
 SUMMARY:Anki reviews · 131 due
@@ -2886,7 +2886,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:07ac1d5b56428f91637b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270304T181500Z
 DTEND:20270304T182500Z
 SUMMARY:Trichomonas vaginalis · 17 cards
@@ -2897,7 +2897,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2ccf08879672a9caa0a9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270304T183000Z
 DTEND:20270304T184000Z
 SUMMARY:Bacterial vaginosis · 16 cards
@@ -2908,7 +2908,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:54e8ded24fecc879465c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270304T184500Z
 DTEND:20270304T185500Z
 SUMMARY:Recap: Candidiasis
@@ -2919,7 +2919,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:429b6c075ac22d5023e6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270304T190000Z
 DTEND:20270304T191500Z
 SUMMARY:Pre-eclampsia / gestational hypertension · 27 cards
@@ -2931,7 +2931,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7091e31d14560c3c1435@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T173000Z
 DTEND:20270305T181000Z
 SUMMARY:Anki reviews · 130 due
@@ -2942,7 +2942,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f2a9f84000908a2dc927@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T181500Z
 DTEND:20270305T182500Z
 SUMMARY:Diabetes in pregnancy (gestational and pre-existing) · 13 cards
@@ -2953,7 +2953,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:974e52535bb9a8e00af8@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T183000Z
 DTEND:20270305T184000Z
 SUMMARY:Recap: Obesity in pregnancy
@@ -2964,7 +2964,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c00c4b69585965bb52e6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T184500Z
 DTEND:20270305T185500Z
 SUMMARY:VTE in pregnancy and puerperium · 5 cards
@@ -2975,7 +2975,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f0757064634f17840351@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T190000Z
 DTEND:20270305T191000Z
 SUMMARY:Recap: Postpartum haemorrhage
@@ -2986,7 +2986,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d30c43b4bc1b67b2482e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T191500Z
 DTEND:20270305T192500Z
 SUMMARY:Cord prolapse · 5 cards
@@ -2997,7 +2997,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:14c6532e3e24850ff4be@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T193000Z
 DTEND:20270305T194000Z
 SUMMARY:Bronchiolitis · 7 cards
@@ -3008,7 +3008,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:849722296aa02d7e1e17@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T194500Z
 DTEND:20270305T195500Z
 SUMMARY:Recap: Croup
@@ -3019,7 +3019,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:82a7fdd3c821faf744c9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270305T200000Z
 DTEND:20270305T201000Z
 SUMMARY:Whooping cough · 19 cards
@@ -3030,7 +3030,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:eb3861272390c3717f11@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T173000Z
 DTEND:20270306T181000Z
 SUMMARY:Anki reviews · 130 due
@@ -3041,7 +3041,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4022b2bee9692bc9d549@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T181500Z
 DTEND:20270306T182500Z
 SUMMARY:Recap: Influenza
@@ -3052,7 +3052,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3e63fc2747750a5984@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T183000Z
 DTEND:20270306T184000Z
 SUMMARY:Recap: Cystic fibrosis
@@ -3063,7 +3063,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:583f242896783802a956@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T184500Z
 DTEND:20270306T185500Z
 SUMMARY:Recap: Obstructive sleep apnoea
@@ -3074,7 +3074,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57f75e9499f5399ba6dd@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T190000Z
 DTEND:20270306T192000Z
 SUMMARY:Measles · 35 cards
@@ -3085,7 +3085,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:548f308a222b1a56b97e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T192500Z
 DTEND:20270306T193500Z
 SUMMARY:Recap: Rubella
@@ -3096,7 +3096,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6f332b0d333ceee5b2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T194000Z
 DTEND:20270306T195000Z
 SUMMARY:Kawasaki disease · 10 cards
@@ -3107,7 +3107,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3f5243129beec480f2ff@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270306T195500Z
 DTEND:20270306T200500Z
 SUMMARY:Meningitis · 11 cards
@@ -3119,7 +3119,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4a682f961a65555697a5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270307T173000Z
 DTEND:20270307T181000Z
 SUMMARY:Anki reviews · 131 due
@@ -3130,7 +3130,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d022376768cd075ea5f4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270307T181500Z
 DTEND:20270307T182500Z
 SUMMARY:Febrile convulsion · 14 cards
@@ -3141,7 +3141,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:58f56824dfa458daa7c9@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270307T183000Z
 DTEND:20270307T184000Z
 SUMMARY:Henoch-Schönlein purpura · 11 cards
@@ -3152,7 +3152,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7f878c60ef07fd227e98@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270307T184500Z
 DTEND:20270307T185500Z
 SUMMARY:Peritonitis · 17 cards
@@ -3163,7 +3163,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7de81032b870f00ae5ca@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270307T190000Z
 DTEND:20270307T191000Z
 SUMMARY:Pyloric stenosis · 14 cards
@@ -3174,7 +3174,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c68e9c7e02db6ea37753@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270308T173000Z
 DTEND:20270308T181000Z
 SUMMARY:Anki reviews · 135 due
@@ -3185,7 +3185,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e2eb117274c5a310ecdb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270308T181500Z
 DTEND:20270308T182500Z
 SUMMARY:Intussusception · 15 cards
@@ -3196,7 +3196,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3e1695d191f257c66537@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270308T183000Z
 DTEND:20270308T184000Z
 SUMMARY:Biliary atresia · 11 cards
@@ -3207,7 +3207,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5a193ca1a9dd38a8dbca@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270308T184500Z
 DTEND:20270308T185500Z
 SUMMARY:Testicular / ovarian torsion · 7 cards
@@ -3218,7 +3218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:576ef26b8ae565134995@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270308T190000Z
 DTEND:20270308T191000Z
 SUMMARY:Cerebral palsy / HIE · 6 cards
@@ -3229,7 +3229,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:916c847898434301588c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270308T191500Z
 DTEND:20270308T192500Z
 SUMMARY:Muscular dystrophies · 10 cards
@@ -3240,7 +3240,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d0f3ace27491dcffab7e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270309T173000Z
 DTEND:20270309T181000Z
 SUMMARY:Anki reviews · 135 due
@@ -3251,7 +3251,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:91035ce56f5f390667a2@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270309T181500Z
 DTEND:20270309T182500Z
 SUMMARY:ADHD · 15 cards
@@ -3262,7 +3262,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0ba9401840c8dd62e753@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270309T183000Z
 DTEND:20270309T184000Z
 SUMMARY:Autism spectrum disorder · 12 cards
@@ -3273,7 +3273,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c6191d1cbd9e6514d58b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270309T184500Z
 DTEND:20270309T185500Z
 SUMMARY:Shaken baby syndrome / non-accidental injury · 8 cards
@@ -3284,7 +3284,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:61de9604401280b7e0f5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270309T190000Z
 DTEND:20270309T191000Z
 SUMMARY:Haemolytic anaemia (1/3) · 13 cards
@@ -3296,7 +3296,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ed67c3c9923688fa2e54@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270310T173000Z
 DTEND:20270310T181000Z
 SUMMARY:Anki reviews · 135 due
@@ -3307,7 +3307,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ca58c729be7033259999@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270310T181500Z
 DTEND:20270310T184000Z
 SUMMARY:Haemolytic anaemia (2/3) · 48 cards
@@ -3319,20 +3319,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c33ee3398fde5af07b8f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270311T173000Z
-DTEND:20270311T181500Z
+DTEND:20270311T181000Z
 SUMMARY:Anki reviews · 139 due
-DESCRIPTION:139 reviews due in your Medicine deck (45 min: your average of 
+DESCRIPTION:139 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:60fbaedabc21d7ed43e2@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T182000Z
-DTEND:20270311T183500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T181500Z
+DTEND:20270311T183000Z
 SUMMARY:Haemolytic anaemia (3/3) · 30 cards
 DESCRIPTION:Specialties\n30 new cards (part 3/3). Timed at your average of 
  23 s per new card\, learning steps included\, plus 20% extra.\nDecks:\n- 1
@@ -3342,9 +3342,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f45ffbb9dcd5f0562ec0@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T184000Z
-DTEND:20270311T185000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T183500Z
+DTEND:20270311T184500Z
 SUMMARY:Recap: Adverse drug reactions (skin)
 DESCRIPTION:Specialties\nCovered by: Dermatitis (atopic\, contact\, irritan
  t). Quick recap of how this condition fits into those decks.\nDecks:\n- 1.
@@ -3354,9 +3354,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1ed066bb9f6740b7ebb0@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T185500Z
-DTEND:20270311T190500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T185000Z
+DTEND:20270311T190000Z
 SUMMARY:Recap: Autoimmune skin disease
 DESCRIPTION:Specialties\nCovered by: Psoriasis\, Systemic lupus erythematos
  us. Quick recap of how this condition fits into those decks.\nDecks:\n- 3.
@@ -3366,9 +3366,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:46ec983f6d1fc8d678e7@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T191000Z
-DTEND:20270311T192000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T190500Z
+DTEND:20270311T191500Z
 SUMMARY:Recap: Ganglion cyst
 DESCRIPTION:Specialties\nCovered by: Baker's cyst\, Bursitis. Quick recap o
  f how this condition fits into those decks.\nDecks:\n- 3. Surgery::MSK::Bu
@@ -3377,9 +3377,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f0f154705afc3d785bcd@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T192500Z
-DTEND:20270311T193500Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T192000Z
+DTEND:20270311T193000Z
 SUMMARY:Recap: Lipoma
 DESCRIPTION:Specialties\nCovered by: Fibroadenoma\, Fibrocystic change / br
  east cysts. Quick recap of how this condition fits into those decks.\nDeck
@@ -3388,9 +3388,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:31c9b03c9655fbb9eadf@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T194000Z
-DTEND:20270311T195000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T193500Z
+DTEND:20270311T194500Z
 SUMMARY:Recap: Systemic sclerosis
 DESCRIPTION:Specialties\nCovered by: Systemic lupus erythematosus. Quick re
  cap of how this condition fits into those decks.\nDecks:\n- 3. Surgery::MS
@@ -3399,9 +3399,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1d58a27b99ae8fe6027c@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270311T195500Z
-DTEND:20270311T201000Z
+DTSTAMP:20261223T142611Z
+DTSTART:20270311T195000Z
+DTEND:20270311T200500Z
 SUMMARY:Mobility / balance problems · 30 cards
 DESCRIPTION:Specialties\n30 new cards. Timed at your average of 23 s per ne
  w card\, learning steps included\, plus 20% extra.\nDecks:\n- 2. Medicine:
@@ -3411,7 +3411,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4acd857d38ea992e7fb0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T173000Z
 DTEND:20270312T181500Z
 SUMMARY:Anki reviews · 147 due
@@ -3422,7 +3422,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:70ddf4fba31c312cfe14@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T182000Z
 DTEND:20270312T183000Z
 SUMMARY:Recap: Adverse drug effects / polypharmacy
@@ -3435,7 +3435,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:880adf36a2f4e369676d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T183500Z
 DTEND:20270312T184500Z
 SUMMARY:Malnutrition · 9 cards
@@ -3447,7 +3447,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d12cd90a8b03a00c02b0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T185000Z
 DTEND:20270312T190000Z
 SUMMARY:Phobic disorders · 3 cards
@@ -3459,7 +3459,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f32f10aca357c27d8be4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T190500Z
 DTEND:20270312T191500Z
 SUMMARY:Recap: Schizoaffective disorder
@@ -3471,7 +3471,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7bf0d20dad10b91c1d87@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T192000Z
 DTEND:20270312T193000Z
 SUMMARY:Recap: Contraception
@@ -3483,7 +3483,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e05e649280eb88b43d19@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T193500Z
 DTEND:20270312T194500Z
 SUMMARY:Reversal of sterilisation / fertility · 10 cards
@@ -3495,7 +3495,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:446a61e4aad48b72aa13@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270312T195000Z
 DTEND:20270312T201000Z
 SUMMARY:Preterm labour · 38 cards
@@ -3507,7 +3507,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:df46ace8558eeea015d4@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T173000Z
 DTEND:20270313T181500Z
 SUMMARY:Anki reviews · 148 due
@@ -3518,7 +3518,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3de6bd864f4697e5f56a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T182000Z
 DTEND:20270313T183000Z
 SUMMARY:Recap: Premature rupture of membranes
@@ -3529,7 +3529,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d6d108a68dc23edf876c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T183500Z
 DTEND:20270313T184500Z
 SUMMARY:Recap: Pain relief in labour
@@ -3540,7 +3540,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b7b2e6efb2853e6b866a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T185000Z
 DTEND:20270313T190000Z
 SUMMARY:Recap: Small / large for gestational age
@@ -3553,7 +3553,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:0f9740c69bb86894b137@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T190500Z
 DTEND:20270313T191500Z
 SUMMARY:Recap: Nipple pain / cracked nipples
@@ -3564,7 +3564,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:76938590f7cff784d62f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T192000Z
 DTEND:20270313T193000Z
 SUMMARY:Recap: Upper respiratory tract infection
@@ -3576,7 +3576,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c1bcbc59a046bca8325c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T193500Z
 DTEND:20270313T194500Z
 SUMMARY:Recap: Tetralogy of Fallot
@@ -3587,7 +3587,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8a48f9693f5e50330e57@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270313T195000Z
 DTEND:20270313T200000Z
 SUMMARY:Recap: Transposition of the great arteries
@@ -3599,7 +3599,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4af222473c7c1a815ca7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270314T173000Z
 DTEND:20270314T181500Z
 SUMMARY:Anki reviews · 146 due
@@ -3610,7 +3610,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9de06868067d705d6bd7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270315T173000Z
 DTEND:20270315T181500Z
 SUMMARY:Anki reviews · 146 due
@@ -3621,62 +3621,62 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:46a8c2838767897fa099@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270316T173000Z
 DTEND:20270316T181500Z
-SUMMARY:Anki reviews · 147 due
-DESCRIPTION:147 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 149 due
+DESCRIPTION:149 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:33cfb1ba60188d057e92@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270317T173000Z
 DTEND:20270317T181500Z
-SUMMARY:Anki reviews · 152 due
-DESCRIPTION:152 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 154 due
+DESCRIPTION:154 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5167f182ac21fa550241@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270318T173000Z
 DTEND:20270318T182000Z
-SUMMARY:Anki reviews · 160 due
-DESCRIPTION:160 reviews due in your Medicine deck (50 min: your average of 
+SUMMARY:Anki reviews · 161 due
+DESCRIPTION:161 reviews due in your Medicine deck (50 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:50a2876402f5e4eeb105@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270319T173000Z
 DTEND:20270319T181500Z
-SUMMARY:Anki reviews · 145 due
-DESCRIPTION:145 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 148 due
+DESCRIPTION:148 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b1195c395c8741f6609d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270320T173000Z
 DTEND:20270320T181500Z
-SUMMARY:Anki reviews · 155 due
-DESCRIPTION:155 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 156 due
+DESCRIPTION:156 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1110e8027d89a26cc25c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270321T173000Z
 DTEND:20270321T181500Z
 SUMMARY:Anki reviews · 149 due
@@ -3687,18 +3687,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:66ebc9cb76c91c0b3570@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270322T173000Z
 DTEND:20270322T181500Z
-SUMMARY:Anki reviews · 145 due
-DESCRIPTION:145 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 149 due
+DESCRIPTION:149 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:93ab5a30773831444173@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270323T173000Z
 DTEND:20270323T181500Z
 SUMMARY:Anki reviews · 145 due
@@ -3709,7 +3709,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b444d7316167105acb42@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270324T173000Z
 DTEND:20270324T181500Z
 SUMMARY:Anki reviews · 146 due
@@ -3720,7 +3720,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b1f9e2b150bc3c13ebdb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270325T173000Z
 DTEND:20270325T181500Z
 SUMMARY:Anki reviews · 150 due
@@ -3731,9 +3731,31 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f4084f9a5bdb7116ee8c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270326T173000Z
 DTEND:20270326T181500Z
+SUMMARY:Anki reviews · 143 due
+DESCRIPTION:143 reviews due in your Medicine deck (45 min: your average of 
+ 14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
+ freshed every sync\, and new cards you learn add to later days.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d044ee3e2e73e3935feb@phase2-study
+DTSTAMP:20261223T142611Z
+DTSTART:20270327T173000Z
+DTEND:20270327T181500Z
+SUMMARY:Anki reviews · 140 due
+DESCRIPTION:140 reviews due in your Medicine deck (45 min: your average of 
+ 14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
+ freshed every sync\, and new cards you learn add to later days.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cc69acc2e16dca664295@phase2-study
+DTSTAMP:20261223T142611Z
+DTSTART:20270328T163000Z
+DTEND:20270328T171500Z
 SUMMARY:Anki reviews · 141 due
 DESCRIPTION:141 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
@@ -3741,41 +3763,19 @@ DESCRIPTION:141 reviews due in your Medicine deck (45 min: your average of
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:d044ee3e2e73e3935feb@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270327T173000Z
-DTEND:20270327T181000Z
-SUMMARY:Anki reviews · 136 due
-DESCRIPTION:136 reviews due in your Medicine deck (40 min: your average of 
- 14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
- freshed every sync\, and new cards you learn add to later days.
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:cc69acc2e16dca664295@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270328T163000Z
-DTEND:20270328T171500Z
-SUMMARY:Anki reviews · 139 due
-DESCRIPTION:139 reviews due in your Medicine deck (45 min: your average of 
- 14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
- freshed every sync\, and new cards you learn add to later days.
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:3d639f3c41e2a29242fa@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270329T163000Z
 DTEND:20270329T171000Z
-SUMMARY:Anki reviews · 137 due
-DESCRIPTION:137 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 139 due
+DESCRIPTION:139 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7fdf3170bf78ecca62bb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270330T163000Z
 DTEND:20270330T171000Z
 SUMMARY:Anki reviews · 131 due
@@ -3786,18 +3786,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8243e8a85b94351233a7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270331T163000Z
-DTEND:20270331T171000Z
-SUMMARY:Anki reviews · 138 due
-DESCRIPTION:138 reviews due in your Medicine deck (40 min: your average of 
+DTEND:20270331T171500Z
+SUMMARY:Anki reviews · 140 due
+DESCRIPTION:140 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6e8b61e726665ab0c467@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270401T163000Z
 DTEND:20270401T171000Z
 SUMMARY:Anki reviews · 134 due
@@ -3808,40 +3808,40 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d1e627d962a17b16993c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270402T163000Z
 DTEND:20270402T171000Z
-SUMMARY:Anki reviews · 129 due
-DESCRIPTION:129 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 130 due
+DESCRIPTION:130 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e7907bd3bf2d086d2262@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270403T163000Z
 DTEND:20270403T171000Z
-SUMMARY:Anki reviews · 129 due
-DESCRIPTION:129 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 130 due
+DESCRIPTION:130 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:01f6fc6bb74121f3f93c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270404T163000Z
 DTEND:20270404T171000Z
-SUMMARY:Anki reviews · 126 due
-DESCRIPTION:126 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 127 due
+DESCRIPTION:127 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:93114fc504fe648ba5aa@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270405T163000Z
 DTEND:20270405T171000Z
 SUMMARY:Anki reviews · 131 due
@@ -3852,40 +3852,40 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e02499e7247fd7b4e51b@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270406T163000Z
 DTEND:20270406T171000Z
-SUMMARY:Anki reviews · 129 due
-DESCRIPTION:129 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 130 due
+DESCRIPTION:130 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c1a6feca4e3729a035ef@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270407T163000Z
 DTEND:20270407T171000Z
-SUMMARY:Anki reviews · 127 due
-DESCRIPTION:127 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 128 due
+DESCRIPTION:128 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:335adb1b38e44e640ad5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270408T163000Z
 DTEND:20270408T171000Z
-SUMMARY:Anki reviews · 129 due
-DESCRIPTION:129 reviews due in your Medicine deck (40 min: your average of 
+SUMMARY:Anki reviews · 131 due
+DESCRIPTION:131 reviews due in your Medicine deck (40 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:46c0cb31d2be5109989d@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270409T163000Z
 DTEND:20270409T171000Z
 SUMMARY:Anki reviews · 126 due
@@ -3896,7 +3896,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:59c8165a4f5f4b92817a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270410T163000Z
 DTEND:20270410T171000Z
 SUMMARY:Anki reviews · 129 due
@@ -3907,7 +3907,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:95183b3aac9183d859c6@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270411T163000Z
 DTEND:20270411T171000Z
 SUMMARY:Anki reviews · 129 due
@@ -3918,18 +3918,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:29d181966568cd4fb388@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270412T163000Z
 DTEND:20270412T171500Z
-SUMMARY:Anki reviews · 144 due
-DESCRIPTION:144 reviews due in your Medicine deck (45 min: your average of 
+SUMMARY:Anki reviews · 145 due
+DESCRIPTION:145 reviews due in your Medicine deck (45 min: your average of 
  14 s per review plus 20% extra).\nForecast from Anki's schedule\; it is re
  freshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb05b7a041e1c410bbd@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270413T163000Z
 DTEND:20270413T171000Z
 SUMMARY:Anki reviews · 138 due
@@ -3940,7 +3940,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d9f53518ba1dfd092d0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270414T163000Z
 DTEND:20270414T171500Z
 SUMMARY:Anki reviews · 146 due
@@ -3951,7 +3951,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f7548e05a47d67a7dc38@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270415T163000Z
 DTEND:20270415T171500Z
 SUMMARY:Anki reviews · 142 due
@@ -3962,7 +3962,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:696631bff7535dc5f7da@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270416T163000Z
 DTEND:20270416T171500Z
 SUMMARY:Anki reviews · 151 due
@@ -3973,7 +3973,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:de2ff7c62cc0fd2542b0@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270417T163000Z
 DTEND:20270417T171500Z
 SUMMARY:Anki reviews · 155 due
@@ -3984,7 +3984,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c96a0c663c001bae73bf@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270418T163000Z
 DTEND:20270418T171500Z
 SUMMARY:Anki reviews · 148 due
@@ -3995,7 +3995,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ede84451d60f27c4fd@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270419T163000Z
 DTEND:20270419T171500Z
 SUMMARY:Anki reviews · 145 due
@@ -4006,7 +4006,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f652b8c0ad4c8ead1610@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270420T163000Z
 DTEND:20270420T171500Z
 SUMMARY:Anki reviews · 154 due
@@ -4017,7 +4017,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b7423a71c1c04a4d494a@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270421T163000Z
 DTEND:20270421T172000Z
 SUMMARY:Anki reviews · 158 due
@@ -4028,7 +4028,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:716e6ea0124968a8d7d3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270422T163000Z
 DTEND:20270422T171500Z
 SUMMARY:Anki reviews · 153 due
@@ -4039,7 +4039,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ec997dafe0f423f4b987@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270423T163000Z
 DTEND:20270423T171500Z
 SUMMARY:Anki reviews · 154 due
@@ -4050,7 +4050,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb50ee3e8b08508de173@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270424T163000Z
 DTEND:20270424T171500Z
 SUMMARY:Anki reviews · 152 due
@@ -4061,7 +4061,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:01b7b2e2766874747432@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270425T163000Z
 DTEND:20270425T171500Z
 SUMMARY:Anki reviews · 151 due
@@ -4072,7 +4072,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:33ea85ac789008e8c478@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270426T163000Z
 DTEND:20270426T171500Z
 SUMMARY:Anki reviews · 149 due
@@ -4083,7 +4083,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:efbb9fcb2ef2aed2c3f7@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270427T163000Z
 DTEND:20270427T171500Z
 SUMMARY:Anki reviews · 152 due
@@ -4094,7 +4094,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e91cfda1ff1be65119da@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270428T163000Z
 DTEND:20270428T171500Z
 SUMMARY:Anki reviews · 144 due
@@ -4105,7 +4105,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:463e880a8bdfa2d040d3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270429T163000Z
 DTEND:20270429T171000Z
 SUMMARY:Anki reviews · 137 due
@@ -4116,7 +4116,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f5883a63684a1dc8e88e@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270430T163000Z
 DTEND:20270430T171000Z
 SUMMARY:Anki reviews · 133 due
@@ -4127,7 +4127,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad944660dcbaff62153@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270501T163000Z
 DTEND:20270501T171000Z
 SUMMARY:Anki reviews · 135 due
@@ -4138,7 +4138,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1bdd7c0795572481d1@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270502T163000Z
 DTEND:20270502T171000Z
 SUMMARY:Anki reviews · 137 due
@@ -4149,7 +4149,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:487b4cb0fcdb939aeddb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270503T163000Z
 DTEND:20270503T171000Z
 SUMMARY:Anki reviews · 129 due
@@ -4160,7 +4160,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:101c7a1b559de998fef3@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270504T163000Z
 DTEND:20270504T171000Z
 SUMMARY:Anki reviews · 134 due
@@ -4171,7 +4171,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a4b939b6d38ea7cf2f41@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270505T163000Z
 DTEND:20270505T164000Z
 SUMMARY:Anki reviews · 8 due
@@ -4182,7 +4182,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c438128e65fafea6dd73@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270506T163000Z
 DTEND:20270506T164000Z
 SUMMARY:Anki reviews · 12 due
@@ -4193,7 +4193,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:05476a9dce83b5594452@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270507T163000Z
 DTEND:20270507T164000Z
 SUMMARY:Anki reviews · 8 due
@@ -4204,7 +4204,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aff27a552598a126b852@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270508T163000Z
 DTEND:20270508T164000Z
 SUMMARY:Anki reviews · 7 due
@@ -4215,7 +4215,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:75ed504dec6da8beb1b5@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270509T163000Z
 DTEND:20270509T164000Z
 SUMMARY:Anki reviews · 3 due
@@ -4226,7 +4226,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:134d7f6e2429064a2aec@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270510T163000Z
 DTEND:20270510T164000Z
 SUMMARY:Anki reviews · 3 due
@@ -4237,7 +4237,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:766f53480818c9c9db2f@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270511T163000Z
 DTEND:20270511T164000Z
 SUMMARY:Anki reviews · 6 due
@@ -4248,7 +4248,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e574b7886a2106c664fb@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270512T163000Z
 DTEND:20270512T164000Z
 SUMMARY:Anki reviews · 1 due
@@ -4259,7 +4259,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5d419ddef92d0fb8e90c@phase2-study
-DTSTAMP:20261223T131217Z
+DTSTAMP:20261223T142611Z
 DTSTART:20270513T163000Z
 DTEND:20270513T164000Z
 SUMMARY:Anki reviews · 2 due
@@ -4269,10 +4269,10 @@ DESCRIPTION:2 reviews due in your Medicine deck (10 min: your average of 14
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:ac4ff5dc972f9d8bf9e7@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270514T163000Z
-DTEND:20270514T164000Z
+UID:7670d0983a7eaa30d4d1@phase2-study
+DTSTAMP:20261223T142611Z
+DTSTART:20270516T163000Z
+DTEND:20270516T164000Z
 SUMMARY:Anki reviews · 2 due
 DESCRIPTION:2 reviews due in your Medicine deck (10 min: your average of 14
   s per review plus 20% extra).\nForecast from Anki's schedule\; it is refr
@@ -4280,12 +4280,23 @@ DESCRIPTION:2 reviews due in your Medicine deck (10 min: your average of 14
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:8591a305eca96511c5fb@phase2-study
-DTSTAMP:20261223T131217Z
-DTSTART:20270515T163000Z
-DTEND:20270515T164000Z
-SUMMARY:Anki reviews · 2 due
-DESCRIPTION:2 reviews due in your Medicine deck (10 min: your average of 14
+UID:39995dfa0da8ded531e4@phase2-study
+DTSTAMP:20261223T142611Z
+DTSTART:20270517T163000Z
+DTEND:20270517T164000Z
+SUMMARY:Anki reviews · 1 due
+DESCRIPTION:1 reviews due in your Medicine deck (10 min: your average of 14
+  s per review plus 20% extra).\nForecast from Anki's schedule\; it is refr
+ eshed every sync\, and new cards you learn add to later days.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a54944059cdcc0019f40@phase2-study
+DTSTAMP:20261223T142611Z
+DTSTART:20270519T163000Z
+DTEND:20270519T164000Z
+SUMMARY:Anki reviews · 1 due
+DESCRIPTION:1 reviews due in your Medicine deck (10 min: your average of 14
   s per review plus 20% extra).\nForecast from Anki's schedule\; it is refr
  eshed every sync\, and new cards you learn add to later days.
 TRANSP:OPAQUE
