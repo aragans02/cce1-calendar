@@ -74,22 +74,52 @@
    ],
    "extra": "",
    "status": "done"
+  },
+  {
+   "date": "2026-12-24",
+   "start": "2026-12-24T17:30:00+00:00",
+   "end": "2026-12-24T19:10:00+00:00",
+   "condition": "Anki reviews",
+   "division": "Medicine deck",
+   "cards": 336,
+   "part": "",
+   "kind": "reviews",
+   "decks": [
+    "Medicine (all subdecks)"
+   ],
+   "extra": "100 min: your average of 14 s per review plus 20% extra",
+   "status": "past"
+  },
+  {
+   "date": "2026-12-24",
+   "start": "2026-12-24T19:15:00+00:00",
+   "end": "2026-12-24T19:25:00+00:00",
+   "condition": "Systemic lupus erythematosus",
+   "division": "Medicine",
+   "cards": 13,
+   "part": "",
+   "kind": "study",
+   "decks": [
+    "3. Surgery::MSK::Systemic Lupus Erythematosus"
+   ],
+   "extra": "",
+   "status": "done"
   }
  ],
  "last_plan": [
   {
    "date": "2026-12-25",
    "start": "2026-12-25T17:30:00+00:00",
-   "end": "2026-12-25T19:00:00+00:00",
+   "end": "2026-12-25T18:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 289,
+   "cards": 279,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "90 min: your average of 15 s per review plus 20% extra"
+   "extra": "85 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2026-12-26",
@@ -136,16 +166,16 @@
   {
    "date": "2026-12-29",
    "start": "2026-12-29T17:30:00+00:00",
-   "end": "2026-12-29T19:00:00+00:00",
+   "end": "2026-12-29T19:10:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 300,
+   "cards": 321,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "90 min: your average of 15 s per review plus 20% extra"
+   "extra": "100 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2026-12-30",
@@ -153,7 +183,7 @@
    "end": "2026-12-30T19:00:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 289,
+   "cards": 296,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -167,7 +197,7 @@
    "end": "2026-12-31T18:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 276,
+   "cards": 282,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -181,7 +211,7 @@
    "end": "2027-01-01T18:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 264,
+   "cards": 269,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -195,7 +225,7 @@
    "end": "2027-01-02T18:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 265,
+   "cards": 268,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -307,7 +337,7 @@
    "end": "2027-01-10T18:30:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 188,
+   "cards": 189,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -321,7 +351,7 @@
    "end": "2027-01-11T18:05:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 111,
+   "cards": 112,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -377,7 +407,7 @@
    "end": "2027-01-15T18:10:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 119,
+   "cards": 120,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -461,7 +491,7 @@
    "end": "2027-01-21T17:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 69,
+   "cards": 70,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -727,7 +757,7 @@
    "end": "2027-02-09T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 8,
+   "cards": 9,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -741,7 +771,7 @@
    "end": "2027-02-10T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 3,
+   "cards": 4,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1287,7 +1317,7 @@
    "end": "2027-03-22T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 28,
+   "cards": 29,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1315,7 +1345,7 @@
    "end": "2027-03-24T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 25,
+   "cards": 27,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1703,8 +1733,8 @@
   },
   {
    "date": "2026-12-25",
-   "start": "2026-12-25T19:05:00+00:00",
-   "end": "2026-12-25T19:30:00+00:00",
+   "start": "2026-12-25T19:00:00+00:00",
+   "end": "2026-12-25T19:25:00+00:00",
    "condition": "Hepatitis",
    "division": "Medicine",
    "cards": 45,
@@ -1718,10 +1748,10 @@
   {
    "date": "2026-12-26",
    "start": "2026-12-26T19:05:00+00:00",
-   "end": "2026-12-26T19:35:00+00:00",
+   "end": "2026-12-26T19:15:00+00:00",
    "condition": "Hepatitis",
    "division": "Medicine",
-   "cards": 58,
+   "cards": 17,
    "part": "2/2",
    "kind": "study",
    "decks": [
@@ -1730,9 +1760,9 @@
    "extra": ""
   },
   {
-   "date": "2026-12-27",
-   "start": "2026-12-27T19:05:00+00:00",
-   "end": "2026-12-27T19:20:00+00:00",
+   "date": "2026-12-26",
+   "start": "2026-12-26T19:20:00+00:00",
+   "end": "2026-12-26T19:35:00+00:00",
    "condition": "Viral gastroenteritis",
    "division": "Medicine",
    "cards": 24,
@@ -1745,8 +1775,8 @@
   },
   {
    "date": "2026-12-27",
-   "start": "2026-12-27T19:25:00+00:00",
-   "end": "2026-12-27T19:40:00+00:00",
+   "start": "2026-12-27T19:05:00+00:00",
+   "end": "2026-12-27T19:20:00+00:00",
    "condition": "Glandular fever",
    "division": "Medicine",
    "cards": 24,
@@ -1758,12 +1788,12 @@
    "extra": ""
   },
   {
-   "date": "2026-12-28",
-   "start": "2026-12-28T19:15:00+00:00",
-   "end": "2026-12-28T19:40:00+00:00",
+   "date": "2026-12-27",
+   "start": "2026-12-27T19:25:00+00:00",
+   "end": "2026-12-27T19:35:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
-   "cards": 45,
+   "cards": 21,
    "part": "1/4",
    "kind": "study",
    "decks": [
@@ -1772,13 +1802,27 @@
    "extra": ""
   },
   {
-   "date": "2026-12-29",
-   "start": "2026-12-29T19:05:00+00:00",
-   "end": "2026-12-29T19:30:00+00:00",
+   "date": "2026-12-28",
+   "start": "2026-12-28T19:15:00+00:00",
+   "end": "2026-12-28T19:40:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
    "cards": 45,
    "part": "2/4",
+   "kind": "study",
+   "decks": [
+    "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
+   ],
+   "extra": ""
+  },
+  {
+   "date": "2026-12-29",
+   "start": "2026-12-29T19:15:00+00:00",
+   "end": "2026-12-29T19:40:00+00:00",
+   "condition": "Poisoning / drug overdose",
+   "division": "Medicine",
+   "cards": 45,
+   "part": "3/4",
    "kind": "study",
    "decks": [
     "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
@@ -1792,20 +1836,6 @@
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
    "cards": 45,
-   "part": "3/4",
-   "kind": "study",
-   "decks": [
-    "3. Surgery::Anaesthetics and Perioperative Care::Drug Overdose"
-   ],
-   "extra": ""
-  },
-  {
-   "date": "2026-12-31",
-   "start": "2026-12-31T19:00:00+00:00",
-   "end": "2026-12-31T19:10:00+00:00",
-   "condition": "Poisoning / drug overdose",
-   "division": "Medicine",
-   "cards": 21,
    "part": "4/4",
    "kind": "study",
    "decks": [
@@ -1815,8 +1845,8 @@
   },
   {
    "date": "2026-12-31",
-   "start": "2026-12-31T19:15:00+00:00",
-   "end": "2026-12-31T19:30:00+00:00",
+   "start": "2026-12-31T19:00:00+00:00",
+   "end": "2026-12-31T19:15:00+00:00",
    "condition": "Drug / alcohol withdrawal",
    "division": "Medicine",
    "cards": 26,
@@ -2298,7 +2328,7 @@
   {
    "date": "2027-01-20",
    "start": "2027-01-20T18:00:00+00:00",
-   "end": "2027-01-20T18:20:00+00:00",
+   "end": "2027-01-20T18:25:00+00:00",
    "condition": "Lower limb soft tissue injury",
    "division": "Surgery",
    "cards": 43,
@@ -2311,8 +2341,8 @@
   },
   {
    "date": "2027-01-20",
-   "start": "2027-01-20T18:25:00+00:00",
-   "end": "2027-01-20T18:35:00+00:00",
+   "start": "2027-01-20T18:30:00+00:00",
+   "end": "2027-01-20T18:40:00+00:00",
    "condition": "ACL rupture",
    "division": "Surgery",
    "cards": 0,
@@ -2325,8 +2355,8 @@
   },
   {
    "date": "2027-01-20",
-   "start": "2027-01-20T18:40:00+00:00",
-   "end": "2027-01-20T18:50:00+00:00",
+   "start": "2027-01-20T18:45:00+00:00",
+   "end": "2027-01-20T18:55:00+00:00",
    "condition": "Ankle sprain",
    "division": "Surgery",
    "cards": 0,
@@ -2567,7 +2597,7 @@
   {
    "date": "2027-01-28",
    "start": "2027-01-28T17:45:00+00:00",
-   "end": "2027-01-28T18:05:00+00:00",
+   "end": "2027-01-28T18:10:00+00:00",
    "condition": "Glaucoma (open and closed angle)",
    "division": "Surgery",
    "cards": 43,
@@ -2580,8 +2610,8 @@
   },
   {
    "date": "2027-01-28",
-   "start": "2027-01-28T18:10:00+00:00",
-   "end": "2027-01-28T18:20:00+00:00",
+   "start": "2027-01-28T18:15:00+00:00",
+   "end": "2027-01-28T18:25:00+00:00",
    "condition": "Ocular hypertension",
    "division": "Surgery",
    "cards": 0,
@@ -3748,7 +3778,7 @@
   {
    "date": "2027-02-23",
    "start": "2027-02-23T17:45:00+00:00",
-   "end": "2027-02-23T18:05:00+00:00",
+   "end": "2027-02-23T18:10:00+00:00",
    "condition": "Gout / pseudogout",
    "division": "Specialties",
    "cards": 43,
@@ -3761,8 +3791,8 @@
   },
   {
    "date": "2027-02-23",
-   "start": "2027-02-23T18:10:00+00:00",
-   "end": "2027-02-23T18:20:00+00:00",
+   "start": "2027-02-23T18:15:00+00:00",
+   "end": "2027-02-23T18:25:00+00:00",
    "condition": "Psoriatic arthritis",
    "division": "Specialties",
    "cards": 15,
@@ -5031,42 +5061,12 @@
     "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
    ],
    "extra": "Covered by: Mastoiditis, Respiratory arrest"
-  },
-  {
-   "date": "2026-12-24",
-   "start": "2026-12-24T17:30:00+00:00",
-   "end": "2026-12-24T19:10:00+00:00",
-   "condition": "Anki reviews",
-   "division": "Medicine deck",
-   "cards": 336,
-   "part": "",
-   "kind": "reviews",
-   "decks": [
-    "Medicine (all subdecks)"
-   ],
-   "extra": "100 min: your average of 14 s per review plus 20% extra",
-   "status": "done"
-  },
-  {
-   "date": "2026-12-24",
-   "start": "2026-12-24T19:15:00+00:00",
-   "end": "2026-12-24T19:25:00+00:00",
-   "condition": "Systemic lupus erythematosus",
-   "division": "Medicine",
-   "cards": 13,
-   "part": "",
-   "kind": "study",
-   "decks": [
-    "3. Surgery::MSK::Systemic Lupus Erythematosus"
-   ],
-   "extra": "",
-   "status": "done"
   }
  ],
  "summary": {
-  "run": "2026-12-24T21:21+00:00",
+  "run": "2026-12-25T12:21+00:00",
   "daily": 45,
-  "remaining_cards": 3834,
+  "remaining_cards": 3793,
   "conditions_left": 211,
   "finish": "2027-03-16",
   "required_per_day": 25,
