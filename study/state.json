@@ -169,8 +169,8 @@
  "last_plan": [
   {
    "date": "2026-12-27",
-   "start": "2026-12-27T19:20:00+00:00",
-   "end": "2026-12-27T20:25:00+00:00",
+   "start": "2026-12-27T21:25:00+00:00",
+   "end": "2026-12-27T22:30:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 215,
@@ -198,7 +198,7 @@
   {
    "date": "2026-12-29",
    "start": "2026-12-29T17:30:00+00:00",
-   "end": "2026-12-29T19:05:00+00:00",
+   "end": "2026-12-29T19:10:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 324,
@@ -207,7 +207,7 @@
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "95 min: your average of 15 s per review plus 20% extra"
+   "extra": "100 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2026-12-30",
@@ -226,7 +226,7 @@
   {
    "date": "2026-12-31",
    "start": "2026-12-31T17:30:00+00:00",
-   "end": "2026-12-31T19:05:00+00:00",
+   "end": "2026-12-31T19:10:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 325,
@@ -235,7 +235,7 @@
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "95 min: your average of 15 s per review plus 20% extra"
+   "extra": "100 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2027-01-01",
@@ -338,7 +338,7 @@
   {
    "date": "2027-01-08",
    "start": "2027-01-08T17:30:00+00:00",
-   "end": "2027-01-08T18:35:00+00:00",
+   "end": "2027-01-08T18:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 222,
@@ -347,7 +347,7 @@
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "65 min: your average of 15 s per review plus 20% extra"
+   "extra": "70 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2027-01-09",
@@ -1821,8 +1821,8 @@
   },
   {
    "date": "2026-12-29",
-   "start": "2026-12-29T19:10:00+00:00",
-   "end": "2026-12-29T19:35:00+00:00",
+   "start": "2026-12-29T19:15:00+00:00",
+   "end": "2026-12-29T19:40:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
    "cards": 46,
@@ -1849,8 +1849,8 @@
   },
   {
    "date": "2026-12-31",
-   "start": "2026-12-31T19:10:00+00:00",
-   "end": "2026-12-31T19:35:00+00:00",
+   "start": "2026-12-31T19:15:00+00:00",
+   "end": "2026-12-31T19:40:00+00:00",
    "condition": "Poisoning / drug overdose",
    "division": "Medicine",
    "cards": 46,
@@ -2030,8 +2030,8 @@
   },
   {
    "date": "2027-01-08",
-   "start": "2027-01-08T18:40:00+00:00",
-   "end": "2027-01-08T18:55:00+00:00",
+   "start": "2027-01-08T18:45:00+00:00",
+   "end": "2027-01-08T19:00:00+00:00",
    "condition": "Rhinosinusitis",
    "division": "Medicine",
    "cards": 25,
@@ -2044,8 +2044,8 @@
   },
   {
    "date": "2027-01-08",
-   "start": "2027-01-08T19:00:00+00:00",
-   "end": "2027-01-08T19:10:00+00:00",
+   "start": "2027-01-08T19:05:00+00:00",
+   "end": "2027-01-08T19:15:00+00:00",
    "condition": "Adverse drug effects",
    "division": "Medicine",
    "cards": 0,
@@ -2059,8 +2059,8 @@
   },
   {
    "date": "2027-01-08",
-   "start": "2027-01-08T19:15:00+00:00",
-   "end": "2027-01-08T19:30:00+00:00",
+   "start": "2027-01-08T19:20:00+00:00",
+   "end": "2027-01-08T19:35:00+00:00",
    "condition": "Respiratory arrest",
    "division": "Medicine",
    "cards": 27,
@@ -5098,7 +5098,7 @@
   }
  ],
  "summary": {
-  "run": "2026-12-27T17:44+00:00",
+  "run": "2026-12-27T21:21+00:00",
   "daily": 46,
   "remaining_cards": 3731,
   "conditions_left": 209,
