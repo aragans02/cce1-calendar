@@ -259,8 +259,8 @@
  "last_plan": [
   {
    "date": "2026-12-30",
-   "start": "2026-12-30T21:15:00+00:00",
-   "end": "2026-12-30T22:45:00+00:00",
+   "start": "2026-12-30T21:25:00+00:00",
+   "end": "2026-12-30T22:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 303,
@@ -274,7 +274,7 @@
   {
    "date": "2026-12-31",
    "start": "2026-12-31T17:30:00+00:00",
-   "end": "2026-12-31T19:10:00+00:00",
+   "end": "2026-12-31T19:05:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 324,
@@ -283,7 +283,7 @@
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "100 min: your average of 15 s per review plus 20% extra"
+   "extra": "95 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2027-01-01",
@@ -442,7 +442,7 @@
   {
    "date": "2027-01-12",
    "start": "2027-01-12T17:30:00+00:00",
-   "end": "2027-01-12T18:35:00+00:00",
+   "end": "2027-01-12T18:30:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 205,
@@ -451,7 +451,7 @@
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "65 min: your average of 15 s per review plus 20% extra"
+   "extra": "60 min: your average of 15 s per review plus 20% extra"
   },
   {
    "date": "2027-01-13",
@@ -1869,8 +1869,8 @@
   },
   {
    "date": "2026-12-31",
-   "start": "2026-12-31T19:15:00+00:00",
-   "end": "2026-12-31T19:35:00+00:00",
+   "start": "2026-12-31T19:10:00+00:00",
+   "end": "2026-12-31T19:30:00+00:00",
    "condition": "Allergic disorders",
    "division": "Medicine",
    "cards": 41,
@@ -2094,8 +2094,8 @@
   },
   {
    "date": "2027-01-12",
-   "start": "2027-01-12T18:40:00+00:00",
-   "end": "2027-01-12T18:55:00+00:00",
+   "start": "2027-01-12T18:35:00+00:00",
+   "end": "2027-01-12T18:50:00+00:00",
    "condition": "Obesity",
    "division": "Medicine",
    "cards": 27,
@@ -2109,8 +2109,8 @@
   },
   {
    "date": "2027-01-12",
-   "start": "2027-01-12T19:00:00+00:00",
-   "end": "2027-01-12T19:15:00+00:00",
+   "start": "2027-01-12T18:55:00+00:00",
+   "end": "2027-01-12T19:10:00+00:00",
    "condition": "Anal fissure",
    "division": "Surgery",
    "cards": 23,
@@ -5105,7 +5105,7 @@
   }
  ],
  "summary": {
-  "run": "2026-12-30T21:13+00:00",
+  "run": "2026-12-30T21:21+00:00",
   "daily": 41,
   "remaining_cards": 3496,
   "conditions_left": 203,
