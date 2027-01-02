@@ -316,6 +316,21 @@
    ],
    "extra": "",
    "status": "done"
+  },
+  {
+   "date": "2027-01-01",
+   "start": "2027-01-01T17:30:00+00:00",
+   "end": "2027-01-01T19:05:00+00:00",
+   "condition": "Anki reviews",
+   "division": "Medicine deck",
+   "cards": 323,
+   "part": "",
+   "kind": "reviews",
+   "decks": [
+    "Medicine (all subdecks)"
+   ],
+   "extra": "95 min: your average of 14 s per review plus 20% extra",
+   "status": "past"
   }
  ],
  "last_plan": [
@@ -2578,7 +2593,7 @@
   {
    "date": "2027-01-23",
    "start": "2027-01-23T18:30:00+00:00",
-   "end": "2027-01-23T18:55:00+00:00",
+   "end": "2027-01-23T18:50:00+00:00",
    "condition": "Glaucoma (open and closed angle)",
    "division": "Surgery",
    "cards": 43,
@@ -3701,7 +3716,7 @@
   {
    "date": "2027-02-17",
    "start": "2027-02-17T17:45:00+00:00",
-   "end": "2027-02-17T18:10:00+00:00",
+   "end": "2027-02-17T18:05:00+00:00",
    "condition": "Gout / pseudogout",
    "division": "Specialties",
    "cards": 43,
@@ -3714,8 +3729,8 @@
   },
   {
    "date": "2027-02-17",
-   "start": "2027-02-17T18:15:00+00:00",
-   "end": "2027-02-17T18:25:00+00:00",
+   "start": "2027-02-17T18:10:00+00:00",
+   "end": "2027-02-17T18:20:00+00:00",
    "condition": "Psoriatic arthritis",
    "division": "Specialties",
    "cards": 15,
@@ -4971,25 +4986,10 @@
     "3. Surgery::Anaesthetics and Perioperative Care::Respiratory Failure"
    ],
    "extra": "Covered by: Mastoiditis, Respiratory arrest"
-  },
-  {
-   "date": "2027-01-01",
-   "start": "2027-01-01T17:30:00+00:00",
-   "end": "2027-01-01T19:05:00+00:00",
-   "condition": "Anki reviews",
-   "division": "Medicine deck",
-   "cards": 323,
-   "part": "",
-   "kind": "reviews",
-   "decks": [
-    "Medicine (all subdecks)"
-   ],
-   "extra": "95 min: your average of 14 s per review plus 20% extra",
-   "status": "done"
   }
  ],
  "summary": {
-  "run": "2027-01-01T21:21+00:00",
+  "run": "2027-01-02T12:21+00:00",
   "daily": 49,
   "remaining_cards": 3389,
   "conditions_left": 200,
