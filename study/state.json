@@ -336,17 +336,17 @@
  "last_plan": [
   {
    "date": "2027-01-02",
-   "start": "2027-01-02T20:15:00+00:00",
-   "end": "2027-01-02T21:55:00+00:00",
+   "start": "2027-01-02T21:25:00+00:00",
+   "end": "2027-01-02T21:35:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 344,
+   "cards": 12,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "100 min: your average of 14 s per review plus 20% extra"
+   "extra": "10 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-03",
@@ -424,7 +424,7 @@
    "end": "2027-01-08T18:35:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 218,
+   "cards": 230,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -435,16 +435,16 @@
   {
    "date": "2027-01-09",
    "start": "2027-01-09T17:30:00+00:00",
-   "end": "2027-01-09T18:50:00+00:00",
+   "end": "2027-01-09T18:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 279,
+   "cards": 292,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "80 min: your average of 14 s per review plus 20% extra"
+   "extra": "85 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-10",
@@ -452,7 +452,7 @@
    "end": "2027-01-10T18:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 282,
+   "cards": 295,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -463,44 +463,44 @@
   {
    "date": "2027-01-11",
    "start": "2027-01-11T17:30:00+00:00",
-   "end": "2027-01-11T18:45:00+00:00",
+   "end": "2027-01-11T18:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 261,
+   "cards": 278,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "75 min: your average of 14 s per review plus 20% extra"
+   "extra": "80 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-12",
    "start": "2027-01-12T17:30:00+00:00",
-   "end": "2027-01-12T18:40:00+00:00",
+   "end": "2027-01-12T18:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 246,
+   "cards": 275,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "70 min: your average of 14 s per review plus 20% extra"
+   "extra": "80 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-13",
    "start": "2027-01-13T17:30:00+00:00",
-   "end": "2027-01-13T18:45:00+00:00",
+   "end": "2027-01-13T18:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 257,
+   "cards": 274,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "75 min: your average of 14 s per review plus 20% extra"
+   "extra": "80 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-14",
@@ -508,7 +508,7 @@
    "end": "2027-01-14T18:15:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 149,
+   "cards": 161,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -519,16 +519,16 @@
   {
    "date": "2027-01-15",
    "start": "2027-01-15T17:30:00+00:00",
-   "end": "2027-01-15T18:20:00+00:00",
+   "end": "2027-01-15T18:25:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 171,
+   "cards": 186,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "50 min: your average of 14 s per review plus 20% extra"
+   "extra": "55 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-16",
@@ -536,7 +536,7 @@
    "end": "2027-01-16T18:25:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 177,
+   "cards": 184,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -550,7 +550,7 @@
    "end": "2027-01-17T18:20:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 169,
+   "cards": 178,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -564,7 +564,7 @@
    "end": "2027-01-18T18:20:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 162,
+   "cards": 170,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -578,7 +578,7 @@
    "end": "2027-01-19T18:15:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 151,
+   "cards": 162,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -589,10 +589,24 @@
   {
    "date": "2027-01-20",
    "start": "2027-01-20T17:30:00+00:00",
-   "end": "2027-01-20T18:10:00+00:00",
+   "end": "2027-01-20T18:15:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 137,
+   "cards": 147,
+   "part": "",
+   "kind": "reviews",
+   "decks": [
+    "Medicine (all subdecks)"
+   ],
+   "extra": "45 min: your average of 14 s per review plus 20% extra"
+  },
+  {
+   "date": "2027-01-21",
+   "start": "2027-01-21T17:30:00+00:00",
+   "end": "2027-01-21T18:10:00+00:00",
+   "condition": "Anki reviews",
+   "division": "Medicine deck",
+   "cards": 133,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -601,9 +615,9 @@
    "extra": "40 min: your average of 14 s per review plus 20% extra"
   },
   {
-   "date": "2027-01-21",
-   "start": "2027-01-21T17:30:00+00:00",
-   "end": "2027-01-21T18:10:00+00:00",
+   "date": "2027-01-22",
+   "start": "2027-01-22T17:30:00+00:00",
+   "end": "2027-01-22T18:10:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
    "cards": 127,
@@ -615,26 +629,12 @@
    "extra": "40 min: your average of 14 s per review plus 20% extra"
   },
   {
-   "date": "2027-01-22",
-   "start": "2027-01-22T17:30:00+00:00",
-   "end": "2027-01-22T18:05:00+00:00",
-   "condition": "Anki reviews",
-   "division": "Medicine deck",
-   "cards": 114,
-   "part": "",
-   "kind": "reviews",
-   "decks": [
-    "Medicine (all subdecks)"
-   ],
-   "extra": "35 min: your average of 14 s per review plus 20% extra"
-  },
-  {
    "date": "2027-01-23",
    "start": "2027-01-23T17:30:00+00:00",
    "end": "2027-01-23T18:05:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 113,
+   "cards": 125,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -645,10 +645,24 @@
   {
    "date": "2027-01-24",
    "start": "2027-01-24T17:30:00+00:00",
-   "end": "2027-01-24T18:00:00+00:00",
+   "end": "2027-01-24T18:05:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 100,
+   "cards": 109,
+   "part": "",
+   "kind": "reviews",
+   "decks": [
+    "Medicine (all subdecks)"
+   ],
+   "extra": "35 min: your average of 14 s per review plus 20% extra"
+  },
+  {
+   "date": "2027-01-25",
+   "start": "2027-01-25T17:30:00+00:00",
+   "end": "2027-01-25T18:00:00+00:00",
+   "condition": "Anki reviews",
+   "division": "Medicine deck",
+   "cards": 95,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -657,26 +671,12 @@
    "extra": "30 min: your average of 14 s per review plus 20% extra"
   },
   {
-   "date": "2027-01-25",
-   "start": "2027-01-25T17:30:00+00:00",
-   "end": "2027-01-25T17:55:00+00:00",
-   "condition": "Anki reviews",
-   "division": "Medicine deck",
-   "cards": 88,
-   "part": "",
-   "kind": "reviews",
-   "decks": [
-    "Medicine (all subdecks)"
-   ],
-   "extra": "25 min: your average of 14 s per review plus 20% extra"
-  },
-  {
    "date": "2027-01-26",
    "start": "2027-01-26T17:30:00+00:00",
    "end": "2027-01-26T17:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 83,
+   "cards": 87,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -690,7 +690,7 @@
    "end": "2027-01-27T17:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 77,
+   "cards": 80,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -701,16 +701,16 @@
   {
    "date": "2027-01-28",
    "start": "2027-01-28T17:30:00+00:00",
-   "end": "2027-01-28T17:50:00+00:00",
+   "end": "2027-01-28T17:55:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 70,
+   "cards": 77,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "20 min: your average of 14 s per review plus 20% extra"
+   "extra": "25 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-01-29",
@@ -718,7 +718,7 @@
    "end": "2027-01-29T17:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 65,
+   "cards": 68,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -732,7 +732,7 @@
    "end": "2027-01-30T17:45:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 51,
+   "cards": 54,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -743,16 +743,16 @@
   {
    "date": "2027-01-31",
    "start": "2027-01-31T17:30:00+00:00",
-   "end": "2027-01-31T17:45:00+00:00",
+   "end": "2027-01-31T17:50:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 50,
+   "cards": 55,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "15 min: your average of 14 s per review plus 20% extra"
+   "extra": "20 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-02-01",
@@ -760,7 +760,7 @@
    "end": "2027-02-01T17:45:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 42,
+   "cards": 46,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -774,7 +774,7 @@
    "end": "2027-02-02T17:45:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 50,
+   "cards": 53,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -788,7 +788,7 @@
    "end": "2027-02-03T17:45:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 48,
+   "cards": 52,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -802,7 +802,7 @@
    "end": "2027-02-04T17:45:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 37,
+   "cards": 40,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -813,16 +813,16 @@
   {
    "date": "2027-02-05",
    "start": "2027-02-05T17:30:00+00:00",
-   "end": "2027-02-05T17:40:00+00:00",
+   "end": "2027-02-05T17:45:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 35,
+   "cards": 43,
    "part": "",
    "kind": "reviews",
    "decks": [
     "Medicine (all subdecks)"
    ],
-   "extra": "10 min: your average of 14 s per review plus 20% extra"
+   "extra": "15 min: your average of 14 s per review plus 20% extra"
   },
   {
    "date": "2027-02-06",
@@ -830,7 +830,7 @@
    "end": "2027-02-06T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 33,
+   "cards": 35,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -844,7 +844,7 @@
    "end": "2027-02-07T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 26,
+   "cards": 28,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -858,7 +858,7 @@
    "end": "2027-02-08T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 23,
+   "cards": 26,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -872,7 +872,7 @@
    "end": "2027-02-09T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 22,
+   "cards": 23,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -886,7 +886,7 @@
    "end": "2027-02-10T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 24,
+   "cards": 28,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -900,7 +900,7 @@
    "end": "2027-02-11T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 28,
+   "cards": 32,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -914,7 +914,7 @@
    "end": "2027-02-12T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 23,
+   "cards": 25,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -928,7 +928,7 @@
    "end": "2027-02-13T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 16,
+   "cards": 21,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -942,7 +942,7 @@
    "end": "2027-02-14T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 15,
+   "cards": 19,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -956,7 +956,7 @@
    "end": "2027-02-15T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 15,
+   "cards": 17,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -970,7 +970,7 @@
    "end": "2027-02-16T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 7,
+   "cards": 8,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -984,7 +984,7 @@
    "end": "2027-02-17T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 7,
+   "cards": 8,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -998,7 +998,7 @@
    "end": "2027-02-18T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 7,
+   "cards": 11,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1012,7 +1012,7 @@
    "end": "2027-02-19T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 6,
+   "cards": 8,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1026,7 +1026,7 @@
    "end": "2027-02-20T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 6,
+   "cards": 8,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1040,7 +1040,7 @@
    "end": "2027-02-21T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 7,
+   "cards": 10,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1054,7 +1054,7 @@
    "end": "2027-02-22T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 2,
+   "cards": 3,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1068,7 +1068,7 @@
    "end": "2027-02-23T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 4,
+   "cards": 8,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1082,7 +1082,7 @@
    "end": "2027-02-24T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 4,
+   "cards": 6,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1096,7 +1096,7 @@
    "end": "2027-02-25T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 2,
+   "cards": 3,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1124,7 +1124,7 @@
    "end": "2027-02-27T17:40:00+00:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 1,
+   "cards": 2,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1530,7 +1530,7 @@
    "end": "2027-03-28T17:45:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 36,
+   "cards": 37,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1600,7 +1600,7 @@
    "end": "2027-04-02T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 23,
+   "cards": 25,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1628,7 +1628,7 @@
    "end": "2027-04-04T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 23,
+   "cards": 24,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1642,7 +1642,7 @@
    "end": "2027-04-05T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 14,
+   "cards": 16,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1656,7 +1656,7 @@
    "end": "2027-04-06T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 17,
+   "cards": 18,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1698,7 +1698,7 @@
    "end": "2027-04-09T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 19,
+   "cards": 21,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1712,7 +1712,7 @@
    "end": "2027-04-10T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 16,
+   "cards": 20,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1726,7 +1726,7 @@
    "end": "2027-04-11T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 17,
+   "cards": 19,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1754,7 +1754,7 @@
    "end": "2027-04-13T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 14,
+   "cards": 15,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1768,7 +1768,7 @@
    "end": "2027-04-14T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 8,
+   "cards": 10,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1796,7 +1796,7 @@
    "end": "2027-04-16T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 6,
+   "cards": 7,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1810,7 +1810,7 @@
    "end": "2027-04-17T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 6,
+   "cards": 9,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1824,7 +1824,7 @@
    "end": "2027-04-18T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 2,
+   "cards": 5,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -1880,7 +1880,7 @@
    "end": "2027-04-22T17:40:00+01:00",
    "condition": "Anki reviews",
    "division": "Medicine deck",
-   "cards": 1,
+   "cards": 2,
    "part": "",
    "kind": "reviews",
    "decks": [
@@ -2095,8 +2095,8 @@
   },
   {
    "date": "2027-01-09",
-   "start": "2027-01-09T18:55:00+00:00",
-   "end": "2027-01-09T19:15:00+00:00",
+   "start": "2027-01-09T19:00:00+00:00",
+   "end": "2027-01-09T19:20:00+00:00",
    "condition": "Ectopic pregnancy",
    "division": "Surgery",
    "cards": 35,
@@ -2109,8 +2109,8 @@
   },
   {
    "date": "2027-01-09",
-   "start": "2027-01-09T19:20:00+00:00",
-   "end": "2027-01-09T19:40:00+00:00",
+   "start": "2027-01-09T19:25:00+00:00",
+   "end": "2027-01-09T19:45:00+00:00",
    "condition": "Breast cancer",
    "division": "Surgery",
    "cards": 32,
@@ -2166,8 +2166,8 @@
   },
   {
    "date": "2027-01-11",
-   "start": "2027-01-11T18:50:00+00:00",
-   "end": "2027-01-11T19:25:00+00:00",
+   "start": "2027-01-11T18:55:00+00:00",
+   "end": "2027-01-11T19:30:00+00:00",
    "condition": "Urinary tract calculi",
    "division": "Surgery",
    "cards": 67,
@@ -2180,8 +2180,8 @@
   },
   {
    "date": "2027-01-12",
-   "start": "2027-01-12T18:45:00+00:00",
-   "end": "2027-01-12T19:05:00+00:00",
+   "start": "2027-01-12T18:55:00+00:00",
+   "end": "2027-01-12T19:15:00+00:00",
    "condition": "Bladder cancer",
    "division": "Surgery",
    "cards": 33,
@@ -2194,8 +2194,8 @@
   },
   {
    "date": "2027-01-12",
-   "start": "2027-01-12T19:10:00+00:00",
-   "end": "2027-01-12T19:20:00+00:00",
+   "start": "2027-01-12T19:20:00+00:00",
+   "end": "2027-01-12T19:30:00+00:00",
    "condition": "Testicular cancer",
    "division": "Surgery",
    "cards": 11,
@@ -2208,8 +2208,8 @@
   },
   {
    "date": "2027-01-12",
-   "start": "2027-01-12T19:25:00+00:00",
-   "end": "2027-01-12T19:35:00+00:00",
+   "start": "2027-01-12T19:35:00+00:00",
+   "end": "2027-01-12T19:45:00+00:00",
    "condition": "Epididymo-orchitis",
    "division": "Surgery",
    "cards": 21,
@@ -2222,8 +2222,8 @@
   },
   {
    "date": "2027-01-13",
-   "start": "2027-01-13T18:50:00+00:00",
-   "end": "2027-01-13T19:20:00+00:00",
+   "start": "2027-01-13T18:55:00+00:00",
+   "end": "2027-01-13T19:25:00+00:00",
    "condition": "Hernias",
    "division": "Surgery",
    "cards": 61,
@@ -2250,8 +2250,8 @@
   },
   {
    "date": "2027-01-15",
-   "start": "2027-01-15T18:25:00+00:00",
-   "end": "2027-01-15T18:45:00+00:00",
+   "start": "2027-01-15T18:30:00+00:00",
+   "end": "2027-01-15T18:50:00+00:00",
    "condition": "Lower limb soft tissue injury",
    "division": "Surgery",
    "cards": 35,
@@ -2264,8 +2264,8 @@
   },
   {
    "date": "2027-01-15",
-   "start": "2027-01-15T18:50:00+00:00",
-   "end": "2027-01-15T19:00:00+00:00",
+   "start": "2027-01-15T18:55:00+00:00",
+   "end": "2027-01-15T19:05:00+00:00",
    "condition": "ACL rupture",
    "division": "Surgery",
    "cards": 0,
@@ -2278,8 +2278,8 @@
   },
   {
    "date": "2027-01-15",
-   "start": "2027-01-15T19:05:00+00:00",
-   "end": "2027-01-15T19:15:00+00:00",
+   "start": "2027-01-15T19:10:00+00:00",
+   "end": "2027-01-15T19:20:00+00:00",
    "condition": "Ankle sprain",
    "division": "Surgery",
    "cards": 0,
@@ -2451,8 +2451,8 @@
   },
   {
    "date": "2027-01-20",
-   "start": "2027-01-20T18:15:00+00:00",
-   "end": "2027-01-20T18:25:00+00:00",
+   "start": "2027-01-20T18:20:00+00:00",
+   "end": "2027-01-20T18:30:00+00:00",
    "condition": "Cervical radiculopathy",
    "division": "Surgery",
    "cards": 0,
@@ -2465,8 +2465,8 @@
   },
   {
    "date": "2027-01-20",
-   "start": "2027-01-20T18:30:00+00:00",
-   "end": "2027-01-20T18:40:00+00:00",
+   "start": "2027-01-20T18:35:00+00:00",
+   "end": "2027-01-20T18:45:00+00:00",
    "condition": "Spinal fracture",
    "division": "Surgery",
    "cards": 0,
@@ -2479,8 +2479,8 @@
   },
   {
    "date": "2027-01-20",
-   "start": "2027-01-20T18:45:00+00:00",
-   "end": "2027-01-20T19:20:00+00:00",
+   "start": "2027-01-20T18:50:00+00:00",
+   "end": "2027-01-20T19:25:00+00:00",
    "condition": "Spinal cord injury",
    "division": "Surgery",
    "cards": 67,
@@ -2521,8 +2521,8 @@
   },
   {
    "date": "2027-01-22",
-   "start": "2027-01-22T18:10:00+00:00",
-   "end": "2027-01-22T18:35:00+00:00",
+   "start": "2027-01-22T18:15:00+00:00",
+   "end": "2027-01-22T18:40:00+00:00",
    "condition": "Glaucoma (open and closed angle)",
    "division": "Surgery",
    "cards": 43,
@@ -2535,8 +2535,8 @@
   },
   {
    "date": "2027-01-22",
-   "start": "2027-01-22T18:40:00+00:00",
-   "end": "2027-01-22T18:50:00+00:00",
+   "start": "2027-01-22T18:45:00+00:00",
+   "end": "2027-01-22T18:55:00+00:00",
    "condition": "Ocular hypertension",
    "division": "Surgery",
    "cards": 0,
@@ -2549,8 +2549,8 @@
   },
   {
    "date": "2027-01-22",
-   "start": "2027-01-22T18:55:00+00:00",
-   "end": "2027-01-22T19:05:00+00:00",
+   "start": "2027-01-22T19:00:00+00:00",
+   "end": "2027-01-22T19:10:00+00:00",
    "condition": "Acute iritis (anterior uveitis)",
    "division": "Surgery",
    "cards": 20,
@@ -2619,8 +2619,8 @@
   },
   {
    "date": "2027-01-24",
-   "start": "2027-01-24T18:05:00+00:00",
-   "end": "2027-01-24T18:25:00+00:00",
+   "start": "2027-01-24T18:10:00+00:00",
+   "end": "2027-01-24T18:30:00+00:00",
    "condition": "Otitis media",
    "division": "Surgery",
    "cards": 35,
@@ -2633,8 +2633,8 @@
   },
   {
    "date": "2027-01-24",
-   "start": "2027-01-24T18:30:00+00:00",
-   "end": "2027-01-24T18:45:00+00:00",
+   "start": "2027-01-24T18:35:00+00:00",
+   "end": "2027-01-24T18:50:00+00:00",
    "condition": "Otitis externa",
    "division": "Surgery",
    "cards": 30,
@@ -2647,8 +2647,8 @@
   },
   {
    "date": "2027-01-25",
-   "start": "2027-01-25T18:00:00+00:00",
-   "end": "2027-01-25T18:10:00+00:00",
+   "start": "2027-01-25T18:05:00+00:00",
+   "end": "2027-01-25T18:15:00+00:00",
    "condition": "Tonsillitis",
    "division": "Surgery",
    "cards": 0,
@@ -2661,8 +2661,8 @@
   },
   {
    "date": "2027-01-25",
-   "start": "2027-01-25T18:15:00+00:00",
-   "end": "2027-01-25T18:25:00+00:00",
+   "start": "2027-01-25T18:20:00+00:00",
+   "end": "2027-01-25T18:30:00+00:00",
    "condition": "Acoustic neuroma / CPA tumour",
    "division": "Surgery",
    "cards": 19,
@@ -2675,8 +2675,8 @@
   },
   {
    "date": "2027-01-25",
-   "start": "2027-01-25T18:30:00+00:00",
-   "end": "2027-01-25T18:50:00+00:00",
+   "start": "2027-01-25T18:35:00+00:00",
+   "end": "2027-01-25T18:55:00+00:00",
    "condition": "Leukaemia",
    "division": "Surgery",
    "cards": 34,
@@ -2748,8 +2748,8 @@
   },
   {
    "date": "2027-01-28",
-   "start": "2027-01-28T17:55:00+00:00",
-   "end": "2027-01-28T18:05:00+00:00",
+   "start": "2027-01-28T18:00:00+00:00",
+   "end": "2027-01-28T18:10:00+00:00",
    "condition": "Respiratory failure",
    "division": "Surgery",
    "cards": 0,
@@ -2762,8 +2762,8 @@
   },
   {
    "date": "2027-01-28",
-   "start": "2027-01-28T18:10:00+00:00",
-   "end": "2027-01-28T18:35:00+00:00",
+   "start": "2027-01-28T18:15:00+00:00",
+   "end": "2027-01-28T18:40:00+00:00",
    "condition": "Substance use / adverse drug effects",
    "division": "Surgery",
    "cards": 52,
@@ -2776,8 +2776,8 @@
   },
   {
    "date": "2027-01-28",
-   "start": "2027-01-28T18:40:00+00:00",
-   "end": "2027-01-28T18:50:00+00:00",
+   "start": "2027-01-28T18:45:00+00:00",
+   "end": "2027-01-28T18:55:00+00:00",
    "condition": "Fat necrosis",
    "division": "Surgery",
    "cards": 0,
@@ -2790,8 +2790,8 @@
   },
   {
    "date": "2027-01-28",
-   "start": "2027-01-28T18:55:00+00:00",
-   "end": "2027-01-28T19:05:00+00:00",
+   "start": "2027-01-28T19:00:00+00:00",
+   "end": "2027-01-28T19:10:00+00:00",
    "condition": "Lipoma / epidermoid cyst",
    "division": "Surgery",
    "cards": 14,
@@ -3052,8 +3052,8 @@
   },
   {
    "date": "2027-01-31",
-   "start": "2027-01-31T17:50:00+00:00",
-   "end": "2027-01-31T18:00:00+00:00",
+   "start": "2027-01-31T17:55:00+00:00",
+   "end": "2027-01-31T18:05:00+00:00",
    "condition": "Referred ear pain (e.g. dental)",
    "division": "Surgery",
    "cards": 0,
@@ -3066,8 +3066,8 @@
   },
   {
    "date": "2027-01-31",
-   "start": "2027-01-31T18:05:00+00:00",
-   "end": "2027-01-31T18:20:00+00:00",
+   "start": "2027-01-31T18:10:00+00:00",
+   "end": "2027-01-31T18:25:00+00:00",
    "condition": "Epistaxis",
    "division": "Surgery",
    "cards": 23,
@@ -3273,8 +3273,8 @@
   },
   {
    "date": "2027-02-05",
-   "start": "2027-02-05T17:45:00+00:00",
-   "end": "2027-02-05T17:55:00+00:00",
+   "start": "2027-02-05T17:50:00+00:00",
+   "end": "2027-02-05T18:00:00+00:00",
    "condition": "Sickle cell disease",
    "division": "Specialties",
    "cards": 19,
@@ -3287,8 +3287,8 @@
   },
   {
    "date": "2027-02-05",
-   "start": "2027-02-05T18:00:00+00:00",
-   "end": "2027-02-05T18:10:00+00:00",
+   "start": "2027-02-05T18:05:00+00:00",
+   "end": "2027-02-05T18:15:00+00:00",
    "condition": "Haemophilia A",
    "division": "Specialties",
    "cards": 0,
@@ -3301,8 +3301,8 @@
   },
   {
    "date": "2027-02-05",
-   "start": "2027-02-05T18:15:00+00:00",
-   "end": "2027-02-05T18:25:00+00:00",
+   "start": "2027-02-05T18:20:00+00:00",
+   "end": "2027-02-05T18:30:00+00:00",
    "condition": "Haemophilia B",
    "division": "Specialties",
    "cards": 0,
@@ -3315,8 +3315,8 @@
   },
   {
    "date": "2027-02-05",
-   "start": "2027-02-05T18:30:00+00:00",
-   "end": "2027-02-05T18:45:00+00:00",
+   "start": "2027-02-05T18:35:00+00:00",
+   "end": "2027-02-05T18:50:00+00:00",
    "condition": "Disseminated intravascular coagulation",
    "division": "Specialties",
    "cards": 24,
@@ -3329,8 +3329,8 @@
   },
   {
    "date": "2027-02-05",
-   "start": "2027-02-05T18:50:00+00:00",
-   "end": "2027-02-05T19:00:00+00:00",
+   "start": "2027-02-05T18:55:00+00:00",
+   "end": "2027-02-05T19:05:00+00:00",
    "condition": "Lymphoma",
    "division": "Specialties",
    "cards": 0,
@@ -3343,8 +3343,8 @@
   },
   {
    "date": "2027-02-05",
-   "start": "2027-02-05T19:05:00+00:00",
-   "end": "2027-02-05T19:20:00+00:00",
+   "start": "2027-02-05T19:10:00+00:00",
+   "end": "2027-02-05T19:25:00+00:00",
    "condition": "Patient on anticoagulant therapy",
    "division": "Specialties",
    "cards": 27,
@@ -4920,7 +4920,7 @@
   }
  ],
  "summary": {
-  "run": "2027-01-02T17:21+00:00",
+  "run": "2027-01-02T21:21+00:00",
   "daily": 53,
   "remaining_cards": 3326,
   "conditions_left": 198,
